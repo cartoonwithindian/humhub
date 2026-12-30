@@ -1,0 +1,53 @@
+/**
+ * SRCC Alumni Portal child theme.
+ *
+ * The HumHub core theme supplies the base design system; this file only
+ * overrides the variables that give the portal its white/navy/orange identity.
+ */
+
+$baseTheme: "HumHub";
+
+// Brand palette
+$primary: #0b2545;
+$secondary: #5c6b7a;
+$accent: #c4610a;
+$link-color: #0b4f8a;
+$link-hover-color: #b85c08;
+
+// Surfaces and text
+$body-bg: #f3f5f8;
+$body-color: #1f2d3d;
+$text-color-main: #1f2d3d;
+$text-color-default: #334155;
+$text-color-secondary: #5c6b7a;
+$text-color-highlight: #0b2545;
+$text-color-soft: #5c6b7a;
+
+$background-color-main: #ffffff;
+$background-color-secondary: #f7f9fc;
+$background-color-page: #f3f5f8;
+$background3: #dde4ec;
+$background4: #b9c4d0;
+
+// Typography
+$font-family-base: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+$font-family-sans-serif: $font-family-base;
+
+// Shape
+$border-radius: 0.625rem;
+$border-radius-sm: 0.45rem;
+$border-radius-lg: 0.85rem;
+$border-radius-xl: 1.1rem;
+$btn-border-radius: 0.55rem;
+$btn-border-radius-sm: 0.45rem;
+$btn-border-radius-lg: 0.65rem;
+$btn-font-weight: 600;
+
+// Layout
+$container-max-widths: (
+    sm: 576px,
+    md: 768px,
+    lg: 992px,
+    xl: 1140px,
+    xxl: 1320px
+);

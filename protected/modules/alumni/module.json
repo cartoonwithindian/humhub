@@ -1,0 +1,12 @@
+{
+    "id": "alumni",
+    "name": "Alumni Network & Student Engagement",
+    "description": "Role-based alumni network, official club directory and club committee management for the college community.",
+    "keywords": [
+        "alumni",
+        "students",
+        "clubs",
+        "committee"
+    ],
+    "version": "1.0.0"
+}

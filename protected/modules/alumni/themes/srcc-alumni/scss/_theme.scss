@@ -1,0 +1,1134 @@
+// SRCC Alumni Portal – theme overrides
+// Loaded after the core HumHub stylesheet, so selectors here refine the shell,
+// navigation, authentication screens and shared cards without touching core files.
+
+:root {
+    --srcc-navy: #0b2545;
+    --srcc-navy-600: #12365f;
+    --srcc-navy-900: #071a33;
+    --srcc-orange: #e87722;
+    --srcc-orange-strong: #c4610a;
+    --srcc-orange-soft: #fff3e8;
+    --srcc-surface: #ffffff;
+    --srcc-surface-alt: #f7f9fc;
+    --srcc-border: #e2e8f0;
+    --srcc-border-strong: #cbd5e1;
+    --srcc-text: #1f2d3d;
+    --srcc-muted: #5c6b7a;
+    --srcc-shadow-sm: 0 1px 2px rgba(7, 26, 51, 0.06);
+    --srcc-shadow: 0 12px 34px rgba(7, 26, 51, 0.1);
+    --hh-fixed-header-height: 128px;
+}
+
+@media (max-width: 991.98px) {
+    :root {
+        --hh-fixed-header-height: 114px;
+    }
+}
+
+body {
+    background-color: var(--bs-body-bg);
+    color: var(--srcc-text);
+    -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+    background: rgba(232, 119, 34, 0.22);
+}
+
+a {
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn {
+    letter-spacing: 0.005em;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--srcc-border);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: rgba(232, 119, 34, 0.7);
+    box-shadow: 0 0 0 3px rgba(232, 119, 34, 0.15);
+}
+
+// Shared SRCC wordmark (header + auth screens)
+.srcc-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--srcc-navy);
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+        color: var(--srcc-navy);
+        text-decoration: none;
+    }
+}
+
+.srcc-brand-mark {
+    display: inline-flex;
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+
+    svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+.srcc-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+    text-align: left;
+}
+
+.srcc-brand-title {
+    color: inherit;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+
+.srcc-brand-subtitle {
+    margin-top: 2px;
+    color: var(--srcc-muted);
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+// ---------------------------------------------------------------------------
+// White branded header
+// ---------------------------------------------------------------------------
+
+#topbar-first {
+    height: 76px;
+    background-color: #ffffff;
+    background-image: none;
+    border-bottom: 1px solid var(--srcc-border);
+    box-shadow: 0 2px 12px rgba(7, 26, 51, 0.05);
+    color: var(--srcc-text);
+    z-index: 1030;
+
+    > .container {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        height: 100%;
+    }
+
+    .topbar-brand {
+        display: flex;
+        flex: 0 0 auto;
+        align-items: center;
+        max-width: none;
+        overflow: visible;
+    }
+
+    a.navbar-brand {
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .notifications {
+        position: static !important;
+        display: flex;
+        align-items: center;
+        margin-left: auto;
+        text-align: right;
+        transform: none !important;
+
+        .btn-group {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .btn-group > a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            margin: 0 2px;
+            padding: 0;
+            border-radius: 10px;
+            background: transparent;
+            color: var(--srcc-navy) !important;
+            text-align: center;
+
+            i {
+                font-size: 15px;
+            }
+
+            &:hover,
+            &:focus-visible {
+                background-color: var(--srcc-surface-alt);
+            }
+        }
+
+        .btn-group > .badge {
+            top: 2px;
+            right: 0;
+            border: 2px solid #ffffff;
+            padding: 2px 5px;
+        }
+
+        .dropdown-menu {
+            // The menu is anchored to the 40px bell button, so add enough
+            // offset to clear the 76px white header (40 + 24 -> starts ~82px).
+            top: calc(100% + 24px);
+            right: 0;
+            left: auto !important;
+            width: 380px;
+            max-width: calc(100vw - 24px);
+            margin-left: 0 !important;
+            border: 1px solid var(--srcc-border);
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: var(--srcc-shadow);
+
+            .arrow {
+                border-bottom-color: #ffffff;
+            }
+        }
+    }
+
+    .topbar-actions {
+        display: flex;
+        flex: 0 0 auto;
+        align-items: center;
+
+        .nav {
+            display: flex;
+            float: none;
+            align-items: center;
+        }
+
+        .nav > .account {
+            display: flex;
+            align-items: center;
+            height: 76px;
+            margin-left: 4px;
+        }
+
+        .account .dropdown-toggle {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 8px;
+            border-radius: 12px;
+            color: var(--srcc-text) !important;
+            line-height: 1.15;
+
+            &:hover,
+            &:focus-visible {
+                background-color: var(--srcc-surface-alt);
+            }
+        }
+
+        .account .user-title {
+            max-width: 180px;
+            color: var(--srcc-muted);
+            font-size: 0.72rem;
+            text-align: right;
+
+            strong {
+                display: block;
+                color: var(--srcc-navy);
+                font-size: 0.82rem;
+            }
+
+            .truncate {
+                display: block;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+        }
+
+        #user-account-image {
+            display: inline-flex;
+            flex: 0 0 auto;
+            width: 38px;
+            height: 38px;
+            margin: 0;
+
+            img {
+                width: 38px !important;
+                height: 38px !important;
+                border: 2px solid #ffffff;
+                border-radius: 50% !important;
+                box-shadow: 0 0 0 1px var(--srcc-border);
+                object-fit: cover;
+            }
+        }
+
+        .caret {
+            margin-left: 2px;
+            border-top-color: var(--srcc-muted);
+        }
+
+        .dropdown-menu {
+            min-width: 220px;
+            margin-top: 2px;
+            padding: 8px;
+            border: 1px solid var(--srcc-border);
+            border-radius: 12px;
+            box-shadow: var(--srcc-shadow);
+
+            .dropdown-item {
+                padding: 8px 12px;
+                border-radius: 8px;
+                font-size: 0.85rem;
+                font-weight: 500;
+            }
+
+            .dropdown-item:hover,
+            .dropdown-item:focus {
+                background-color: var(--srcc-surface-alt);
+                color: var(--srcc-navy);
+            }
+
+            .dropdown-divider {
+                margin: 6px 4px;
+                opacity: 0.6;
+            }
+        }
+
+        // Core styles paint `.account .dropdown-menu` navy with white links
+        // (meant for the dark topbar). The SRCC header is white, so restore a
+        // light menu with dark text and a soft hover state.
+        .account .dropdown-menu {
+            border: 1px solid var(--srcc-border);
+            border-radius: 12px;
+            background-color: #ffffff;
+
+            > li {
+                border-left: 3px solid transparent;
+
+                &:hover,
+                &.selected {
+                    border-left-color: var(--srcc-orange);
+                    background-color: var(--srcc-surface-alt) !important;
+                    color: var(--srcc-navy) !important;
+                }
+
+                > a,
+                > a.link {
+                    padding: 8px 12px;
+                    color: var(--srcc-text) !important;
+                    font-size: 0.85rem;
+                    font-weight: 500;
+                }
+
+                > a.dropdown-item:hover,
+                > a.dropdown-item:focus {
+                    background-color: var(--srcc-surface-alt) !important;
+                    color: var(--srcc-navy) !important;
+                }
+
+                > .dropdown-divider {
+                    border-top: 1px solid var(--srcc-border);
+                    background-color: transparent;
+                    margin: 6px 4px;
+                }
+            }
+        }
+    }
+
+    a:not(.dropdown-menu a) {
+        color: var(--srcc-text);
+    }
+
+    .caret {
+        border-top-color: var(--srcc-muted);
+    }
+
+    .dropdown.account > a,
+    .dropdown.account.open > a,
+    .dropdown.account > a:hover,
+    .dropdown.account.open > a:hover {
+        background-color: transparent;
+    }
+
+    .dropdown.account.open > a {
+        background-color: var(--srcc-surface-alt);
+    }
+
+    .dropdown-menu {
+        border: 1px solid var(--srcc-border);
+        border-radius: 12px;
+        box-shadow: var(--srcc-shadow);
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Navy navigation bar
+// ---------------------------------------------------------------------------
+
+#topbar-second {
+    top: 76px;
+    height: 52px;
+    background-color: var(--srcc-navy);
+    background-image: linear-gradient(90deg, #0a2240 0%, #103760 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 6px 18px rgba(7, 26, 51, 0.18);
+    z-index: 1029;
+
+    > .container {
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+        gap: 12px;
+        height: 52px;
+    }
+
+    ul.nav {
+        display: flex;
+        float: none;
+        align-items: stretch;
+        height: 52px;
+    }
+
+    ul.nav > li {
+        display: flex;
+        float: none;
+        align-items: stretch;
+    }
+
+    #top-menu-nav {
+        flex: 1 1 auto;
+        flex-wrap: wrap;
+        align-content: flex-start;
+        min-width: 0;
+        height: 52px;
+    }
+
+    #search-menu-nav {
+        flex: 0 0 auto;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+    }
+
+    #top-menu-nav > li > a.nav-link,
+    #space-menu,
+    #search-menu,
+    #top-menu-sub > a.nav-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        height: 52px;
+        min-height: 52px;
+        padding: 0 14px;
+        border: 0;
+        border-top: 3px solid transparent;
+        border-bottom: 3px solid transparent;
+        border-radius: 0;
+        background: transparent;
+        color: rgba(255, 255, 255, 0.82) !important;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        letter-spacing: 0.015em;
+        line-height: 1.2;
+        text-align: left;
+        text-shadow: none;
+        text-transform: none;
+        white-space: nowrap;
+    }
+
+    #top-menu-nav > li > a.nav-link > br,
+    #space-menu br,
+    #top-menu-sub > a.nav-link > br {
+        display: none;
+    }
+
+    #top-menu-nav > li > a.nav-link > i,
+    #space-menu i,
+    #top-menu-sub > a.nav-link > i {
+        width: auto;
+        margin: 0;
+        font-size: 0.875rem;
+        line-height: 1;
+        opacity: 0.92;
+    }
+
+    #top-menu-nav > li > a.nav-link:hover,
+    #top-menu-nav > li > a.nav-link:focus-visible,
+    #space-menu:hover,
+    #space-menu:focus-visible,
+    #search-menu:hover,
+    #search-menu:focus-visible,
+    #top-menu-sub > a.nav-link:hover,
+    #top-menu-sub > a.nav-link:focus-visible {
+        border-bottom-color: rgba(255, 255, 255, 0.28);
+        background-color: rgba(255, 255, 255, 0.07);
+        color: #ffffff !important;
+    }
+
+    #top-menu-nav > li > a.nav-link.active {
+        border-bottom-color: var(--srcc-orange);
+        background-color: rgba(255, 255, 255, 0.08);
+        color: #ffffff !important;
+    }
+
+    #top-menu-sub > a.nav-link {
+        color: #ffffff !important;
+    }
+
+    #space-menu {
+        > .no-space {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        > span {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        img {
+            width: 24px !important;
+            height: 24px !important;
+            border-radius: 6px;
+            object-fit: cover;
+        }
+
+        &::after {
+            border-top-color: rgba(255, 255, 255, 0.7);
+        }
+    }
+
+    #search-menu {
+        padding: 0 13px;
+
+        &::after {
+            display: none;
+        }
+    }
+
+    #search-menu-nav .dropdown-menu {
+        right: 0;
+        left: auto;
+        margin-top: 0;
+        border: 1px solid var(--srcc-border);
+        border-radius: 12px;
+        box-shadow: var(--srcc-shadow);
+    }
+
+    #space-menu-dropdown {
+        width: 400px;
+        max-width: calc(100vw - 24px);
+    }
+
+    #dropdown-search {
+        width: 360px;
+        max-width: calc(100vw - 24px);
+    }
+
+    #top-menu-sub-dropdown {
+        min-width: 200px;
+        padding: 6px 0 !important;
+        overflow: hidden;
+        border: 1px solid var(--srcc-border);
+        border-radius: 12px;
+        box-shadow: var(--srcc-shadow);
+    }
+
+    #top-menu-sub-dropdown > .top-menu-item > a.nav-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: auto;
+        min-height: 0;
+        padding: 9px 16px;
+        border: 0;
+        border-left: 3px solid transparent;
+        background-color: #ffffff !important;
+        color: var(--srcc-text) !important;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        line-height: 1.3;
+        text-align: left;
+        text-transform: none;
+
+        &:hover,
+        &:focus-visible {
+            border-left-color: var(--srcc-orange);
+            background-color: var(--srcc-surface-alt) !important;
+            color: var(--srcc-navy) !important;
+        }
+
+        &.active {
+            border-left-color: var(--srcc-orange);
+            background-color: var(--srcc-orange-soft) !important;
+            color: var(--srcc-navy) !important;
+            font-weight: 600;
+        }
+
+        > br {
+            display: none;
+        }
+
+        > i {
+            width: 16px;
+            margin: 0;
+            font-size: 0.875rem;
+            line-height: 1;
+            text-align: center;
+        }
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Shared panels and controls
+// ---------------------------------------------------------------------------
+
+.panel {
+    border: 1px solid var(--srcc-border);
+    border-radius: 14px;
+    background-color: var(--srcc-surface);
+    box-shadow: var(--srcc-shadow-sm);
+}
+
+.panel .panel-heading {
+    border-radius: 14px 14px 0 0;
+    font-weight: 600;
+}
+
+.panel-default > .panel-heading {
+    background-color: var(--srcc-surface);
+}
+
+.dropdown-menu {
+    border-color: var(--srcc-border);
+}
+
+// ---------------------------------------------------------------------------
+// Authentication screens
+// ---------------------------------------------------------------------------
+
+body.login-container,
+body.srcc-login-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 0;
+    background-color: #eef2f7;
+    background-image:
+        radial-gradient(circle at 12% 18%, rgba(232, 119, 34, 0.13), transparent 36%),
+        radial-gradient(circle at 88% 8%, rgba(11, 37, 69, 0.15), transparent 42%),
+        linear-gradient(180deg, #f7f9fc 0%, #edf1f6 100%);
+    background-size: auto;
+    color: var(--srcc-text);
+}
+
+.srcc-login-main {
+    display: flex;
+    flex: 1 0 auto;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 16px;
+}
+
+.srcc-login-footer {
+    flex: 0 0 auto;
+    padding: 0 16px 18px;
+    color: var(--srcc-muted);
+    font-size: 0.75rem;
+    text-align: center;
+
+    .powered,
+    .powered a {
+        color: var(--srcc-muted) !important;
+    }
+}
+
+// Core auth styles paint `.text` and the language chooser with the primary
+// contrast colour (white). The SRCC auth pages use a light surface instead.
+.srcc-login-body .container .text,
+.srcc-login-body .container .text a {
+    color: var(--srcc-muted) !important;
+}
+
+.srcc-login-body .language-chooser .language-chooser-toggle {
+    color: var(--srcc-muted) !important;
+    opacity: 1;
+
+    &:hover,
+    &:focus,
+    &[aria-expanded="true"] {
+        background-color: var(--srcc-surface-alt);
+        color: var(--srcc-navy) !important;
+        opacity: 1;
+    }
+}
+
+.srcc-auth-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    width: 100%;
+    max-width: 1120px;
+    min-height: 580px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 24px;
+    background: #ffffff;
+    box-shadow: 0 30px 70px rgba(7, 26, 51, 0.18);
+}
+
+.srcc-auth-hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 44px;
+    overflow: hidden;
+    background-color: var(--srcc-navy);
+    background-image:
+        radial-gradient(circle at 90% 0%, rgba(232, 119, 34, 0.34), transparent 42%),
+        linear-gradient(150deg, #071a33 0%, #0b2545 55%, #12365f 100%);
+    color: #ffffff;
+
+    &::before,
+    &::after {
+        position: absolute;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 50%;
+        content: "";
+        pointer-events: none;
+    }
+
+    &::before {
+        right: -110px;
+        bottom: -140px;
+        width: 340px;
+        height: 340px;
+    }
+
+    &::after {
+        right: -40px;
+        bottom: -70px;
+        width: 200px;
+        height: 200px;
+        border-color: rgba(232, 119, 34, 0.32);
+    }
+
+    .srcc-brand,
+    .srcc-brand:hover {
+        position: relative;
+        z-index: 1;
+        color: #ffffff;
+    }
+
+    .srcc-brand-mark {
+        width: 44px;
+        height: 44px;
+    }
+
+    .srcc-brand-title {
+        color: #ffffff;
+    }
+
+    .srcc-brand-subtitle {
+        color: rgba(255, 255, 255, 0.72);
+    }
+}
+
+.srcc-auth-hero-copy {
+    position: relative;
+    z-index: 1;
+
+    h1 {
+        max-width: 420px;
+        margin: 10px 0 14px;
+        color: #ffffff !important;
+        font-size: 2.15rem;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        line-height: 1.12;
+    }
+
+    p {
+        max-width: 430px;
+        margin: 0 0 24px;
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 0.95rem;
+        line-height: 1.65;
+    }
+}
+
+.srcc-auth-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #f6a15e;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    &::before {
+        display: inline-block;
+        width: 22px;
+        height: 2px;
+        background: var(--srcc-orange);
+        content: "";
+    }
+}
+
+.srcc-auth-features {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        color: rgba(255, 255, 255, 0.88);
+        font-size: 0.85rem;
+        line-height: 1.45;
+    }
+
+    i {
+        display: inline-flex;
+        flex: 0 0 auto;
+        align-items: center;
+        justify-content: center;
+        width: 22px;
+        height: 22px;
+        margin-top: 1px;
+        border-radius: 50%;
+        background: rgba(232, 119, 34, 0.2);
+        color: #f6a15e;
+        font-size: 0.65rem;
+    }
+}
+
+.srcc-auth-hero-foot {
+    position: relative;
+    z-index: 1;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+}
+
+.srcc-auth-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 44px;
+    background: #ffffff;
+}
+
+.srcc-auth-card {
+    width: 100%;
+}
+
+.srcc-auth-title {
+    margin: 0 0 6px;
+    color: var(--srcc-navy) !important;
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+// Core styles force white headings inside `.login-container`; restore the
+// navy heading colour on the light auth card (split and non-split pages).
+.srcc-login-body .srcc-auth-title,
+.srcc-login-body .container.container-login h1,
+.srcc-login-body .container.container-login h2 {
+    color: var(--srcc-navy) !important;
+}
+
+.srcc-auth-subtitle {
+    margin: 0 0 24px;
+    color: var(--srcc-muted);
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+.srcc-auth-panel p.mb-2 {
+    margin-bottom: 6px !important;
+    color: var(--srcc-navy);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.srcc-auth-panel .form-control {
+    height: 44px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.srcc-auth-panel .btn {
+    min-height: 42px;
+    border-radius: 10px;
+}
+
+.srcc-auth-panel .btn-primary {
+    box-shadow: 0 8px 18px rgba(11, 37, 69, 0.2);
+}
+
+.srcc-auth-panel .btn-light {
+    border: 1px solid var(--srcc-border);
+    background: var(--srcc-surface-alt);
+    color: var(--srcc-navy);
+}
+
+.srcc-auth-panel .btn-light:hover {
+    border-color: var(--srcc-border-strong);
+    background: #eef2f7;
+}
+
+.srcc-auth-alt {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--srcc-border);
+}
+
+.srcc-auth-alt-title {
+    margin-bottom: 12px;
+    color: var(--srcc-muted);
+    font-size: 0.78rem;
+    text-align: center;
+}
+
+.srcc-auth-lang {
+    margin-top: 22px;
+
+    .language-chooser-toggle {
+        color: var(--srcc-muted);
+        font-size: 0.76rem;
+
+        &:hover,
+        &:focus,
+        &[aria-expanded="true"] {
+            background-color: var(--srcc-surface-alt);
+            color: var(--srcc-navy);
+        }
+    }
+}
+
+.srcc-auth-user {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    margin-bottom: 18px;
+    color: var(--srcc-muted);
+    font-size: 0.82rem;
+
+    #login_username {
+        display: inline-block;
+        flex: 0 1 auto;
+        width: auto;
+        max-width: 100%;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: var(--srcc-navy);
+        font-size: 0.82rem;
+        box-shadow: none;
+    }
+}
+
+.srcc-auth-panel #account-login-form .form-check {
+    margin-bottom: 16px;
+    font-size: 0.82rem;
+}
+
+// Non-split auth pages (registration, password recovery, etc.) inherit the theme
+// shell but keep HumHub's standard centered card layout.
+.srcc-login-body .container.container-login {
+    max-width: 520px;
+    padding: 20px 16px;
+}
+
+.srcc-login-body .container.container-login .srcc-brand {
+    margin-bottom: 22px;
+}
+
+.srcc-login-body .container.container-login .panel {
+    border: 1px solid var(--srcc-border);
+    border-radius: 16px;
+    box-shadow: var(--srcc-shadow);
+}
+
+// ---------------------------------------------------------------------------
+// Responsive header
+// ---------------------------------------------------------------------------
+
+@media (max-width: 991.98px) {
+    #topbar-first {
+        height: 64px;
+
+        > .container {
+            gap: 8px;
+        }
+
+        .srcc-brand {
+            gap: 8px;
+        }
+
+        .srcc-brand-mark {
+            width: 32px;
+            height: 32px;
+        }
+
+        .srcc-brand-title {
+            font-size: 0.95rem;
+        }
+
+        .srcc-brand-subtitle {
+            font-size: 0.58rem;
+        }
+
+        .topbar-actions .nav > .account {
+            height: 64px;
+        }
+
+        .topbar-actions .account .dropdown-toggle {
+            padding: 4px 6px;
+        }
+
+        .notifications .btn-group > a {
+            width: 36px;
+            height: 36px;
+        }
+
+        .notifications .dropdown-menu {
+            top: calc(100% + 20px);
+        }
+    }
+
+    #topbar-second {
+        top: 64px;
+        height: 50px;
+
+        > .container {
+            height: 50px;
+            gap: 6px;
+        }
+
+        ul.nav,
+        #top-menu-nav {
+            height: 50px;
+        }
+
+        #top-menu-nav > li > a.nav-link,
+        #space-menu,
+        #search-menu,
+        #top-menu-sub > a.nav-link {
+            gap: 6px;
+            height: 50px;
+            min-height: 50px;
+            padding: 0 11px;
+            font-size: 0.78rem;
+        }
+
+        #search-menu {
+            padding: 0 11px;
+        }
+    }
+}
+
+@media (max-width: 860px) {
+    .srcc-auth-shell {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        min-height: 0;
+    }
+
+    .srcc-auth-hero {
+        gap: 18px;
+        padding: 26px 26px 24px;
+
+        &::before,
+        &::after {
+            display: none;
+        }
+    }
+
+    .srcc-auth-hero-copy {
+        h1 {
+            margin-bottom: 0;
+            font-size: 1.45rem;
+        }
+
+        p {
+            display: none;
+        }
+    }
+
+    .srcc-auth-features,
+    .srcc-auth-hero-foot {
+        display: none;
+    }
+
+    .srcc-auth-panel {
+        padding: 28px 26px 30px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .srcc-login-main {
+        align-items: flex-start;
+        padding: 16px 12px;
+    }
+
+    .srcc-auth-shell {
+        border-radius: 18px;
+    }
+
+    .srcc-auth-hero {
+        padding: 20px 20px 18px;
+    }
+
+    .srcc-auth-hero-copy h1 {
+        font-size: 1.25rem;
+    }
+
+    .srcc-auth-panel {
+        padding: 22px 20px 24px;
+    }
+
+    .srcc-auth-title {
+        font-size: 1.3rem;
+    }
+
+    #topbar-first .topbar-brand {
+        min-width: 0;
+    }
+
+    // On narrow phones the 300-400px notification panel cannot anchor to the
+    // bell without clipping off the left edge; span the viewport below the header.
+    #topbar-first .notifications .dropdown-menu {
+        position: fixed;
+        top: 72px;
+        right: 12px;
+        left: 12px !important;
+        width: auto !important;
+        max-width: none;
+        margin: 0 !important;
+
+        .arrow {
+            display: none;
+        }
+    }
+}

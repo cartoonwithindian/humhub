@@ -2,3 +2,7 @@
 *
 # Except this file
 !.gitignore
+
+# Track the custom Alumni module
+!alumni/
+!alumni/**
