@@ -1,22 +1,22 @@
-// SRCC Alumni Portal – theme overrides
+// DBIT Alumni Portal – theme overrides
 // Loaded after the core HumHub stylesheet, so selectors here refine the shell,
 // navigation, authentication screens and shared cards without touching core files.
 
 :root {
-    --srcc-navy: #0b2545;
-    --srcc-navy-600: #12365f;
-    --srcc-navy-900: #071a33;
-    --srcc-orange: #e87722;
-    --srcc-orange-strong: #c4610a;
-    --srcc-orange-soft: #fff3e8;
-    --srcc-surface: #ffffff;
-    --srcc-surface-alt: #f7f9fc;
-    --srcc-border: #e2e8f0;
-    --srcc-border-strong: #cbd5e1;
-    --srcc-text: #1f2d3d;
-    --srcc-muted: #5c6b7a;
-    --srcc-shadow-sm: 0 1px 2px rgba(7, 26, 51, 0.06);
-    --srcc-shadow: 0 12px 34px rgba(7, 26, 51, 0.1);
+    --dbit-navy: #0b2545;
+    --dbit-navy-600: #12365f;
+    --dbit-navy-900: #071a33;
+    --dbit-orange: #e87722;
+    --dbit-orange-strong: #c4610a;
+    --dbit-orange-soft: #fff3e8;
+    --dbit-surface: #ffffff;
+    --dbit-surface-alt: #f7f9fc;
+    --dbit-border: #e2e8f0;
+    --dbit-border-strong: #cbd5e1;
+    --dbit-text: #1f2d3d;
+    --dbit-muted: #5c6b7a;
+    --dbit-shadow-sm: 0 1px 2px rgba(7, 26, 51, 0.06);
+    --dbit-shadow: 0 12px 34px rgba(7, 26, 51, 0.1);
     --hh-fixed-header-height: 128px;
 }
 
@@ -28,7 +28,7 @@
 
 body {
     background-color: var(--bs-body-bg);
-    color: var(--srcc-text);
+    color: var(--dbit-text);
     -webkit-font-smoothing: antialiased;
 }
 
@@ -46,7 +46,7 @@ a {
 
 .form-control,
 .form-select {
-    border-color: var(--srcc-border);
+    border-color: var(--dbit-border);
 }
 
 .form-control:focus,
@@ -55,22 +55,22 @@ a {
     box-shadow: 0 0 0 3px rgba(232, 119, 34, 0.15);
 }
 
-// Shared SRCC wordmark (header + auth screens)
-.srcc-brand {
+// Shared DBIT wordmark (header + auth screens)
+.dbit-brand {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: var(--srcc-navy);
+    color: var(--dbit-navy);
     text-decoration: none;
 
     &:hover,
     &:focus {
-        color: var(--srcc-navy);
+        color: var(--dbit-navy);
         text-decoration: none;
     }
 }
 
-.srcc-brand-mark {
+.dbit-brand-mark {
     display: inline-flex;
     flex: 0 0 auto;
     width: 38px;
@@ -83,23 +83,23 @@ a {
     }
 }
 
-.srcc-brand-text {
+.dbit-brand-text {
     display: flex;
     flex-direction: column;
     line-height: 1.05;
     text-align: left;
 }
 
-.srcc-brand-title {
+.dbit-brand-title {
     color: inherit;
     font-size: 1.05rem;
     font-weight: 800;
     letter-spacing: 0.02em;
 }
 
-.srcc-brand-subtitle {
+.dbit-brand-subtitle {
     margin-top: 2px;
-    color: var(--srcc-muted);
+    color: var(--dbit-muted);
     font-size: 0.66rem;
     font-weight: 600;
     letter-spacing: 0.09em;
@@ -114,9 +114,9 @@ a {
     height: 76px;
     background-color: #ffffff;
     background-image: none;
-    border-bottom: 1px solid var(--srcc-border);
+    border-bottom: 1px solid var(--dbit-border);
     box-shadow: 0 2px 12px rgba(7, 26, 51, 0.05);
-    color: var(--srcc-text);
+    color: var(--dbit-text);
     z-index: 1030;
 
     > .container {
@@ -163,7 +163,7 @@ a {
             padding: 0;
             border-radius: 10px;
             background: transparent;
-            color: var(--srcc-navy) !important;
+            color: var(--dbit-navy) !important;
             text-align: center;
 
             i {
@@ -172,7 +172,7 @@ a {
 
             &:hover,
             &:focus-visible {
-                background-color: var(--srcc-surface-alt);
+                background-color: var(--dbit-surface-alt);
             }
         }
 
@@ -192,10 +192,10 @@ a {
             width: 380px;
             max-width: calc(100vw - 24px);
             margin-left: 0 !important;
-            border: 1px solid var(--srcc-border);
+            border: 1px solid var(--dbit-border);
             border-radius: 12px;
             background-color: #ffffff;
-            box-shadow: var(--srcc-shadow);
+            box-shadow: var(--dbit-shadow);
 
             .arrow {
                 border-bottom-color: #ffffff;
@@ -227,24 +227,24 @@ a {
             gap: 10px;
             padding: 6px 8px;
             border-radius: 12px;
-            color: var(--srcc-text) !important;
+            color: var(--dbit-text) !important;
             line-height: 1.15;
 
             &:hover,
             &:focus-visible {
-                background-color: var(--srcc-surface-alt);
+                background-color: var(--dbit-surface-alt);
             }
         }
 
         .account .user-title {
             max-width: 180px;
-            color: var(--srcc-muted);
+            color: var(--dbit-muted);
             font-size: 0.72rem;
             text-align: right;
 
             strong {
                 display: block;
-                color: var(--srcc-navy);
+                color: var(--dbit-navy);
                 font-size: 0.82rem;
             }
 
@@ -268,23 +268,23 @@ a {
                 height: 38px !important;
                 border: 2px solid #ffffff;
                 border-radius: 50% !important;
-                box-shadow: 0 0 0 1px var(--srcc-border);
+                box-shadow: 0 0 0 1px var(--dbit-border);
                 object-fit: cover;
             }
         }
 
         .caret {
             margin-left: 2px;
-            border-top-color: var(--srcc-muted);
+            border-top-color: var(--dbit-muted);
         }
 
         .dropdown-menu {
             min-width: 220px;
             margin-top: 2px;
             padding: 8px;
-            border: 1px solid var(--srcc-border);
+            border: 1px solid var(--dbit-border);
             border-radius: 12px;
-            box-shadow: var(--srcc-shadow);
+            box-shadow: var(--dbit-shadow);
 
             .dropdown-item {
                 padding: 8px 12px;
@@ -295,8 +295,8 @@ a {
 
             .dropdown-item:hover,
             .dropdown-item:focus {
-                background-color: var(--srcc-surface-alt);
-                color: var(--srcc-navy);
+                background-color: var(--dbit-surface-alt);
+                color: var(--dbit-navy);
             }
 
             .dropdown-divider {
@@ -306,10 +306,10 @@ a {
         }
 
         // Core styles paint `.account .dropdown-menu` navy with white links
-        // (meant for the dark topbar). The SRCC header is white, so restore a
+        // (meant for the dark topbar). The DBIT header is white, so restore a
         // light menu with dark text and a soft hover state.
         .account .dropdown-menu {
-            border: 1px solid var(--srcc-border);
+            border: 1px solid var(--dbit-border);
             border-radius: 12px;
             background-color: #ffffff;
 
@@ -318,27 +318,27 @@ a {
 
                 &:hover,
                 &.selected {
-                    border-left-color: var(--srcc-orange);
-                    background-color: var(--srcc-surface-alt) !important;
-                    color: var(--srcc-navy) !important;
+                    border-left-color: var(--dbit-orange);
+                    background-color: var(--dbit-surface-alt) !important;
+                    color: var(--dbit-navy) !important;
                 }
 
                 > a,
                 > a.link {
                     padding: 8px 12px;
-                    color: var(--srcc-text) !important;
+                    color: var(--dbit-text) !important;
                     font-size: 0.85rem;
                     font-weight: 500;
                 }
 
                 > a.dropdown-item:hover,
                 > a.dropdown-item:focus {
-                    background-color: var(--srcc-surface-alt) !important;
-                    color: var(--srcc-navy) !important;
+                    background-color: var(--dbit-surface-alt) !important;
+                    color: var(--dbit-navy) !important;
                 }
 
                 > .dropdown-divider {
-                    border-top: 1px solid var(--srcc-border);
+                    border-top: 1px solid var(--dbit-border);
                     background-color: transparent;
                     margin: 6px 4px;
                 }
@@ -347,11 +347,11 @@ a {
     }
 
     a:not(.dropdown-menu a) {
-        color: var(--srcc-text);
+        color: var(--dbit-text);
     }
 
     .caret {
-        border-top-color: var(--srcc-muted);
+        border-top-color: var(--dbit-muted);
     }
 
     .dropdown.account > a,
@@ -362,13 +362,13 @@ a {
     }
 
     .dropdown.account.open > a {
-        background-color: var(--srcc-surface-alt);
+        background-color: var(--dbit-surface-alt);
     }
 
     .dropdown-menu {
-        border: 1px solid var(--srcc-border);
+        border: 1px solid var(--dbit-border);
         border-radius: 12px;
-        box-shadow: var(--srcc-shadow);
+        box-shadow: var(--dbit-shadow);
     }
 }
 
@@ -379,7 +379,7 @@ a {
 #topbar-second {
     top: 76px;
     height: 52px;
-    background-color: var(--srcc-navy);
+    background-color: var(--dbit-navy);
     background-image: linear-gradient(90deg, #0a2240 0%, #103760 100%);
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     box-shadow: 0 6px 18px rgba(7, 26, 51, 0.18);
@@ -476,7 +476,7 @@ a {
     }
 
     #top-menu-nav > li > a.nav-link.active {
-        border-bottom-color: var(--srcc-orange);
+        border-bottom-color: var(--dbit-orange);
         background-color: rgba(255, 255, 255, 0.08);
         color: #ffffff !important;
     }
@@ -521,9 +521,9 @@ a {
         right: 0;
         left: auto;
         margin-top: 0;
-        border: 1px solid var(--srcc-border);
+        border: 1px solid var(--dbit-border);
         border-radius: 12px;
-        box-shadow: var(--srcc-shadow);
+        box-shadow: var(--dbit-shadow);
     }
 
     #space-menu-dropdown {
@@ -540,9 +540,9 @@ a {
         min-width: 200px;
         padding: 6px 0 !important;
         overflow: hidden;
-        border: 1px solid var(--srcc-border);
+        border: 1px solid var(--dbit-border);
         border-radius: 12px;
-        box-shadow: var(--srcc-shadow);
+        box-shadow: var(--dbit-shadow);
     }
 
     #top-menu-sub-dropdown > .top-menu-item > a.nav-link {
@@ -555,7 +555,7 @@ a {
         border: 0;
         border-left: 3px solid transparent;
         background-color: #ffffff !important;
-        color: var(--srcc-text) !important;
+        color: var(--dbit-text) !important;
         font-size: 0.8125rem;
         font-weight: 500;
         line-height: 1.3;
@@ -564,15 +564,15 @@ a {
 
         &:hover,
         &:focus-visible {
-            border-left-color: var(--srcc-orange);
-            background-color: var(--srcc-surface-alt) !important;
-            color: var(--srcc-navy) !important;
+            border-left-color: var(--dbit-orange);
+            background-color: var(--dbit-surface-alt) !important;
+            color: var(--dbit-navy) !important;
         }
 
         &.active {
-            border-left-color: var(--srcc-orange);
-            background-color: var(--srcc-orange-soft) !important;
-            color: var(--srcc-navy) !important;
+            border-left-color: var(--dbit-orange);
+            background-color: var(--dbit-orange-soft) !important;
+            color: var(--dbit-navy) !important;
             font-weight: 600;
         }
 
@@ -595,10 +595,10 @@ a {
 // ---------------------------------------------------------------------------
 
 .panel {
-    border: 1px solid var(--srcc-border);
+    border: 1px solid var(--dbit-border);
     border-radius: 14px;
-    background-color: var(--srcc-surface);
-    box-shadow: var(--srcc-shadow-sm);
+    background-color: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow-sm);
 }
 
 .panel .panel-heading {
@@ -607,11 +607,11 @@ a {
 }
 
 .panel-default > .panel-heading {
-    background-color: var(--srcc-surface);
+    background-color: var(--dbit-surface);
 }
 
 .dropdown-menu {
-    border-color: var(--srcc-border);
+    border-color: var(--dbit-border);
 }
 
 // ---------------------------------------------------------------------------
@@ -619,7 +619,7 @@ a {
 // ---------------------------------------------------------------------------
 
 body.login-container,
-body.srcc-login-body {
+body.dbit-login-body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -631,10 +631,10 @@ body.srcc-login-body {
         radial-gradient(circle at 88% 8%, rgba(11, 37, 69, 0.15), transparent 42%),
         linear-gradient(180deg, #f7f9fc 0%, #edf1f6 100%);
     background-size: auto;
-    color: var(--srcc-text);
+    color: var(--dbit-text);
 }
 
-.srcc-login-main {
+.dbit-login-main {
     display: flex;
     flex: 1 0 auto;
     align-items: center;
@@ -642,40 +642,40 @@ body.srcc-login-body {
     padding: 28px 16px;
 }
 
-.srcc-login-footer {
+.dbit-login-footer {
     flex: 0 0 auto;
     padding: 0 16px 18px;
-    color: var(--srcc-muted);
+    color: var(--dbit-muted);
     font-size: 0.75rem;
     text-align: center;
 
     .powered,
     .powered a {
-        color: var(--srcc-muted) !important;
+        color: var(--dbit-muted) !important;
     }
 }
 
 // Core auth styles paint `.text` and the language chooser with the primary
-// contrast colour (white). The SRCC auth pages use a light surface instead.
-.srcc-login-body .container .text,
-.srcc-login-body .container .text a {
-    color: var(--srcc-muted) !important;
+// contrast colour (white). The DBIT auth pages use a light surface instead.
+.dbit-login-body .container .text,
+.dbit-login-body .container .text a {
+    color: var(--dbit-muted) !important;
 }
 
-.srcc-login-body .language-chooser .language-chooser-toggle {
-    color: var(--srcc-muted) !important;
+.dbit-login-body .language-chooser .language-chooser-toggle {
+    color: var(--dbit-muted) !important;
     opacity: 1;
 
     &:hover,
     &:focus,
     &[aria-expanded="true"] {
-        background-color: var(--srcc-surface-alt);
-        color: var(--srcc-navy) !important;
+        background-color: var(--dbit-surface-alt);
+        color: var(--dbit-navy) !important;
         opacity: 1;
     }
 }
 
-.srcc-auth-shell {
+.dbit-auth-shell {
     display: grid;
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
     width: 100%;
@@ -688,7 +688,7 @@ body.srcc-login-body {
     box-shadow: 0 30px 70px rgba(7, 26, 51, 0.18);
 }
 
-.srcc-auth-hero {
+.dbit-auth-hero {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -696,7 +696,7 @@ body.srcc-login-body {
     gap: 32px;
     padding: 44px;
     overflow: hidden;
-    background-color: var(--srcc-navy);
+    background-color: var(--dbit-navy);
     background-image:
         radial-gradient(circle at 90% 0%, rgba(232, 119, 34, 0.34), transparent 42%),
         linear-gradient(150deg, #071a33 0%, #0b2545 55%, #12365f 100%);
@@ -726,28 +726,28 @@ body.srcc-login-body {
         border-color: rgba(232, 119, 34, 0.32);
     }
 
-    .srcc-brand,
-    .srcc-brand:hover {
+    .dbit-brand,
+    .dbit-brand:hover {
         position: relative;
         z-index: 1;
         color: #ffffff;
     }
 
-    .srcc-brand-mark {
+    .dbit-brand-mark {
         width: 44px;
         height: 44px;
     }
 
-    .srcc-brand-title {
+    .dbit-brand-title {
         color: #ffffff;
     }
 
-    .srcc-brand-subtitle {
+    .dbit-brand-subtitle {
         color: rgba(255, 255, 255, 0.72);
     }
 }
 
-.srcc-auth-hero-copy {
+.dbit-auth-hero-copy {
     position: relative;
     z-index: 1;
 
@@ -770,7 +770,7 @@ body.srcc-login-body {
     }
 }
 
-.srcc-auth-eyebrow {
+.dbit-auth-eyebrow {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -784,12 +784,12 @@ body.srcc-login-body {
         display: inline-block;
         width: 22px;
         height: 2px;
-        background: var(--srcc-orange);
+        background: var(--dbit-orange);
         content: "";
     }
 }
 
-.srcc-auth-features {
+.dbit-auth-features {
     display: grid;
     gap: 12px;
     margin: 0;
@@ -820,7 +820,7 @@ body.srcc-login-body {
     }
 }
 
-.srcc-auth-hero-foot {
+.dbit-auth-hero-foot {
     position: relative;
     z-index: 1;
     color: rgba(255, 255, 255, 0.55);
@@ -828,7 +828,7 @@ body.srcc-login-body {
     letter-spacing: 0.04em;
 }
 
-.srcc-auth-panel {
+.dbit-auth-panel {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -836,13 +836,13 @@ body.srcc-login-body {
     background: #ffffff;
 }
 
-.srcc-auth-card {
+.dbit-auth-card {
     width: 100%;
 }
 
-.srcc-auth-title {
+.dbit-auth-title {
     margin: 0 0 6px;
-    color: var(--srcc-navy) !important;
+    color: var(--dbit-navy) !important;
     font-size: 1.55rem;
     font-weight: 800;
     letter-spacing: -0.02em;
@@ -850,88 +850,88 @@ body.srcc-login-body {
 
 // Core styles force white headings inside `.login-container`; restore the
 // navy heading colour on the light auth card (split and non-split pages).
-.srcc-login-body .srcc-auth-title,
-.srcc-login-body .container.container-login h1,
-.srcc-login-body .container.container-login h2 {
-    color: var(--srcc-navy) !important;
+.dbit-login-body .dbit-auth-title,
+.dbit-login-body .container.container-login h1,
+.dbit-login-body .container.container-login h2 {
+    color: var(--dbit-navy) !important;
 }
 
-.srcc-auth-subtitle {
+.dbit-auth-subtitle {
     margin: 0 0 24px;
-    color: var(--srcc-muted);
+    color: var(--dbit-muted);
     font-size: 0.86rem;
     line-height: 1.55;
 }
 
-.srcc-auth-panel p.mb-2 {
+.dbit-auth-panel p.mb-2 {
     margin-bottom: 6px !important;
-    color: var(--srcc-navy);
+    color: var(--dbit-navy);
     font-size: 0.78rem;
     font-weight: 600;
     letter-spacing: 0.02em;
 }
 
-.srcc-auth-panel .form-control {
+.dbit-auth-panel .form-control {
     height: 44px;
     border-radius: 10px;
     font-size: 0.9rem;
 }
 
-.srcc-auth-panel .btn {
+.dbit-auth-panel .btn {
     min-height: 42px;
     border-radius: 10px;
 }
 
-.srcc-auth-panel .btn-primary {
+.dbit-auth-panel .btn-primary {
     box-shadow: 0 8px 18px rgba(11, 37, 69, 0.2);
 }
 
-.srcc-auth-panel .btn-light {
-    border: 1px solid var(--srcc-border);
-    background: var(--srcc-surface-alt);
-    color: var(--srcc-navy);
+.dbit-auth-panel .btn-light {
+    border: 1px solid var(--dbit-border);
+    background: var(--dbit-surface-alt);
+    color: var(--dbit-navy);
 }
 
-.srcc-auth-panel .btn-light:hover {
-    border-color: var(--srcc-border-strong);
+.dbit-auth-panel .btn-light:hover {
+    border-color: var(--dbit-border-strong);
     background: #eef2f7;
 }
 
-.srcc-auth-alt {
+.dbit-auth-alt {
     margin-top: 24px;
     padding-top: 20px;
-    border-top: 1px solid var(--srcc-border);
+    border-top: 1px solid var(--dbit-border);
 }
 
-.srcc-auth-alt-title {
+.dbit-auth-alt-title {
     margin-bottom: 12px;
-    color: var(--srcc-muted);
+    color: var(--dbit-muted);
     font-size: 0.78rem;
     text-align: center;
 }
 
-.srcc-auth-lang {
+.dbit-auth-lang {
     margin-top: 22px;
 
     .language-chooser-toggle {
-        color: var(--srcc-muted);
+        color: var(--dbit-muted);
         font-size: 0.76rem;
 
         &:hover,
         &:focus,
         &[aria-expanded="true"] {
-            background-color: var(--srcc-surface-alt);
-            color: var(--srcc-navy);
+            background-color: var(--dbit-surface-alt);
+            color: var(--dbit-navy);
         }
     }
 }
 
-.srcc-auth-user {
+.dbit-auth-user {
     display: flex;
     align-items: baseline;
     gap: 6px;
     margin-bottom: 18px;
-    color: var(--srcc-muted);
+    color: var(--dbit-muted);
     font-size: 0.82rem;
 
     #login_username {
@@ -942,32 +942,32 @@ body.srcc-login-body {
         padding: 0;
         border: 0;
         background: transparent;
-        color: var(--srcc-navy);
+        color: var(--dbit-navy);
         font-size: 0.82rem;
         box-shadow: none;
     }
 }
 
-.srcc-auth-panel #account-login-form .form-check {
+.dbit-auth-panel #account-login-form .form-check {
     margin-bottom: 16px;
     font-size: 0.82rem;
 }
 
 // Non-split auth pages (registration, password recovery, etc.) inherit the theme
 // shell but keep HumHub's standard centered card layout.
-.srcc-login-body .container.container-login {
+.dbit-login-body .container.container-login {
     max-width: 520px;
     padding: 20px 16px;
 }
 
-.srcc-login-body .container.container-login .srcc-brand {
+.dbit-login-body .container.container-login .dbit-brand {
     margin-bottom: 22px;
 }
 
-.srcc-login-body .container.container-login .panel {
-    border: 1px solid var(--srcc-border);
+.dbit-login-body .container.container-login .panel {
+    border: 1px solid var(--dbit-border);
     border-radius: 16px;
-    box-shadow: var(--srcc-shadow);
+    box-shadow: var(--dbit-shadow);
 }
 
 // ---------------------------------------------------------------------------
@@ -982,20 +982,20 @@ body.srcc-login-body {
             gap: 8px;
         }
 
-        .srcc-brand {
+        .dbit-brand {
             gap: 8px;
         }
 
-        .srcc-brand-mark {
+        .dbit-brand-mark {
             width: 32px;
             height: 32px;
         }
 
-        .srcc-brand-title {
+        .dbit-brand-title {
             font-size: 0.95rem;
         }
 
-        .srcc-brand-subtitle {
+        .dbit-brand-subtitle {
             font-size: 0.58rem;
         }
 
@@ -1049,13 +1049,13 @@ body.srcc-login-body {
 }
 
 @media (max-width: 860px) {
-    .srcc-auth-shell {
+    .dbit-auth-shell {
         grid-template-columns: 1fr;
         max-width: 520px;
         min-height: 0;
     }
 
-    .srcc-auth-hero {
+    .dbit-auth-hero {
         gap: 18px;
         padding: 26px 26px 24px;
 
@@ -1065,7 +1065,7 @@ body.srcc-login-body {
         }
     }
 
-    .srcc-auth-hero-copy {
+    .dbit-auth-hero-copy {
         h1 {
             margin-bottom: 0;
             font-size: 1.45rem;
@@ -1076,39 +1076,39 @@ body.srcc-login-body {
         }
     }
 
-    .srcc-auth-features,
-    .srcc-auth-hero-foot {
+    .dbit-auth-features,
+    .dbit-auth-hero-foot {
         display: none;
     }
 
-    .srcc-auth-panel {
+    .dbit-auth-panel {
         padding: 28px 26px 30px;
     }
 }
 
 @media (max-width: 575.98px) {
-    .srcc-login-main {
+    .dbit-login-main {
         align-items: flex-start;
         padding: 16px 12px;
     }
 
-    .srcc-auth-shell {
+    .dbit-auth-shell {
         border-radius: 18px;
     }
 
-    .srcc-auth-hero {
+    .dbit-auth-hero {
         padding: 20px 20px 18px;
     }
 
-    .srcc-auth-hero-copy h1 {
+    .dbit-auth-hero-copy h1 {
         font-size: 1.25rem;
     }
 
-    .srcc-auth-panel {
+    .dbit-auth-panel {
         padding: 22px 20px 24px;
     }
 
-    .srcc-auth-title {
+    .dbit-auth-title {
         font-size: 1.3rem;
     }
 

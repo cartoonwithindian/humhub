@@ -21,12 +21,12 @@ AppAsset::register($this);
     <meta charset="<?= Yii::$app->charset ?>">
 </head>
 
-<body class="login-container srcc-login-body">
+<body class="login-container dbit-login-body">
 <?php $this->beginBody() ?>
-<main class="srcc-login-main">
+<main class="dbit-login-main">
     <?= $content; ?>
 </main>
-<div class="srcc-login-footer">
+<div class="dbit-login-footer">
     <?= FooterMenu::widget(['location' => FooterMenu::LOCATION_LOGIN]); ?>
 </div>
 <?php $this->endBody() ?>

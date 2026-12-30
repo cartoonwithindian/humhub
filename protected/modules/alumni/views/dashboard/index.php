@@ -108,7 +108,7 @@ $kpiLabels = [
 <div class="alumni-dashboard">
     <header class="alumni-hero">
         <div class="alumni-hero-copy">
-            <span class="alumni-eyebrow alumni-eyebrow-light">SRCC Alumni Network</span>
+            <span class="alumni-eyebrow alumni-eyebrow-light">DBIT Alumni Network</span>
             <h1>Alumni Hub</h1>
             <p class="alumni-hero-sub mb-0">
                 Signed in as <?= Html::encode($displayName) ?>

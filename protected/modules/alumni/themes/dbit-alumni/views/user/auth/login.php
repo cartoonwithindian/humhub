@@ -19,15 +19,15 @@ $this->pageTitle = Yii::t('UserModule.auth', 'Sign In');
 /* @var $showLoginForm bool */
 
 ?>
-<div id="user-auth-login" class="srcc-auth-shell">
-    <section class="srcc-auth-hero" aria-label="<?= Html::encode(Yii::t('base', 'Welcome')) ?>">
+<div id="user-auth-login" class="dbit-auth-shell">
+    <section class="dbit-auth-hero" aria-label="<?= Html::encode(Yii::t('base', 'Welcome')) ?>">
         <?= SiteLogo::widget(['place' => SiteLogo::PLACE_LOGIN]) ?>
 
-        <div class="srcc-auth-hero-copy">
-            <span class="srcc-auth-eyebrow">SRCC Alumni Network</span>
+        <div class="dbit-auth-hero-copy">
+            <span class="dbit-auth-eyebrow">DBIT Alumni Network</span>
             <h1><?= Yii::t('UserModule.auth', 'Welcome to your alumni community') ?></h1>
             <p><?= Yii::t('UserModule.auth', 'Sign in to connect with classmates, follow official clubs and stay engaged with campus life.') ?></p>
-            <ul class="srcc-auth-features">
+            <ul class="dbit-auth-features">
                 <li>
                     <i class="fa fa-graduation-cap" aria-hidden="true"></i>
                     <span><?= Yii::t('UserModule.auth', 'Stay connected with alumni, students and faculty') ?></span>
@@ -43,13 +43,13 @@ $this->pageTitle = Yii::t('UserModule.auth', 'Sign In');
             </ul>
         </div>
 
-        <div class="srcc-auth-hero-foot">SRCC Alumni Portal</div>
+        <div class="dbit-auth-hero-foot">DBIT Alumni Portal</div>
     </section>
 
-    <section class="srcc-auth-panel" aria-label="<?= Html::encode(Yii::t('UserModule.auth', 'Sign In')) ?>">
-        <div class="srcc-auth-card animated bounceIn" id="login-form">
-            <h2 class="srcc-auth-title"><?= Yii::t('UserModule.auth', 'Sign In') ?></h2>
-            <p class="srcc-auth-subtitle"><?= Yii::t('UserModule.auth', 'Enter your username or email address to continue.') ?></p>
+    <section class="dbit-auth-panel" aria-label="<?= Html::encode(Yii::t('UserModule.auth', 'Sign In')) ?>">
+        <div class="dbit-auth-card animated bounceIn" id="login-form">
+            <h2 class="dbit-auth-title"><?= Yii::t('UserModule.auth', 'Sign In') ?></h2>
+            <p class="dbit-auth-subtitle"><?= Yii::t('UserModule.auth', 'Enter your username or email address to continue.') ?></p>
 
             <?php if (Yii::$app->session->hasFlash('error')): ?>
                 <?= Alert::danger(Yii::$app->session->getFlash('error'))->closeButton(false) ?>
@@ -83,9 +83,9 @@ $this->pageTitle = Yii::t('UserModule.auth', 'Sign In');
         </div>
 
         <?php if (AuthChoice::hasClients()): ?>
-            <div class="srcc-auth-alt" id="auth-choice-panel">
+            <div class="dbit-auth-alt" id="auth-choice-panel">
                 <?php if ($showLoginForm): ?>
-                    <p class="srcc-auth-alt-title mb-2">
+                    <p class="dbit-auth-alt-title mb-2">
                         <?= Yii::t('UserModule.auth', 'Or continue with') ?>
                     </p>
                 <?php endif; ?>
@@ -93,7 +93,7 @@ $this->pageTitle = Yii::t('UserModule.auth', 'Sign In');
             </div>
         <?php endif; ?>
 
-        <div class="srcc-auth-lang">
+        <div class="dbit-auth-lang">
             <?= LanguageChooser::widget(['vertical' => true]) ?>
         </div>
     </section>

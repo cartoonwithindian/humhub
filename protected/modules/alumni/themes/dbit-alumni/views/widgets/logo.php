@@ -4,7 +4,7 @@ use humhub\helpers\Html;
 use humhub\widgets\SiteLogo;
 
 /**
- * SRCC Alumni Portal branded logo (header + authentication screens).
+ * DBIT Alumni Portal branded logo (header + authentication screens).
  *
  * @var $place string
  * @var $maxWidth int
@@ -16,12 +16,12 @@ use humhub\widgets\SiteLogo;
 $mark = <<<'SVG'
 <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" focusable="false">
     <defs>
-        <linearGradient id="srcc-mark-bg" x1="0" y1="0" x2="1" y2="1">
+        <linearGradient id="dbit-mark-bg" x1="0" y1="0" x2="1" y2="1">
             <stop offset="0%" stop-color="#12365f"/>
             <stop offset="100%" stop-color="#071a33"/>
         </linearGradient>
     </defs>
-    <rect width="48" height="48" rx="13" fill="url(#srcc-mark-bg)"/>
+    <rect width="48" height="48" rx="13" fill="url(#dbit-mark-bg)"/>
     <path d="M9 18.4 24 11l15 7.4L24 25.8 9 18.4Z" fill="#e87722"/>
     <path d="M35.2 19.4v8.2" fill="none" stroke="#f6a15e" stroke-width="2.4" stroke-linecap="round"/>
     <circle cx="35.2" cy="29.4" r="2" fill="#f6a15e"/>
@@ -31,23 +31,23 @@ $mark = <<<'SVG'
 SVG;
 ?>
 <?php if ($place === SiteLogo::PLACE_TOP_MENU): ?>
-    <a class="navbar-brand srcc-brand" href="<?= Yii::$app->homeUrl ?>" id="text-logo"
+    <a class="navbar-brand dbit-brand" href="<?= Yii::$app->homeUrl ?>" id="text-logo"
        aria-label="<?= Html::encode(Yii::$app->name) ?> — Home">
-        <span class="srcc-brand-mark"><?= $mark ?></span>
-        <span class="srcc-brand-text">
-            <span class="srcc-brand-title">SRCC</span>
-            <span class="srcc-brand-subtitle">Alumni Portal</span>
+        <span class="dbit-brand-mark"><?= $mark ?></span>
+        <span class="dbit-brand-text">
+            <span class="dbit-brand-title">DBIT</span>
+            <span class="dbit-brand-subtitle">Alumni Portal</span>
         </span>
     </a>
 <?php endif; ?>
 
 <?php if ($place === SiteLogo::PLACE_LOGIN): ?>
-    <a class="srcc-brand srcc-auth-brand" href="<?= Yii::$app->homeUrl ?>" data-pjax-prevent
+    <a class="dbit-brand dbit-auth-brand" href="<?= Yii::$app->homeUrl ?>" data-pjax-prevent
        aria-label="<?= Html::encode(Yii::$app->name) ?> — Home">
-        <span class="srcc-brand-mark"><?= $mark ?></span>
-        <span class="srcc-brand-text">
-            <span class="srcc-brand-title">SRCC</span>
-            <span class="srcc-brand-subtitle">Alumni Portal</span>
+        <span class="dbit-brand-mark"><?= $mark ?></span>
+        <span class="dbit-brand-text">
+            <span class="dbit-brand-title">DBIT</span>
+            <span class="dbit-brand-subtitle">Alumni Portal</span>
         </span>
     </a>
 <?php endif; ?>
