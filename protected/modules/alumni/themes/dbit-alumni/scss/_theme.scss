@@ -266,10 +266,6 @@ a:focus {
         }
     }
 
-    .dbit-header-msg-icon-mobile {
-        display: none;
-    }
-
     .dbit-header-badge {
         display: inline-flex;
         align-items: center;
@@ -1459,50 +1455,16 @@ body.dbit-login-body {
         }
 
         .dbit-header-msg {
-            width: 38px;
-            height: 38px;
-            justify-content: center;
-            padding: 0;
-            border-color: transparent;
-            background: transparent;
-            color: var(--dbit-navy) !important;
-
-            i {
-                color: var(--dbit-navy);
-            }
-
-            &:hover,
-            &:focus {
-                background: var(--dbit-navy-soft);
-                color: var(--dbit-navy) !important;
-            }
-        }
-
-        .dbit-header-msg-icon-desktop {
             display: none;
-        }
-
-        .dbit-header-msg-icon-mobile {
-            display: inline-block;
-        }
-
-        .dbit-header-msg-label {
-            display: none;
-        }
-
-        .dbit-header-badge {
-            position: absolute;
-            top: 2px;
-            right: 2px;
-            min-width: 16px;
-            height: 16px;
-            padding: 0 4px;
-            font-size: 0.58rem;
         }
 
         #icon-notifications {
-            width: 38px;
-            height: 38px;
+            width: 44px;
+            height: 44px;
+
+            i {
+                font-size: 18px;
+            }
         }
 
         .topbar-actions .account > a.dropdown-toggle {
@@ -1593,10 +1555,9 @@ body.dbit-login-body {
             font-size: 1.05rem;
         }
 
-        .dbit-header-msg,
         #icon-notifications {
-            width: 34px;
-            height: 34px;
+            width: 44px;
+            height: 44px;
         }
 
         .notifications .dropdown-menu {
