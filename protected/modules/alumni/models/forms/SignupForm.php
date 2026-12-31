@@ -75,7 +75,7 @@ class SignupForm extends Model
             $valid = false;
         } elseif (!$user->hasErrors('username')) {
             // The forbidden-username rule only runs in the default registration scenario.
-            $user->validateForbiddenUsername('username');
+            $user->validateForbiddenUsername('username', []);
             if ($user->hasErrors('username')) {
                 $this->copyErrors($user, ['username' => 'username']);
                 $valid = false;
