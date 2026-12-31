@@ -442,9 +442,30 @@ a:focus {
             min-width: 215px;
             margin-top: 8px !important;
             padding: 6px;
-            border: 1px solid var(--dbit-border);
+            border: 1px solid var(--dbit-border) !important;
             border-radius: 10px;
+            background: var(--dbit-card) !important;
+            background-color: var(--dbit-card) !important;
             box-shadow: var(--dbit-shadow-lg);
+            overflow: hidden;
+
+            li {
+                margin: 0 !important;
+                border-left: 0 !important;
+                background: transparent !important;
+
+                &:hover,
+                &.selected {
+                    border-left: 0 !important;
+                    background: transparent !important;
+                }
+            }
+
+            .dropdown-divider {
+                margin: 5px 0 !important;
+                border-color: var(--dbit-border) !important;
+                background: var(--dbit-border) !important;
+            }
 
             .dropdown-item {
                 display: flex;
@@ -452,13 +473,16 @@ a:focus {
                 gap: 9px;
                 padding: 8px 10px;
                 border-radius: 6px;
-                color: var(--dbit-text);
+                background: transparent !important;
+                color: var(--dbit-text) !important;
                 font-size: 0.82rem;
 
                 &:hover,
-                &:focus {
-                    background: var(--dbit-navy-soft);
-                    color: var(--dbit-navy);
+                &:focus,
+                &:active {
+                    background: var(--dbit-navy-soft) !important;
+                    color: var(--dbit-navy) !important;
+                    text-decoration: none;
                 }
 
                 i {
@@ -868,6 +892,12 @@ a:focus {
         &:focus {
             background: var(--dbit-navy-soft);
             color: var(--dbit-navy) !important;
+        }
+
+        &.is-active {
+            background: var(--dbit-navy-soft);
+            color: var(--dbit-navy) !important;
+            font-weight: 700;
         }
     }
 }
@@ -1411,6 +1441,16 @@ body.dbit-login-body {
 
         .topbar-actions .account .user-title {
             display: none !important;
+        }
+
+        .notifications .dropdown-menu {
+            position: fixed !important;
+            top: 72px !important;
+            right: 10px !important;
+            left: auto !important;
+            width: min(380px, calc(100vw - 20px)) !important;
+            max-width: calc(100vw - 20px);
+            transform: none !important;
         }
     }
 

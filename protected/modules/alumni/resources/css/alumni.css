@@ -1,7 +1,12 @@
 /* DBIT Alumni Portal — module UI styles */
 
 .alumni-module {
-    max-width: 1320px;
+    width: 100%;
+    max-width: 1352px;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 16px;
+    padding-left: 16px;
     padding-top: 26px;
     padding-bottom: 56px;
     color: var(--dbit-text, #222);
@@ -1093,9 +1098,27 @@ textarea.dbit-input {
     box-shadow: none !important;
 }
 
-.dbit-composer-body .ProseMirror,
-.dbit-composer-body .contentForm-input {
+.alumni-module .dbit-composer-body .ProseMirror,
+.alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror,
+.alumni-module .dbit-composer-body .contentForm-input {
     min-height: 84px;
+    border: 1px solid var(--dbit-border, #e2e2e2) !important;
+    border-radius: 0 0 8px 8px !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.alumni-module .dbit-composer-body .ProseMirror:focus,
+.alumni-module .dbit-composer-body .ProseMirror:focus-visible,
+.alumni-module .dbit-composer-body .ProseMirror.ProseMirror-focused,
+.alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror:focus,
+.alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror:focus-visible,
+.alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror.ProseMirror-focused,
+.alumni-module .dbit-composer-body .contentForm-input:focus,
+.alumni-module .dbit-composer-body .contentForm-input:focus-visible {
+    border-color: var(--dbit-navy, #0b2468) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(11, 36, 104, 0.12) !important;
 }
 
 .dbit-section-head {

@@ -16,6 +16,9 @@ use yii\helpers\Url;
 AppAsset::register($this);
 
 $route = Yii::$app->controller !== null ? (string) Yii::$app->controller->getRoute() : '';
+$route = str_starts_with($route, 'alumni/portal/')
+    ? 'alumni/' . substr($route, strlen('alumni/portal/'))
+    : $route;
 $isLoggedIn = !Yii::$app->user->isGuest;
 $unreadMessages = $isLoggedIn ? Message::unreadCount((int) Yii::$app->user->id) : 0;
 
@@ -116,13 +119,18 @@ $navGroups = [
     ],
 ];
 
-$isGroupActive = static function (array $items) use ($route): bool {
-    foreach ($items as $item) {
+$activeGroupId = null;
+foreach ($navGroups as $group) {
+    foreach ($group['items'] as $item) {
         if ($route === $item[3] || str_starts_with($route, $item[3] . '/')) {
-            return true;
+            $activeGroupId = $group['id'];
+            break 2;
         }
     }
-    return false;
+}
+
+$isItemActive = static function (array $item) use ($route): bool {
+    return $route === $item[3] || str_starts_with($route, $item[3] . '/');
 };
 
 $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
@@ -189,7 +197,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                 <nav class="dbit-primary-nav" aria-label="Primary navigation">
                     <ul class="dbit-nav-list">
                         <?php foreach ($navGroups as $group): ?>
-                            <?php $groupActive = $isGroupActive($group['items']); ?>
+                            <?php $groupActive = $group['id'] === $activeGroupId; ?>
                             <li class="dbit-nav-item has-dropdown<?= $groupActive ? ' is-active' : '' ?>">
                                 <button type="button" class="dbit-nav-toggle" aria-expanded="false" aria-haspopup="true">
                                     <?= Html::encode($group['label']) ?> <i class="fa fa-angle-down" aria-hidden="true"></i>
@@ -197,7 +205,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                                 <ul class="dbit-nav-dropdown">
                                     <?php foreach ($group['items'] as $item): ?>
                                         <?php
-                                        $itemActive = $route === $item[3] || str_starts_with($route, $item[3] . '/');
+                                        $itemActive = $group['id'] === $activeGroupId && $isItemActive($item);
                                         if ($group['id'] === 'messages' && $item[3] === 'alumni/messages/compose' && $route === 'alumni/messages/index') {
                                             $itemActive = false;
                                         }
@@ -212,7 +220,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                                 </ul>
                             </li>
                         <?php endforeach; ?>
-                        <li class="dbit-nav-item dbit-nav-search-item<?= $route === 'alumni/directory/index' ? ' is-active' : '' ?>">
+                        <li class="dbit-nav-item dbit-nav-search-item">
                             <a class="dbit-nav-search" href="<?= Html::encode($searchUrl) ?>">
                                 <i class="fa fa-search" aria-hidden="true"></i> SEARCH ALUMNI
                             </a>
@@ -254,8 +262,9 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                         <h2><?= Html::encode($group['label']) ?></h2>
                         <ul>
                             <?php foreach ($group['items'] as $item): ?>
+                                <?php $mobileItemActive = $group['id'] === $activeGroupId && $isItemActive($item); ?>
                                 <li>
-                                    <a href="<?= Html::encode(Url::to($item[1])) ?>">
+                                    <a href="<?= Html::encode(Url::to($item[1])) ?>" class="<?= $mobileItemActive ? 'is-active' : '' ?>"<?= $mobileItemActive ? ' aria-current="page"' : '' ?>>
                                         <i class="fa <?= Html::encode($item[2]) ?>" aria-hidden="true"></i> <?= Html::encode($item[0]) ?>
                                     </a>
                                 </li>
