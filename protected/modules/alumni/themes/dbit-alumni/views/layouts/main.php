@@ -191,8 +191,9 @@ if ($route === 'alumni/dashboard/index') {
 
                 <div class="dbit-header-right">
                     <?php if ($isLoggedIn): ?>
-                        <a class="dbit-header-msg" href="<?= Html::encode(Url::to(['/alumni/messages/index'])) ?>" aria-label="Messages<?= $unreadMessages > 0 ? ' (' . $unreadMessages . ' unread)' : '' ?>" title="Messages">
-                            <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                        <a class="dbit-header-msg" href="<?= Html::encode(Url::to(['/mail/mail/index', 'id' => (int) Yii::$app->user->id])) ?>" aria-label="Messages<?= $unreadMessages > 0 ? ' (' . $unreadMessages . ' unread)' : '' ?>" title="Messages">
+                            <i class="fa fa-envelope-o dbit-header-msg-icon-desktop" aria-hidden="true"></i>
+                            <i class="fa fa-bell-o dbit-header-msg-icon-mobile" aria-hidden="true"></i>
                             <span class="dbit-header-msg-label">Messages</span>
                             <?php if ($unreadMessages > 0): ?>
                                 <span class="dbit-header-badge"><?= $unreadMessages > 99 ? '99+' : $unreadMessages ?></span>
