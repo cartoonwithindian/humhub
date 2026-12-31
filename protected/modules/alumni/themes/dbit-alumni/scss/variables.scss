@@ -1,17 +1,17 @@
 /**
  * DBIT Alumni Portal child theme variables.
- * Palette: Primary orange #E94B0B, White, Background #F5F5F5,
- * Text #252525, Secondary text #777, Border #E2E2E2, Accent #E94B0B.
+ * Palette: Primary red #BF1212, Secondary navy #07294D, White,
+ * Background #F5F5F5, Text #252525, Secondary text #777, Border #E2E2E2.
  */
 
 $baseTheme: "HumHub";
 
 // Brand palette
-$primary: #e94b0b;
-$secondary: #c93f08;
-$accent: #e94b0b;
-$link-color: #0b2468;
-$link-hover-color: #e94b0b;
+$primary: #bf1212;
+$secondary: #07294d;
+$accent: #bf1212;
+$link-color: #07294d;
+$link-hover-color: #bf1212;
 
 // Surfaces and text
 $body-bg: #f5f5f5;
@@ -19,7 +19,7 @@ $body-color: #252525;
 $text-color-main: #252525;
 $text-color-default: #252525;
 $text-color-secondary: #777777;
-$text-color-highlight: #0b2468;
+$text-color-highlight: #07294d;
 $text-color-soft: #777777;
 
 $background-color-main: #ffffff;

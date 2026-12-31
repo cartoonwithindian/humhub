@@ -1,20 +1,20 @@
 // DBIT Alumni Portal theme shell.
 // Loaded after the HumHub core theme so these rules define the branded header,
-// navy primary navigation, mobile drawer, footer and authentication screens.
+// red primary navigation, secondary navy accents, mobile drawer, footer and authentication screens.
 
 :root {
-    --dbit-navy: #0b2468;
-    --dbit-navy-2: #102d78;
-    --dbit-navy-dark: #081a4a;
-    --dbit-navy-soft: #eef2fa;
+    --dbit-navy: #07294d;
+    --dbit-navy-2: #0b355f;
+    --dbit-navy-dark: #041b33;
+    --dbit-navy-soft: #edf2f7;
     --dbit-bg: #f5f5f5;
     --dbit-card: #ffffff;
     --dbit-text: #252525;
     --dbit-muted: #777777;
     --dbit-border: #e2e2e2;
-    --dbit-accent: #e94b0b;
-    --dbit-accent-dark: #c93f08;
-    --dbit-accent-soft: #fff1ec;
+    --dbit-accent: #bf1212;
+    --dbit-accent-dark: #9c0e0e;
+    --dbit-accent-soft: #fcebeb;
     --dbit-success: #1b7f4d;
     --dbit-success-soft: #eaf7f0;
     --dbit-danger: #c81e1e;
@@ -24,13 +24,13 @@
     --dbit-shadow-lg: 0 18px 48px rgba(37, 37, 37, 0.16);
     --hh-fixed-header-height: 126px;
 
-    --bs-primary: #e94b0b;
-    --bs-primary-rgb: 233, 75, 11;
+    --bs-primary: #bf1212;
+    --bs-primary-rgb: 191, 18, 18;
     --bs-body-bg: #f5f5f5;
     --bs-body-color: #252525;
     --bs-border-color: #e2e2e2;
     --bs-link-color: #252525;
-    --bs-link-hover-color: #e94b0b;
+    --bs-link-hover-color: #bf1212;
 }
 
 * {
@@ -61,7 +61,7 @@ body.dbit-body {
 }
 
 ::selection {
-    background: rgba(11, 36, 104, 0.16);
+    background: rgba(7, 41, 77, 0.16);
 }
 
 a {
@@ -154,8 +154,8 @@ a:focus {
 #topbar-first.dbit-header {
     --dbit-navy: #252525;
     --dbit-navy-2: #111111;
-    --dbit-navy-soft: #fff1ec;
-    --dbit-accent: #e94b0b;
+    --dbit-navy-soft: #fcebeb;
+    --dbit-accent: #bf1212;
     position: fixed;
     top: 0;
     right: 0;
@@ -544,9 +544,9 @@ a:focus {
     padding: 0;
     border: 0;
     border-radius: 0;
-    background: #e94b0b;
+    background: #bf1212;
     background-image: none;
-    box-shadow: 0 4px 14px rgba(233, 75, 11, 0.2);
+    box-shadow: 0 4px 14px rgba(191, 18, 18, 0.2);
     overflow: visible;
 
     > .container {
@@ -583,7 +583,7 @@ a:focus {
     &.is-active > .dbit-nav-toggle,
     &.is-active > .dbit-nav-search {
         border-bottom-color: #ffffff;
-        background: #c93f08;
+        background: #9c0e0e;
         color: #fff;
     }
 }
@@ -619,7 +619,7 @@ a:focus {
     &:hover,
     &:focus-visible {
         border-bottom-color: rgba(255, 255, 255, 0.55);
-        background: #c93f08;
+        background: #9c0e0e;
         color: #fff;
     }
 
@@ -631,7 +631,7 @@ a:focus {
 
 .dbit-nav-item.is-open > .dbit-nav-toggle {
     border-bottom-color: #ffffff;
-    background: #c93f08;
+    background: #9c0e0e;
 }
 
 .dbit-nav-dropdown {
@@ -644,7 +644,7 @@ a:focus {
     margin: 0;
     padding: 8px;
     border: 1px solid var(--dbit-border);
-    border-top: 3px solid #e94b0b;
+    border-top: 3px solid #bf1212;
     border-radius: 0 0 10px 10px;
     background: #ffffff;
     box-shadow: var(--dbit-shadow-lg);
@@ -678,18 +678,18 @@ a:focus {
 
         &:hover,
         &:focus {
-            background: #fff1ec;
-            color: #c93f08 !important;
+            background: #fcebeb;
+            color: #9c0e0e !important;
             text-decoration: none;
         }
 
         &.is-active {
-            background: #fff1ec;
-            color: #c93f08 !important;
+            background: #fcebeb;
+            color: #9c0e0e !important;
             font-weight: 700;
 
             i {
-                color: #e94b0b;
+                color: #bf1212;
             }
         }
     }
@@ -720,7 +720,7 @@ a:focus {
     &:hover,
     &:focus-visible {
         border-color: #fff;
-        background: #c93f08;
+        background: #9c0e0e;
     }
 }
 
@@ -769,7 +769,7 @@ a:focus {
     justify-content: space-between;
     padding: 16px 18px;
     border-bottom: 1px solid var(--dbit-border);
-    background: #e94b0b;
+    background: #bf1212;
     color: #fff;
 }
 
@@ -840,7 +840,7 @@ a:focus {
         font-size: 0.86rem;
 
         &:focus {
-            border-color: #e94b0b;
+            border-color: #bf1212;
             outline: none;
         }
     }
@@ -850,14 +850,14 @@ a:focus {
         padding: 0 14px;
         border: 0;
         border-radius: 0 8px 8px 0;
-        background: #e94b0b;
+        background: #bf1212;
         color: #fff;
         font-size: 0.78rem;
         font-weight: 700;
         cursor: pointer;
 
         &:hover {
-            background: #c93f08;
+            background: #9c0e0e;
         }
     }
 }
@@ -868,7 +868,7 @@ a:focus {
 
     h2 {
         margin: 0 0 7px;
-        color: #e94b0b;
+        color: #bf1212;
         font-size: 0.68rem;
         font-weight: 800;
         letter-spacing: 0.1em;
@@ -897,20 +897,20 @@ a:focus {
         i {
             width: 14px;
             margin-top: 3px;
-            color: #e94b0b;
+            color: #bf1212;
             font-size: 0.76rem;
             text-align: center;
         }
 
         &:hover,
         &:focus {
-            background: #fff1ec;
-            color: #c93f08 !important;
+            background: #fcebeb;
+            color: #9c0e0e !important;
         }
 
         &.is-active {
-            background: #fff1ec;
-            color: #c93f08 !important;
+            background: #fcebeb;
+            color: #9c0e0e !important;
             font-weight: 700;
         }
     }
@@ -959,7 +959,7 @@ body.dbit-menu-open {
 
     small {
         margin-top: 4px;
-        color: #ff9a73;
+        color: #f29a9a;
         font-size: 0.66rem;
         font-weight: 700;
         letter-spacing: 0.13em;
@@ -1033,7 +1033,7 @@ body.dbit-menu-open {
     padding: 0;
     border: 0;
     border-radius: 10px;
-    background: #e94b0b;
+    background: #bf1212;
     color: #fff;
     font-size: 18px;
     box-shadow: var(--dbit-shadow);
@@ -1041,7 +1041,7 @@ body.dbit-menu-open {
 
     &:hover,
     &:focus {
-        background: #c93f08;
+        background: #9c0e0e;
     }
 
     &[hidden] {
@@ -1087,13 +1087,13 @@ body.dbit-menu-open {
 }
 
 .btn-primary {
-    border-color: #e94b0b;
-    background: #e94b0b;
+    border-color: #bf1212;
+    background: #bf1212;
 
     &:hover,
     &:focus {
-        border-color: #c93f08;
-        background: #c93f08;
+        border-color: #9c0e0e;
+        background: #9c0e0e;
     }
 }
 
@@ -1103,8 +1103,8 @@ body.dbit-menu-open {
     border-radius: 8px;
 
     &:focus {
-        border-color: #e94b0b;
-        box-shadow: 0 0 0 3px rgba(233, 75, 11, 0.14);
+        border-color: #bf1212;
+        box-shadow: 0 0 0 3px rgba(191, 18, 18, 0.14);
     }
 }
 
@@ -1182,7 +1182,7 @@ body.dbit-login-body {
 .dbit-auth-eyebrow {
     display: inline-block;
     margin-bottom: 10px;
-    color: #ff9b89;
+    color: #f29a9a;
     font-size: 0.68rem;
     font-weight: 800;
     letter-spacing: 0.13em;
@@ -1234,7 +1234,7 @@ body.dbit-login-body {
         margin-top: 1px;
         border-radius: 7px;
         background: rgba(255, 255, 255, 0.1);
-        color: #ff9b89;
+        color: #f29a9a;
         font-size: 12px;
     }
 }

@@ -27,7 +27,7 @@
 .dbit-page h2,
 .dbit-page h3,
 .dbit-page h4 {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-muted {
@@ -37,7 +37,7 @@
 .dbit-eyebrow {
     display: block;
     margin-bottom: 4px;
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 0.68rem;
     font-weight: 800;
     letter-spacing: 0.11em;
@@ -55,7 +55,7 @@
 
 .dbit-page-head h1 {
     margin: 0 0 6px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.75rem;
     font-weight: 800;
     letter-spacing: -0.015em;
@@ -71,7 +71,7 @@
 }
 
 .dbit-page-head p strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-page-actions {
@@ -94,7 +94,7 @@
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
 }
 
 .dbit-card-head {
@@ -107,7 +107,7 @@
 
 .dbit-card-head h2 {
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.05rem;
     font-weight: 750;
     line-height: 1.3;
@@ -133,7 +133,7 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-size: 0.78rem;
     font-weight: 700;
     text-decoration: none;
@@ -142,7 +142,7 @@
 
 .dbit-link:hover,
 .dbit-link:focus {
-    color: var(--dbit-accent, #f12b0b) !important;
+    color: var(--dbit-accent, #bf1212) !important;
 }
 
 .dbit-count-pill {
@@ -153,8 +153,8 @@
     height: 22px;
     padding: 0 8px;
     border-radius: 99px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 0.7rem;
     font-weight: 800;
     vertical-align: middle;
@@ -171,7 +171,7 @@
     border: 1px solid transparent;
     border-radius: 8px;
     background: transparent;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-family: inherit;
     font-size: 0.82rem;
     font-weight: 650;
@@ -193,47 +193,47 @@
 }
 
 .dbit-btn:focus-visible {
-    outline: 2px solid var(--dbit-accent, #f12b0b) !important;
+    outline: 2px solid var(--dbit-accent, #bf1212) !important;
     outline-offset: 2px;
 }
 
 .dbit-btn-navy {
-    border-color: var(--dbit-navy, #0b2468);
-    background: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #07294d);
     color: #fff !important;
 }
 
 .dbit-btn-navy:hover,
 .dbit-btn-navy:focus {
-    border-color: var(--dbit-navy-2, #102d78);
-    background: var(--dbit-navy-2, #102d78);
+    border-color: var(--dbit-navy-2, #0b355f);
+    background: var(--dbit-navy-2, #0b355f);
     color: #fff !important;
 }
 
 .dbit-btn-accent {
-    border-color: var(--dbit-accent, #f12b0b);
-    background: var(--dbit-accent, #f12b0b);
+    border-color: var(--dbit-accent, #bf1212);
+    background: var(--dbit-accent, #bf1212);
     color: #fff !important;
 }
 
 .dbit-btn-accent:hover,
 .dbit-btn-accent:focus {
-    border-color: #cf2206;
-    background: #cf2206;
+    border-color: #9c0e0e;
+    background: #9c0e0e;
     color: #fff !important;
 }
 
 .dbit-btn-outline {
-    border-color: #cfd6e6;
+    border-color: #cbd5df;
     background: #fff;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
 }
 
 .dbit-btn-outline:hover,
 .dbit-btn-outline:focus {
-    border-color: var(--dbit-navy, #0b2468);
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468) !important;
+    border-color: var(--dbit-navy, #07294d);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d) !important;
 }
 
 .dbit-btn-light {
@@ -297,9 +297,9 @@
 
 .dbit-icon-btn:hover,
 .dbit-icon-btn:focus {
-    border-color: #cfd6e6;
-    background: #f5f7fb;
-    color: var(--dbit-navy, #0b2468);
+    border-color: #cbd5df;
+    background: #f4f7f9;
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-icon-btn-danger {
@@ -322,15 +322,15 @@
     height: 32px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 8px;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-size: 12px;
     text-decoration: none;
 }
 
 .dbit-icon-link:hover,
 .dbit-icon-link:focus {
-    border-color: var(--dbit-navy, #0b2468);
-    background: #eef2fa;
+    border-color: var(--dbit-navy, #07294d);
+    background: #edf2f7;
 }
 
 /* Chips */
@@ -352,15 +352,15 @@
 }
 
 .dbit-chip-navy {
-    border-color: var(--dbit-navy, #0b2468);
-    background: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #07294d);
     color: #fff;
 }
 
 .dbit-chip-role {
-    border-color: #d7e0f4;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    border-color: #d3e0ec;
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-chip-verified {
@@ -427,14 +427,14 @@
     height: 58px;
     margin-bottom: 14px;
     border-radius: 50%;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 22px;
 }
 
 .dbit-empty-state h2 {
     margin: 0 0 6px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.15rem;
     font-weight: 750;
 }
@@ -463,7 +463,7 @@
     padding: 13px 15px;
     border: 1px dashed var(--dbit-border, #e2e2e2);
     border-radius: 8px;
-    background: #fafbfd;
+    background: #f9fbfc;
     color: var(--dbit-muted, #777);
     font-size: 0.82rem;
     line-height: 1.5;
@@ -502,7 +502,7 @@
 }
 
 .dbit-field label span[aria-hidden="true"] {
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
 }
 
 .dbit-input {
@@ -524,9 +524,9 @@ textarea.dbit-input {
 }
 
 .dbit-input:focus {
-    border-color: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
     outline: none;
-    box-shadow: 0 0 0 3px rgba(11, 36, 104, 0.12);
+    box-shadow: 0 0 0 3px rgba(7, 41, 77, 0.12);
 }
 
 .dbit-input::placeholder {
@@ -547,7 +547,7 @@ textarea.dbit-input {
 .dbit-check input {
     width: 16px;
     height: 16px;
-    accent-color: var(--dbit-navy, #0b2468);
+    accent-color: var(--dbit-navy, #07294d);
 }
 
 .dbit-field-error {
@@ -571,7 +571,7 @@ textarea.dbit-input {
 
 .dbit-subsection h3 {
     margin: 0 0 12px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.92rem;
     font-weight: 700;
 }
@@ -606,7 +606,7 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 8px;
     background: #fff;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-size: 0.78rem;
     font-weight: 650;
     text-decoration: none;
@@ -614,13 +614,13 @@ textarea.dbit-input {
 
 .dbit-pagination a:hover,
 .dbit-pagination a:focus {
-    border-color: var(--dbit-navy, #0b2468);
-    background: #eef2fa;
+    border-color: var(--dbit-navy, #07294d);
+    background: #edf2f7;
 }
 
 .dbit-pagination .active a {
-    border-color: var(--dbit-navy, #0b2468);
-    background: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #07294d);
     color: #fff !important;
 }
 
@@ -663,7 +663,7 @@ textarea.dbit-input {
 .dbit-profile-cover {
     position: relative;
     height: 90px;
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
     overflow: hidden;
 }
 
@@ -674,7 +674,7 @@ textarea.dbit-input {
     right: 0;
     width: 6px;
     height: 100%;
-    background: var(--dbit-accent, #f12b0b);
+    background: var(--dbit-accent, #bf1212);
 }
 
 .dbit-profile-cover-mark {
@@ -710,14 +710,14 @@ textarea.dbit-input {
     max-width: none !important;
     border: 4px solid #fff !important;
     border-radius: 50% !important;
-    background: #eef2fa;
-    box-shadow: 0 4px 14px rgba(11, 36, 104, 0.16);
+    background: #edf2f7;
+    box-shadow: 0 4px 14px rgba(7, 41, 77, 0.16);
     object-fit: cover;
 }
 
 .dbit-profile-name {
     margin: 0 0 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25;
@@ -765,7 +765,7 @@ textarea.dbit-input {
 .dbit-profile-details i {
     flex: 0 0 16px;
     margin-top: 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.82rem;
     text-align: center;
 }
@@ -773,9 +773,9 @@ textarea.dbit-input {
 .dbit-profile-progress {
     margin-bottom: 16px;
     padding: 10px 12px;
-    border: 1px solid #e3e9f5;
+    border: 1px solid #e0e8f0;
     border-radius: 9px;
-    background: #f6f8fc;
+    background: #f5f8fa;
 }
 
 .dbit-progress-head {
@@ -789,7 +789,7 @@ textarea.dbit-input {
 }
 
 .dbit-progress-head strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-weight: 800;
 }
 
@@ -804,7 +804,7 @@ textarea.dbit-input {
     display: block;
     height: 100%;
     border-radius: inherit;
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
 }
 
 .dbit-profile-actions {
@@ -836,7 +836,7 @@ textarea.dbit-input {
     padding: 5px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 9px;
-    box-shadow: 0 12px 30px rgba(11, 36, 104, 0.16);
+    box-shadow: 0 12px 30px rgba(7, 41, 77, 0.16);
 }
 
 .dbit-dropdown-menu .dropdown-item {
@@ -851,13 +851,13 @@ textarea.dbit-input {
 
 .dbit-dropdown-menu .dropdown-item:hover,
 .dbit-dropdown-menu .dropdown-item:focus {
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-dropdown-menu .dropdown-item i {
     width: 15px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     text-align: center;
 }
 
@@ -885,11 +885,11 @@ textarea.dbit-input {
 
 .dbit-profile-stats a:hover,
 .dbit-profile-stats a:focus {
-    background: #f6f8fc;
+    background: #f5f8fa;
 }
 
 .dbit-profile-stats strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1rem;
     font-weight: 800;
     line-height: 1.1;
@@ -931,7 +931,7 @@ textarea.dbit-input {
 
 .dbit-quicklinks a:hover,
 .dbit-quicklinks a:focus {
-    background: #f2f5fb;
+    background: #f1f5f9;
 }
 
 .dbit-quicklink-icon {
@@ -942,8 +942,8 @@ textarea.dbit-input {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 12px;
 }
 
@@ -992,7 +992,7 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 8px;
     background: #fff;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-size: 14px;
     cursor: pointer;
     text-decoration: none;
@@ -1000,8 +1000,8 @@ textarea.dbit-input {
 
 .dbit-share-btn:hover,
 .dbit-share-btn:focus {
-    border-color: var(--dbit-navy, #0b2468);
-    background: #eef2fa;
+    border-color: var(--dbit-navy, #07294d);
+    background: #edf2f7;
 }
 
 .dbit-share-whatsapp:hover,
@@ -1034,7 +1034,7 @@ textarea.dbit-input {
 
 .dbit-welcome h2 {
     margin: 0 0 5px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: -0.015em;
@@ -1116,9 +1116,9 @@ textarea.dbit-input {
 .alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror.ProseMirror-focused,
 .alumni-module .dbit-composer-body .contentForm-input:focus,
 .alumni-module .dbit-composer-body .contentForm-input:focus-visible {
-    border-color: var(--dbit-navy, #0b2468) !important;
+    border-color: var(--dbit-navy, #07294d) !important;
     outline: none !important;
-    box-shadow: 0 0 0 3px rgba(11, 36, 104, 0.12) !important;
+    box-shadow: 0 0 0 3px rgba(7, 41, 77, 0.12) !important;
 }
 
 .dbit-section-head {
@@ -1131,7 +1131,7 @@ textarea.dbit-input {
 
 .dbit-section-head h2 {
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.15rem;
     font-weight: 800;
 }
@@ -1156,16 +1156,16 @@ textarea.dbit-input {
     font-family: inherit;
     text-align: left;
     text-decoration: none !important;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
     cursor: pointer;
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-action-card:hover,
 .dbit-action-card:focus {
-    border-color: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
     color: #222;
-    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
     transform: translateY(-1px);
 }
 
@@ -1176,14 +1176,14 @@ textarea.dbit-input {
     width: 42px;
     height: 42px;
     border-radius: 10px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 17px;
 }
 
 .dbit-action-icon-accent {
-    background: #fff0ed;
-    color: var(--dbit-accent, #f12b0b);
+    background: #fdefef;
+    color: var(--dbit-accent, #bf1212);
 }
 
 .dbit-action-copy {
@@ -1194,7 +1194,7 @@ textarea.dbit-input {
 }
 
 .dbit-action-copy strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.9rem;
     font-weight: 750;
     line-height: 1.3;
@@ -1210,7 +1210,7 @@ textarea.dbit-input {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 0.72rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -1252,7 +1252,7 @@ textarea.dbit-input {
     padding: 26px 18px;
     border: 1px dashed var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
     color: var(--dbit-muted, #777);
     text-align: center;
 }
@@ -1270,11 +1270,11 @@ textarea.dbit-input {
     padding: 12px 14px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 9px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-kpi strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.3rem;
     font-weight: 800;
     line-height: 1.15;
@@ -1325,7 +1325,7 @@ textarea.dbit-input {
     padding: 11px 12px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 9px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-role-list li > i {
@@ -1336,8 +1336,8 @@ textarea.dbit-input {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 12px;
 }
 
@@ -1373,7 +1373,7 @@ textarea.dbit-input {
 
 .dbit-modal .modal-title {
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.2rem;
     font-weight: 800;
 }
@@ -1386,7 +1386,7 @@ textarea.dbit-input {
     gap: 8px;
     padding: 14px 22px 18px;
     border-top: 1px solid var(--dbit-border, #e2e2e2);
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-modal .modal-footer .dbit-btn {
@@ -1409,7 +1409,7 @@ textarea.dbit-input {
 
 .dbit-directory-header h1 {
     margin: 0 0 4px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.65rem;
     font-weight: 800;
     line-height: 1.2;
@@ -1422,7 +1422,7 @@ textarea.dbit-input {
 }
 
 .dbit-directory-header p strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.95rem;
 }
 
@@ -1471,8 +1471,8 @@ textarea.dbit-input {
 }
 
 .dbit-search-wrap:focus-within {
-    border-color: var(--dbit-navy, #0b2468);
-    box-shadow: 0 0 0 3px rgba(11, 36, 104, 0.12);
+    border-color: var(--dbit-navy, #07294d);
+    box-shadow: 0 0 0 3px rgba(7, 41, 77, 0.12);
 }
 
 .dbit-directory-layout {
@@ -1504,18 +1504,18 @@ textarea.dbit-input {
     align-items: center;
     gap: 7px;
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.95rem;
     font-weight: 750;
 }
 
 .dbit-filter-head h2 i {
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 12px;
 }
 
 .dbit-clear-link {
-    color: var(--dbit-accent, #f12b0b) !important;
+    color: var(--dbit-accent, #bf1212) !important;
     font-size: 0.74rem;
     font-weight: 700;
     text-decoration: none;
@@ -1575,13 +1575,13 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-alumni-card:hover {
-    border-color: #c7d2e8;
-    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    border-color: #c3d3e1;
+    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
     transform: translateY(-2px);
 }
 
@@ -1590,8 +1590,8 @@ textarea.dbit-input {
     align-items: center;
     justify-content: center;
     height: 126px;
-    background: #eef2fa;
-    border-bottom: 1px solid #e2e8f4;
+    background: #edf2f7;
+    border-bottom: 1px solid #dfe7ef;
     text-decoration: none;
 }
 
@@ -1607,8 +1607,8 @@ textarea.dbit-input {
     max-width: none !important;
     border: 3px solid #fff !important;
     border-radius: 50% !important;
-    background: #dfe6f5;
-    box-shadow: 0 3px 10px rgba(11, 36, 104, 0.14);
+    background: #dde6ef;
+    box-shadow: 0 3px 10px rgba(7, 41, 77, 0.14);
     object-fit: cover;
 }
 
@@ -1628,7 +1628,7 @@ textarea.dbit-input {
 
 .dbit-alumni-name {
     margin: 0 0 3px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.98rem;
     font-weight: 750;
     line-height: 1.3;
@@ -1636,13 +1636,13 @@ textarea.dbit-input {
 }
 
 .dbit-alumni-name a {
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     text-decoration: none;
 }
 
 .dbit-alumni-name a:hover,
 .dbit-alumni-name a:focus {
-    color: var(--dbit-accent, #f12b0b) !important;
+    color: var(--dbit-accent, #bf1212) !important;
 }
 
 .dbit-alumni-role-line {
@@ -1675,7 +1675,7 @@ textarea.dbit-input {
 .dbit-alumni-meta i {
     flex: 0 0 13px;
     margin-top: 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.72rem;
     text-align: center;
 }
@@ -1816,7 +1816,7 @@ textarea.dbit-input {
 
 .dbit-network-copy a {
     overflow: hidden;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-size: 0.82rem;
     font-weight: 650;
     text-decoration: none;
@@ -1845,7 +1845,7 @@ textarea.dbit-input {
     padding: 12px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 9px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-experience-icon {
@@ -1856,8 +1856,8 @@ textarea.dbit-input {
     width: 34px;
     height: 34px;
     border-radius: 8px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 13px;
 }
 
@@ -1909,10 +1909,10 @@ textarea.dbit-input {
     justify-content: center;
     width: 34px;
     height: 34px;
-    border: 1px solid #d7e0f4;
+    border: 1px solid #d3e0ec;
     border-radius: 9px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 12px;
 }
 
@@ -1940,7 +1940,7 @@ textarea.dbit-input {
 
 .dbit-timeline-org {
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.82rem;
     font-weight: 600;
 }
@@ -2002,7 +2002,7 @@ textarea.dbit-input {
 
 .dbit-edit-profile-summary h2 {
     margin: 12px 0 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -2038,7 +2038,7 @@ textarea.dbit-input {
 .dbit-edit-tips i {
     flex: 0 0 13px;
     margin-top: 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 11px;
 }
 
@@ -2066,7 +2066,7 @@ textarea.dbit-input {
     padding: 10px 12px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 8px;
-    background: #fafbfd;
+    background: #f9fbfc;
     list-style: none;
 }
 
@@ -2122,7 +2122,7 @@ textarea.dbit-input {
 
 .dbit-message-person h2 {
     margin: 10px 0 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -2164,7 +2164,7 @@ textarea.dbit-input {
 
 .dbit-suggestion-list a:hover,
 .dbit-suggestion-list a:focus {
-    background: #f2f5fb;
+    background: #f1f5f9;
 }
 
 .dbit-suggestion-list img {
@@ -2231,7 +2231,7 @@ textarea.dbit-input {
 
 .dbit-conversation-item > a:hover,
 .dbit-conversation-item > a:focus {
-    background: #f5f7fb;
+    background: #f4f7f9;
 }
 
 .dbit-conversation-avatar {
@@ -2260,7 +2260,7 @@ textarea.dbit-input {
 
 .dbit-conversation-top strong {
     overflow: hidden;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.85rem;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -2295,7 +2295,7 @@ textarea.dbit-input {
     height: 21px;
     padding: 0 6px;
     border-radius: 99px;
-    background: var(--dbit-accent, #f12b0b);
+    background: var(--dbit-accent, #bf1212);
     color: #fff;
     font-size: 0.66rem;
     font-weight: 800;
@@ -2321,7 +2321,7 @@ textarea.dbit-input {
     gap: 12px;
     padding: 15px 20px;
     border-bottom: 1px solid var(--dbit-border, #e2e2e2);
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-chat-head > div {
@@ -2331,7 +2331,7 @@ textarea.dbit-input {
 }
 
 .dbit-chat-head strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.9rem;
 }
 
@@ -2393,13 +2393,13 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 12px 12px 12px 4px;
     background: #fff;
-    box-shadow: 0 1px 2px rgba(11, 36, 104, 0.04);
+    box-shadow: 0 1px 2px rgba(7, 41, 77, 0.04);
 }
 
 .dbit-chat-row.is-mine .dbit-chat-bubble {
-    border-color: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
     border-radius: 12px 12px 4px 12px;
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
     color: #fff;
 }
 
@@ -2452,7 +2452,7 @@ textarea.dbit-input {
     margin-bottom: 22px;
     padding: 34px 36px;
     border-radius: 14px;
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
     color: #fff;
 }
 
@@ -2478,7 +2478,7 @@ textarea.dbit-input {
 }
 
 .dbit-static-hero .dbit-eyebrow {
-    color: #ff9b89;
+    color: #f29a9a;
 }
 
 .dbit-static-hero h1 {
@@ -2537,25 +2537,25 @@ textarea.dbit-input {
 
 .dbit-side-nav a i {
     width: 15px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 12px;
     text-align: center;
 }
 
 .dbit-side-nav a:hover,
 .dbit-side-nav a:focus {
-    background: #f2f5fb;
-    color: var(--dbit-navy, #0b2468) !important;
+    background: #f1f5f9;
+    color: var(--dbit-navy, #07294d) !important;
 }
 
 .dbit-side-nav a.is-active {
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468) !important;
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d) !important;
     font-weight: 700;
 }
 
 .dbit-side-nav a.is-active i {
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
 }
 
 .dbit-static-content {
@@ -2571,7 +2571,7 @@ textarea.dbit-input {
 
 .dbit-prose h2 {
     margin: 0 0 12px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.35rem;
     font-weight: 800;
     line-height: 1.3;
@@ -2579,7 +2579,7 @@ textarea.dbit-input {
 
 .dbit-prose h3 {
     margin: 20px 0 8px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1rem;
     font-weight: 750;
 }
@@ -2618,7 +2618,7 @@ textarea.dbit-input {
 .dbit-check-list i {
     flex: 0 0 14px;
     margin-top: 4px;
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 11px;
 }
 
@@ -2637,7 +2637,7 @@ textarea.dbit-input {
     padding: 16px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-feature-grid i {
@@ -2648,8 +2648,8 @@ textarea.dbit-input {
     height: 36px;
     margin-bottom: 10px;
     border-radius: 9px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 14px;
 }
 
@@ -2669,7 +2669,7 @@ textarea.dbit-input {
     position: relative;
     margin-top: 20px;
     padding: 18px 20px 18px 46px;
-    border-left: 3px solid var(--dbit-accent, #f12b0b);
+    border-left: 3px solid var(--dbit-accent, #bf1212);
     border-radius: 0 9px 9px 0;
     background: #f7f9fc;
 }
@@ -2678,13 +2678,13 @@ textarea.dbit-input {
     position: absolute;
     top: 18px;
     left: 18px;
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 18px;
 }
 
 .dbit-quote-card p {
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.9rem;
     font-style: italic;
     line-height: 1.65;
@@ -2692,7 +2692,7 @@ textarea.dbit-input {
 
 .dbit-signoff {
     margin-top: 18px !important;
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
 }
 
 .dbit-team-grid {
@@ -2710,7 +2710,7 @@ textarea.dbit-input {
     padding: 18px 12px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
     text-align: center;
 }
 
@@ -2721,12 +2721,12 @@ textarea.dbit-input {
 }
 
 .dbit-team-card strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.86rem;
 }
 
 .dbit-team-card small {
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 0.68rem;
     font-weight: 650;
 }
@@ -2750,7 +2750,7 @@ textarea.dbit-input {
     padding: 15px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-help-item > span {
@@ -2761,8 +2761,8 @@ textarea.dbit-input {
     width: 36px;
     height: 36px;
     border-radius: 9px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 14px;
 }
 
@@ -2803,7 +2803,7 @@ textarea.dbit-input {
 .dbit-faq-item {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 9px;
-    background: #fafbfd;
+    background: #f9fbfc;
     overflow: hidden;
 }
 
@@ -2813,7 +2813,7 @@ textarea.dbit-input {
     justify-content: space-between;
     gap: 12px;
     padding: 13px 15px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.86rem;
     font-weight: 650;
     list-style: none;
@@ -2832,7 +2832,7 @@ textarea.dbit-input {
 }
 
 .dbit-faq-item[open] summary {
-    background: #eef2fa;
+    background: #edf2f7;
 }
 
 .dbit-faq-item[open] summary i {
@@ -2862,12 +2862,12 @@ textarea.dbit-input {
     padding: 16px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-contact-block i {
     margin-bottom: 6px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 17px;
 }
 
@@ -2881,7 +2881,7 @@ textarea.dbit-input {
 
 .dbit-contact-block a,
 .dbit-contact-block strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.86rem;
     font-weight: 650;
     overflow-wrap: anywhere;
@@ -2903,7 +2903,7 @@ textarea.dbit-input {
 
 .dbit-guest-banner h2 {
     margin: 0 0 4px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.1rem;
     font-weight: 750;
 }
@@ -2941,8 +2941,8 @@ textarea.dbit-input {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 15px;
 }
 
@@ -2955,7 +2955,7 @@ textarea.dbit-input {
 }
 
 .dbit-post-card > summary strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.92rem;
 }
 
@@ -2969,7 +2969,7 @@ textarea.dbit-input {
     flex: 0 0 auto;
     align-items: center;
     gap: 5px;
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 0.76rem;
     font-weight: 750;
     white-space: nowrap;
@@ -2986,7 +2986,7 @@ textarea.dbit-input {
 .dbit-post-form-wrap {
     padding: 20px;
     border-top: 1px solid var(--dbit-border, #e2e2e2);
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-listing-grid {
@@ -3016,8 +3016,8 @@ textarea.dbit-input {
     gap: 5px;
     padding: 4px 8px;
     border-radius: 99px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 0.66rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -3031,7 +3031,7 @@ textarea.dbit-input {
 
 .dbit-listing-card h2 {
     margin: 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.08rem;
     font-weight: 750;
     line-height: 1.35;
@@ -3051,7 +3051,7 @@ textarea.dbit-input {
 .dbit-listing-org i,
 .dbit-listing-date i {
     margin-right: 3px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-listing-desc {
@@ -3083,7 +3083,7 @@ textarea.dbit-input {
 }
 
 .dbit-listing-author a {
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-size: 0.8rem;
     font-weight: 650;
     text-decoration: none;
@@ -3123,7 +3123,7 @@ textarea.dbit-input {
 
 .dbit-feed-profile h2 {
     margin: 2px 0;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -3150,7 +3150,7 @@ textarea.dbit-input {
 }
 
 .dbit-feed-tip h2 i {
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
 }
 
 .dbit-feed-tip p {
@@ -3173,13 +3173,13 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 11px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
 }
 
 .dbit-gallery-item > a {
     display: block;
     aspect-ratio: 4 / 3;
-    background: #eef2fa;
+    background: #edf2f7;
     overflow: hidden;
 }
 
@@ -3204,7 +3204,7 @@ textarea.dbit-input {
 
 .dbit-gallery-item figcaption strong {
     overflow: hidden;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.8rem;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -3217,7 +3217,7 @@ textarea.dbit-input {
 }
 
 .dbit-gallery-item figcaption a {
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     font-weight: 600;
 }
 
@@ -3240,9 +3240,9 @@ textarea.dbit-input {
 
 .dbit-chapter-card:hover,
 .dbit-chapter-card:focus {
-    border-color: var(--dbit-navy, #0b2468);
+    border-color: var(--dbit-navy, #07294d);
     color: #222 !important;
-    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
     transform: translateY(-1px);
 }
 
@@ -3254,8 +3254,8 @@ textarea.dbit-input {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 15px;
 }
 
@@ -3269,7 +3269,7 @@ textarea.dbit-input {
 
 .dbit-chapter-copy strong {
     overflow: hidden;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.88rem;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -3289,7 +3289,7 @@ textarea.dbit-input {
 }
 
 .dbit-chapter-count strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1rem;
     font-weight: 800;
 }
@@ -3314,20 +3314,20 @@ textarea.dbit-input {
     padding: 20px;
     color: #222 !important;
     text-decoration: none;
-    border-top: 3px solid var(--dbit-navy, #0b2468);
+    border-top: 3px solid var(--dbit-navy, #07294d);
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-year-card:hover,
 .dbit-year-card:focus {
-    border-top-color: var(--dbit-accent, #f12b0b);
+    border-top-color: var(--dbit-accent, #bf1212);
     color: #222 !important;
-    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
     transform: translateY(-1px);
 }
 
 .dbit-year-number {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.7rem;
     font-weight: 800;
     letter-spacing: -0.02em;
@@ -3347,7 +3347,7 @@ textarea.dbit-input {
 }
 
 .dbit-year-count strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
 }
 
 .dbit-year-link {
@@ -3355,7 +3355,7 @@ textarea.dbit-input {
     align-items: center;
     gap: 5px;
     margin-top: 8px;
-    color: var(--dbit-accent, #f12b0b);
+    color: var(--dbit-accent, #bf1212);
     font-size: 0.72rem;
     font-weight: 750;
     text-transform: uppercase;
@@ -3381,14 +3381,14 @@ textarea.dbit-input {
     height: 46px;
     margin-bottom: 14px;
     border-radius: 11px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 18px;
 }
 
 .dbit-invite-panel h2 {
     margin: 0 0 8px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.3rem;
     font-weight: 800;
 }
@@ -3414,7 +3414,7 @@ textarea.dbit-input {
     padding: 0 12px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 8px;
-    background: #fafbfd;
+    background: #f9fbfc;
     color: #333;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.76rem;
@@ -3428,7 +3428,7 @@ textarea.dbit-input {
 
 .dbit-invite-ideas h2 {
     margin: 0 0 14px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -3442,7 +3442,7 @@ textarea.dbit-input {
 }
 
 .dbit-invite-sender strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
 }
 
 /* Birthdays */
@@ -3461,8 +3461,8 @@ textarea.dbit-input {
 }
 
 .dbit-birthday-card.is-today {
-    border-color: var(--dbit-accent, #f12b0b);
-    box-shadow: 0 6px 20px rgba(241, 43, 11, 0.1);
+    border-color: var(--dbit-accent, #bf1212);
+    box-shadow: 0 6px 20px rgba(191, 18, 18, 0.1);
 }
 
 .dbit-birthday-date {
@@ -3474,13 +3474,13 @@ textarea.dbit-input {
     width: 58px;
     height: 66px;
     border-radius: 10px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     line-height: 1.05;
 }
 
 .dbit-birthday-card.is-today .dbit-birthday-date {
-    background: var(--dbit-accent, #f12b0b);
+    background: var(--dbit-accent, #bf1212);
     color: #fff;
 }
 
@@ -3527,7 +3527,7 @@ textarea.dbit-input {
 .dbit-birthday-body h2 {
     margin: 0;
     overflow: hidden;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.92rem;
     font-weight: 750;
     text-overflow: ellipsis;
@@ -3535,7 +3535,7 @@ textarea.dbit-input {
 }
 
 .dbit-birthday-body h2 a {
-    color: var(--dbit-navy, #0b2468) !important;
+    color: var(--dbit-navy, #07294d) !important;
     text-decoration: none;
 }
 
@@ -3570,10 +3570,10 @@ textarea.dbit-input {
 
 .dbit-id-card {
     overflow: hidden;
-    border: 1px solid #cfd6e6;
+    border: 1px solid #cbd5df;
     border-radius: 16px;
     background: #fff;
-    box-shadow: 0 14px 36px rgba(11, 36, 104, 0.14);
+    box-shadow: 0 14px 36px rgba(7, 41, 77, 0.14);
 }
 
 .dbit-id-head {
@@ -3581,7 +3581,7 @@ textarea.dbit-input {
     align-items: center;
     gap: 11px;
     padding: 16px 20px;
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
     color: #fff;
 }
 
@@ -3593,7 +3593,7 @@ textarea.dbit-input {
     width: 38px;
     height: 38px;
     border-radius: 9px;
-    background: var(--dbit-accent, #f12b0b);
+    background: var(--dbit-accent, #bf1212);
     color: #fff;
     font-size: 17px;
 }
@@ -3644,7 +3644,7 @@ textarea.dbit-input {
 .dbit-id-photo img {
     width: 112px !important;
     height: 112px !important;
-    border: 4px solid #eef2fa !important;
+    border: 4px solid #edf2f7 !important;
     border-radius: 12px !important;
     object-fit: cover;
 }
@@ -3659,8 +3659,8 @@ textarea.dbit-input {
     margin-bottom: 6px;
     padding: 3px 8px;
     border-radius: 99px;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
     font-size: 0.62rem;
     font-weight: 800;
     letter-spacing: 0.06em;
@@ -3669,7 +3669,7 @@ textarea.dbit-input {
 
 .dbit-id-info h2 {
     margin: 0 0 2px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.35rem;
     font-weight: 800;
     line-height: 1.2;
@@ -3719,7 +3719,7 @@ textarea.dbit-input {
     flex-wrap: wrap;
     padding: 14px 22px 16px;
     border-top: 1px solid var(--dbit-border, #e2e2e2);
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .dbit-id-foot > div:first-child {
@@ -3737,7 +3737,7 @@ textarea.dbit-input {
 }
 
 .dbit-id-foot strong {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.84rem;
     letter-spacing: 0.04em;
@@ -3745,13 +3745,13 @@ textarea.dbit-input {
 
 .dbit-id-strip {
     height: 8px;
-    background: var(--dbit-navy, #0b2468);
-    border-top: 3px solid var(--dbit-accent, #f12b0b);
+    background: var(--dbit-navy, #07294d);
+    border-top: 3px solid var(--dbit-accent, #bf1212);
 }
 
 .dbit-id-notes h2 {
     margin: 0 0 12px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -3770,14 +3770,14 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
 }
 
 .alumni-panel-title {
     margin-bottom: 14px;
     padding: 12px 14px;
     border-radius: 9px;
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
     color: #fff;
     font-size: 0.92rem;
     font-weight: 750;
@@ -3789,7 +3789,7 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
 }
 
 .alumni-admin-nav .nav-link {
@@ -3807,8 +3807,8 @@ textarea.dbit-input {
 .alumni-admin-nav .nav-link:hover,
 .alumni-admin-nav .nav-link:focus,
 .alumni-admin-nav .nav-link.active {
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468) !important;
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d) !important;
     font-weight: 700;
 }
 
@@ -3824,7 +3824,7 @@ textarea.dbit-input {
 .alumni-page-header h1,
 .alumni-page-header h2 {
     margin: 0 0 5px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.55rem;
     font-weight: 800;
     letter-spacing: -0.015em;
@@ -3846,7 +3846,7 @@ textarea.dbit-input {
     padding: 24px 18px;
     border: 1px dashed var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
     color: var(--dbit-muted, #777);
     font-size: 0.85rem;
     text-align: center;
@@ -3881,9 +3881,9 @@ textarea.dbit-input {
 }
 
 .alumni-badge-role {
-    border-color: #d7e0f4;
-    background: #eef2fa;
-    color: var(--dbit-navy, #0b2468);
+    border-color: #d3e0ec;
+    background: #edf2f7;
+    color: var(--dbit-navy, #07294d);
 }
 
 .alumni-card {
@@ -3891,7 +3891,7 @@ textarea.dbit-input {
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 11px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
 }
 
 .alumni-card-grid {
@@ -3910,11 +3910,11 @@ textarea.dbit-input {
     padding: 14px;
     border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 10px;
-    background: #fafbfd;
+    background: #f9fbfc;
 }
 
 .alumni-kpi-value {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1.45rem;
     font-weight: 800;
     line-height: 1.15;
@@ -3951,7 +3951,7 @@ textarea.dbit-input {
 
 .alumni-club-name {
     margin: 0 0 4px;
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 1rem;
     font-weight: 750;
 }
@@ -4006,7 +4006,7 @@ textarea.dbit-input {
 }
 
 .alumni-module .table thead th {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.72rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -4015,12 +4015,12 @@ textarea.dbit-input {
 }
 
 .alumni-module .nav-pills .nav-link {
-    color: var(--dbit-navy, #0b2468);
+    color: var(--dbit-navy, #07294d);
     font-size: 0.8rem;
 }
 
 .alumni-module .nav-pills .nav-link.active {
-    background: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #07294d);
     color: #fff;
 }
 
@@ -4456,14 +4456,14 @@ textarea.dbit-input {
     }
 
     .dbit-id-head {
-        background: #0b2468 !important;
+        background: #07294d !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
 
     .dbit-id-strip {
-        background: #0b2468 !important;
-        border-top-color: #f12b0b !important;
+        background: #07294d !important;
+        border-top-color: #bf1212 !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
@@ -4471,32 +4471,32 @@ textarea.dbit-input {
 
 /* --------------------------------------------------------------------------
    Redesigned DBIT Alumni Dashboard
-   Palette: orange #E94B0B, white #FFFFFF, bg #F5F5F5,
+   Palette: orange #bf1212, white #FFFFFF, bg #F5F5F5,
    text #252525, secondary #777777, borders #E2E2E2
    -------------------------------------------------------------------------- */
 
 .dbit-btn-accent {
-    border-color: #e94b0b;
-    background: #e94b0b;
+    border-color: #bf1212;
+    background: #bf1212;
 }
 
 .dbit-btn-accent:hover,
 .dbit-btn-accent:focus {
-    border-color: #c93f08;
-    background: #c93f08;
+    border-color: #9c0e0e;
+    background: #9c0e0e;
 }
 
 .dbit-dashboard-page {
-    --dbit-navy: #e94b0b;
-    --dbit-navy-2: #c93f08;
-    --dbit-navy-dark: #a93306;
-    --dbit-navy-soft: #fff1ec;
+    --dbit-navy: #bf1212;
+    --dbit-navy-2: #9c0e0e;
+    --dbit-navy-dark: #7a0a0a;
+    --dbit-navy-soft: #fcebeb;
     --dbit-text: #252525;
     --dbit-muted: #777777;
     --dbit-border: #e2e2e2;
-    --dbit-accent: #e94b0b;
-    --dbit-accent-dark: #c93f08;
-    --dbit-accent-soft: #fff1ec;
+    --dbit-accent: #bf1212;
+    --dbit-accent-dark: #9c0e0e;
+    --dbit-accent-soft: #fcebeb;
     color: var(--dbit-text);
 }
 
@@ -4537,38 +4537,38 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-btn-navy {
-    border-color: #e94b0b;
-    background: #e94b0b;
+    border-color: #bf1212;
+    background: #bf1212;
     color: #ffffff !important;
 }
 
 .dbit-dashboard-page .dbit-btn-navy:hover,
 .dbit-dashboard-page .dbit-btn-navy:focus {
-    border-color: #c93f08;
-    background: #c93f08;
+    border-color: #9c0e0e;
+    background: #9c0e0e;
     color: #ffffff !important;
 }
 
 .dbit-dashboard-page .dbit-btn-outline {
-    border-color: #f0cfc2;
+    border-color: #e4c4c4;
     background: #ffffff;
-    color: #c93f08 !important;
+    color: #9c0e0e !important;
 }
 
 .dbit-dashboard-page .dbit-btn-outline:hover,
 .dbit-dashboard-page .dbit-btn-outline:focus {
-    border-color: #e94b0b;
-    background: #fff1ec;
-    color: #c93f08 !important;
+    border-color: #bf1212;
+    background: #fcebeb;
+    color: #9c0e0e !important;
 }
 
 .dbit-dashboard-page .dbit-link {
-    color: #c93f08;
+    color: #9c0e0e;
 }
 
 .dbit-dashboard-page .dbit-link:hover,
 .dbit-dashboard-page .dbit-link:focus {
-    color: #a93306;
+    color: #7a0a0a;
 }
 
 /* Left: profile card */
@@ -4580,7 +4580,7 @@ textarea.dbit-input {
 .dbit-dashboard-page .dbit-profile-cover {
     position: relative;
     height: 96px;
-    background: linear-gradient(135deg, #f2672e 0%, #e94b0b 48%, #c93f08 100%);
+    background: linear-gradient(135deg, #d14242 0%, #bf1212 48%, #9c0e0e 100%);
     overflow: hidden;
 }
 
@@ -4648,9 +4648,9 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-chip-role {
-    border-color: #ffd8c7;
-    background: #fff1ec;
-    color: #c93f08;
+    border-color: #f8d2d2;
+    background: #fcebeb;
+    color: #9c0e0e;
 }
 
 .dbit-dashboard-page .dbit-chip-pending {
@@ -4669,15 +4669,15 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-profile-details i {
-    color: #e94b0b;
+    color: #bf1212;
 }
 
 .dbit-dashboard-page .dbit-profile-progress {
     margin-bottom: 15px;
     padding: 10px 12px;
-    border: 1px solid #f3dfd6;
+    border: 1px solid #e8d3d3;
     border-radius: 9px;
-    background: #fff8f5;
+    background: #fdf7f7;
 }
 
 .dbit-dashboard-page .dbit-progress-head {
@@ -4688,19 +4688,19 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-progress-head strong {
-    color: #e94b0b;
+    color: #bf1212;
     font-weight: 800;
 }
 
 .dbit-dashboard-page .dbit-progress-track {
     height: 6px;
     border-radius: 99px;
-    background: #f2ddd3;
+    background: #e6d2d2;
 }
 
 .dbit-dashboard-page .dbit-progress-track span {
     border-radius: inherit;
-    background: #e94b0b;
+    background: #bf1212;
 }
 
 .dbit-dashboard-page .dbit-progress-status {
@@ -4731,11 +4731,11 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-profile-stats a:hover,
 .dbit-dashboard-page .dbit-profile-stats a:focus {
-    background: #fff7f3;
+    background: #fdf6f6;
 }
 
 .dbit-dashboard-page .dbit-profile-stats strong {
-    color: #e94b0b;
+    color: #bf1212;
 }
 
 .dbit-dashboard-page .dbit-profile-stats span {
@@ -4749,12 +4749,12 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-quicklinks a:hover,
 .dbit-dashboard-page .dbit-quicklinks a:focus {
-    background: #fff7f3;
+    background: #fdf6f6;
 }
 
 .dbit-dashboard-page .dbit-quicklink-icon {
-    background: #fff1ec;
-    color: #e94b0b;
+    background: #fcebeb;
+    color: #bf1212;
 }
 
 .dbit-dashboard-page .dbit-quicklink-copy strong {
@@ -4788,9 +4788,9 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-share-btn:hover,
 .dbit-dashboard-page .dbit-share-btn:focus {
-    border-color: #e94b0b;
-    background: #fff7f3;
-    color: #e94b0b !important;
+    border-color: #bf1212;
+    background: #fdf6f6;
+    color: #bf1212 !important;
 }
 
 .dbit-dashboard-page .dbit-share-facebook:hover,
@@ -4872,8 +4872,8 @@ textarea.dbit-input {
 .dbit-dashboard-page .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror:focus,
 .dbit-dashboard-page .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror.ProseMirror-focused,
 .dbit-dashboard-page .dbit-composer-body .contentForm-input:focus {
-    border-color: #e94b0b !important;
-    box-shadow: 0 0 0 3px rgba(233, 75, 11, 0.14) !important;
+    border-color: #bf1212 !important;
+    box-shadow: 0 0 0 3px rgba(191, 18, 18, 0.14) !important;
 }
 
 /* Right: Digital Alumni ID banner */
@@ -4884,9 +4884,9 @@ textarea.dbit-input {
     gap: 16px;
     padding: 20px 22px;
     border-radius: 14px;
-    background: linear-gradient(135deg, #e94b0b 0%, #d44208 55%, #b83705 100%);
+    background: linear-gradient(135deg, #bf1212 0%, #a81010 55%, #8c0d0d 100%);
     color: #ffffff;
-    box-shadow: 0 10px 26px rgba(233, 75, 11, 0.22);
+    box-shadow: 0 10px 26px rgba(191, 18, 18, 0.22);
     overflow: hidden;
 }
 
@@ -4972,7 +4972,7 @@ textarea.dbit-input {
     padding: 0 18px;
     border-color: #ffffff !important;
     background: #ffffff !important;
-    color: #e94b0b !important;
+    color: #bf1212 !important;
     font-weight: 750;
     box-shadow: 0 4px 12px rgba(37, 37, 37, 0.14);
 }
@@ -4980,8 +4980,8 @@ textarea.dbit-input {
 .dbit-id-banner-btn:hover,
 .dbit-id-banner-btn:focus {
     border-color: #ffffff !important;
-    background: #fff7f3 !important;
-    color: #c93f08 !important;
+    background: #fdf6f6 !important;
+    color: #9c0e0e !important;
 }
 
 /* Right: quick action cards */
@@ -5014,9 +5014,9 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-action-card:hover,
 .dbit-dashboard-page .dbit-action-card:focus {
-    border-color: #e94b0b;
+    border-color: #bf1212;
     color: #252525;
-    box-shadow: 0 10px 24px rgba(233, 75, 11, 0.12);
+    box-shadow: 0 10px 24px rgba(191, 18, 18, 0.12);
     transform: translateY(-1px);
 }
 
@@ -5027,8 +5027,8 @@ textarea.dbit-input {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: #fff1ec;
-    color: #e94b0b;
+    background: #fcebeb;
+    color: #bf1212;
     font-size: 16px;
 }
 
@@ -5056,7 +5056,7 @@ textarea.dbit-input {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: #e94b0b;
+    color: #bf1212;
     font-size: 0.7rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -5086,7 +5086,7 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-kpi strong {
-    color: #e94b0b;
+    color: #bf1212;
 }
 
 .dbit-dashboard-page .dbit-kpi {
@@ -5124,8 +5124,8 @@ textarea.dbit-input {
     width: 38px;
     height: 38px;
     border-radius: 10px;
-    background: #fff1ec;
-    color: #e94b0b;
+    background: #fcebeb;
+    color: #bf1212;
     font-size: 16px;
 }
 
@@ -5389,10 +5389,10 @@ textarea.dbit-input {
     gap: 8px;
     min-height: 42px;
     padding: 7px 10px;
-    border: 1px solid #f9d5c3;
+    border: 1px solid #ecc6c6;
     border-radius: 9px;
-    background: #fff4ef;
-    color: #b43a07 !important;
+    background: #fdf1f1;
+    color: #8f0d0d !important;
     font-size: 0.79rem;
     font-weight: 700;
     line-height: 1.2;
@@ -5402,9 +5402,9 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-quicklinks a:hover,
 .dbit-dashboard-page .dbit-quicklinks a:focus {
-    border-color: #e94b0b;
-    background: #ffeadf;
-    color: #a93306 !important;
+    border-color: #bf1212;
+    background: #fbe3e3;
+    color: #7a0a0a !important;
 }
 
 .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon {
@@ -5415,8 +5415,8 @@ textarea.dbit-input {
     width: 26px;
     height: 26px;
     border-radius: 50%;
-    background: #ffe1d1;
-    color: #e94b0b;
+    background: #f9d6d6;
+    color: #bf1212;
     font-size: 12px;
 }
 
@@ -5564,15 +5564,15 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 }
 
 .dbit-dashboard-page .dbit-composer-tool i {
-    color: #e94b0b;
+    color: #bf1212;
     font-size: 13px;
 }
 
 .dbit-dashboard-page .dbit-composer-tool:hover,
 .dbit-dashboard-page .dbit-composer-tool:focus {
-    border-color: #f3bfa5;
-    background: #fff4ef;
-    color: #c93f08;
+    border-color: #e8b4b4;
+    background: #fdf1f1;
+    color: #9c0e0e;
 }
 
 .dbit-dashboard-page .dbit-composer-body .contentForm_options {
@@ -5637,10 +5637,10 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
         gap: 7px;
         min-height: 44px;
         padding: 0 16px;
-        border: 1px solid #f3bfa5;
+        border: 1px solid #e8b4b4;
         border-radius: 999px;
         background: #ffffff;
-        color: #b43a07;
+        color: #8f0d0d;
         font-family: inherit;
         font-size: 0.78rem;
         font-weight: 750;
@@ -5650,14 +5650,14 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     }
 
     .dbit-feedback-widget .dbit-feedback-toggle i {
-        color: #e94b0b;
+        color: #bf1212;
         font-size: 14px;
     }
 
     .dbit-feedback-widget .dbit-feedback-toggle:hover,
     .dbit-feedback-widget .dbit-feedback-toggle:focus {
-        border-color: #e94b0b;
-        background: #fff4ef;
+        border-color: #bf1212;
+        background: #fdf1f1;
     }
 
     .dbit-feedback-widget.is-open {
@@ -5704,9 +5704,9 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     min-height: 36px;
     margin-left: auto;
     padding: 0 18px;
-    border: 1px solid #e94b0b;
+    border: 1px solid #bf1212;
     border-radius: 8px;
-    background: #e94b0b;
+    background: #bf1212;
     color: #ffffff;
     font-size: 0.76rem;
     font-weight: 700;
@@ -5714,8 +5714,8 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 
 .dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button:hover,
 .dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button:focus {
-    border-color: #c93f08;
-    background: #c93f08;
+    border-color: #9c0e0e;
+    background: #9c0e0e;
 }
 
 .dbit-dashboard-page .dbit-composer-body .contentForm_options .nav-pills .nav-link {
@@ -5775,8 +5775,8 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(1) .dbit-action-icon {
-    background: #fff1ec;
-    color: #e94b0b;
+    background: #fcebeb;
+    color: #bf1212;
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(2) .dbit-action-icon {
@@ -5826,7 +5826,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     margin-top: auto;
     padding: 0 12px;
     border-radius: 8px;
-    background: #e94b0b;
+    background: #bf1212;
     color: #ffffff;
     font-size: 0.66rem;
     font-weight: 750;
@@ -5838,7 +5838,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 
 .dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta,
 .dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta {
-    background: #c93f08;
+    background: #9c0e0e;
 }
 
 .dbit-dashboard-page .dbit-action-cta i {

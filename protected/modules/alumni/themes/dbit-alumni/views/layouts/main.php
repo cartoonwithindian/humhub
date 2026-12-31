@@ -162,7 +162,7 @@ if ($route === 'alumni/dashboard/index') {
         <title><?= Html::encode($this->pageTitle) ?></title>
         <meta charset="<?= Yii::$app->charset ?>">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="theme-color" content="#E94B0B">
+        <meta name="theme-color" content="#bf1212">
         <?php $this->head() ?>
         <?= $this->render('head') ?>
     </head>
