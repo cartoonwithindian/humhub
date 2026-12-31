@@ -1,534 +1,2916 @@
-/* Alumni Network & Student Engagement - portal styles */
+/* DBIT Alumni Portal — module UI styles */
 
 .alumni-module {
-    --al-navy: var(--dbit-navy, #0b2545);
-    --al-navy-600: var(--dbit-navy-600, #12365f);
-    --al-orange: var(--dbit-orange, #e87722);
-    --al-orange-strong: var(--dbit-orange-strong, #c4610a);
-    --al-orange-soft: var(--dbit-orange-soft, #fff3e8);
-    --al-surface-alt: var(--dbit-surface-alt, #f7f9fc);
-    --al-border: var(--dbit-border, #e2e8f0);
-    --al-border-strong: var(--dbit-border-strong, #cbd5e1);
-    --al-text: var(--dbit-text, #1f2d3d);
-    --al-muted: var(--dbit-muted, #5c6b7a);
-    --al-link: #0b4f8a;
-    --al-shadow-sm: var(--dbit-shadow-sm, 0 1px 2px rgba(7, 26, 51, 0.06));
-    --al-shadow: var(--dbit-shadow, 0 12px 34px rgba(7, 26, 51, 0.1));
+    max-width: 1320px;
+    padding-top: 26px;
+    padding-bottom: 56px;
+    color: var(--dbit-text, #222);
+}
 
-    padding-top: 22px;
-    padding-bottom: 48px;
-    color: var(--al-text);
+.alumni-module *,
+.alumni-module *::before,
+.alumni-module *::after {
+    box-sizing: border-box;
+}
+
+.dbit-page {
+    width: 100%;
+    color: var(--dbit-text, #222);
+}
+
+.dbit-page h1,
+.dbit-page h2,
+.dbit-page h3,
+.dbit-page h4 {
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-muted {
+    color: var(--dbit-muted, #777) !important;
+}
+
+.dbit-eyebrow {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+}
+
+.dbit-page-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.dbit-page-head h1 {
+    margin: 0 0 6px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+}
+
+.dbit-page-head p {
+    max-width: 740px;
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.dbit-page-head p strong {
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+}
+
+.dbit-page-foot {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+/* Cards */
+.dbit-card {
+    position: relative;
+    padding: 22px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+}
+
+.dbit-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.dbit-card-head h2 {
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.05rem;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.dbit-card-head p {
+    margin-top: 3px;
+    font-size: 0.8rem;
+}
+
+.dbit-card-head-tight {
+    margin-bottom: 12px;
+}
+
+.dbit-divider {
+    margin: 22px 0;
+    border: 0;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    opacity: 1;
+}
+
+.dbit-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--dbit-navy, #0b2468) !important;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.dbit-link:hover,
+.dbit-link:focus {
+    color: var(--dbit-accent, #f12b0b) !important;
+}
+
+.dbit-count-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 22px;
+    padding: 0 8px;
+    border-radius: 99px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.7rem;
+    font-weight: 800;
+    vertical-align: middle;
+}
+
+/* Buttons */
+.dbit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-height: 40px;
+    padding: 0 16px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--dbit-navy, #0b2468);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 650;
+    line-height: 1.1;
+    text-align: center;
+    text-decoration: none !important;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.dbit-btn i {
+    font-size: 0.86em;
+}
+
+.dbit-btn:hover,
+.dbit-btn:focus {
+    text-decoration: none !important;
+}
+
+.dbit-btn:focus-visible {
+    outline: 2px solid var(--dbit-accent, #f12b0b) !important;
+    outline-offset: 2px;
+}
+
+.dbit-btn-navy {
+    border-color: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #0b2468);
+    color: #fff !important;
+}
+
+.dbit-btn-navy:hover,
+.dbit-btn-navy:focus {
+    border-color: var(--dbit-navy-2, #102d78);
+    background: var(--dbit-navy-2, #102d78);
+    color: #fff !important;
+}
+
+.dbit-btn-accent {
+    border-color: var(--dbit-accent, #f12b0b);
+    background: var(--dbit-accent, #f12b0b);
+    color: #fff !important;
+}
+
+.dbit-btn-accent:hover,
+.dbit-btn-accent:focus {
+    border-color: #cf2206;
+    background: #cf2206;
+    color: #fff !important;
+}
+
+.dbit-btn-outline {
+    border-color: #cfd6e6;
+    background: #fff;
+    color: var(--dbit-navy, #0b2468) !important;
+}
+
+.dbit-btn-outline:hover,
+.dbit-btn-outline:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468) !important;
+}
+
+.dbit-btn-light {
+    border-color: var(--dbit-border, #e2e2e2);
+    background: #f5f5f5;
+    color: #333 !important;
+}
+
+.dbit-btn-light:hover,
+.dbit-btn-light:focus {
+    border-color: #cfcfcf;
+    background: #ececec;
+}
+
+.dbit-btn-success {
+    border-color: #1b7f4d;
+    background: #1b7f4d;
+    color: #fff !important;
+}
+
+.dbit-btn-success:hover,
+.dbit-btn-success:focus {
+    border-color: #156a3f;
+    background: #156a3f;
+}
+
+.dbit-btn-sm {
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 0.75rem;
+}
+
+.dbit-btn-block {
+    width: 100%;
+}
+
+.dbit-btn-grow {
+    flex: 1 1 0;
+}
+
+.dbit-inline-form {
+    display: inline-flex;
+    flex: 1 1 auto;
+    margin: 0;
+}
+
+.dbit-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #fff;
+    color: #444;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.dbit-icon-btn:hover,
+.dbit-icon-btn:focus {
+    border-color: #cfd6e6;
+    background: #f5f7fb;
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-icon-btn-danger {
+    color: #b91c1c;
+}
+
+.dbit-icon-btn-danger:hover,
+.dbit-icon-btn-danger:focus {
+    border-color: #f2b8b8;
+    background: #fdecec;
+    color: #b91c1c;
+}
+
+.dbit-icon-link {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    color: var(--dbit-navy, #0b2468) !important;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.dbit-icon-link:hover,
+.dbit-icon-link:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    background: #eef2fa;
+}
+
+/* Chips */
+.dbit-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 99px;
+    background: #f5f5f5;
+    color: #555;
+    font-size: 0.64rem;
+    font-weight: 750;
+    letter-spacing: 0.035em;
+    line-height: 1.15;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.dbit-chip-navy {
+    border-color: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #0b2468);
+    color: #fff;
+}
+
+.dbit-chip-role {
+    border-color: #d7e0f4;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-chip-verified {
+    border-color: #bfe3cf;
+    background: #eaf7f0;
+    color: #1b7f4d;
+}
+
+.dbit-chip-danger {
+    border-color: #f2b8b8;
+    background: #fdecec;
+    color: #b91c1c;
+}
+
+.dbit-label {
+    display: block;
+    margin-bottom: 2px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Alerts and empty states */
+.dbit-alert {
+    margin-bottom: 16px;
+    padding: 12px 15px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    background: #fff;
+    font-size: 0.84rem;
+}
+
+.dbit-alert-danger {
+    border-color: #f2b8b8;
+    background: #fdf2f2;
+    color: #991b1b;
+}
+
+.dbit-alert ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.dbit-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.dbit-empty-compact {
+    padding: 26px 18px;
+}
+
+.dbit-empty-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 22px;
+}
+
+.dbit-empty-state h2 {
+    margin: 0 0 6px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.15rem;
+    font-weight: 750;
+}
+
+.dbit-empty-state p {
+    max-width: 480px;
+    margin: 0 0 16px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+.dbit-empty-state p:last-child {
+    margin-bottom: 0;
+}
+
+.dbit-empty-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+}
+
+.dbit-empty-inline {
+    margin: 0 0 12px;
+    padding: 13px 15px;
+    border: 1px dashed var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #fafbfd;
+    color: var(--dbit-muted, #777);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.dbit-empty-inline:last-child {
+    margin-bottom: 0;
+}
+
+/* Forms */
+.dbit-form {
+    margin: 0;
+}
+
+.dbit-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 16px;
+}
+
+.dbit-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.dbit-field-full {
+    grid-column: 1 / -1;
+}
+
+.dbit-field label:not(.dbit-check) {
+    color: #333;
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+.dbit-field label span[aria-hidden="true"] {
+    color: var(--dbit-accent, #f12b0b);
+}
+
+.dbit-input {
+    width: 100%;
+    min-height: 41px;
+    padding: 8px 12px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #ffffff;
+    color: var(--dbit-text, #222);
+    font-family: inherit;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+textarea.dbit-input {
+    min-height: 84px;
+    resize: vertical;
+}
+
+.dbit-input:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(11, 36, 104, 0.12);
+}
+
+.dbit-input::placeholder {
+    color: #9a9a9a;
+}
+
+.dbit-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: #333;
+    font-size: 0.82rem;
+    font-weight: 500 !important;
+    cursor: pointer;
+}
+
+.dbit-check input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-field-error {
+    color: #b91c1c;
+    font-size: 0.72rem;
+}
+
+.dbit-form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    margin-top: 18px;
+}
+
+.dbit-subsection {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-subsection h3 {
+    margin: 0 0 12px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+/* Pagination */
+.dbit-pagination-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.dbit-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-pagination li {
+    list-style: none;
+}
+
+.dbit-pagination a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 11px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--dbit-navy, #0b2468) !important;
+    font-size: 0.78rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.dbit-pagination a:hover,
+.dbit-pagination a:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    background: #eef2fa;
+}
+
+.dbit-pagination .active a {
+    border-color: var(--dbit-navy, #0b2468);
+    background: var(--dbit-navy, #0b2468);
+    color: #fff !important;
+}
+
+.dbit-pagination .disabled a {
+    pointer-events: none;
+    opacity: 0.45;
 }
 
 /* --------------------------------------------------------------------------
-   Shared page header / typography
+   Dashboard
    -------------------------------------------------------------------------- */
 
-.alumni-page-header {
+.dbit-dashboard-layout {
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.dbit-dashboard-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.dbit-dashboard-main {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+.dbit-profile-card,
+.dbit-profile-hero-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.dbit-profile-cover {
+    position: relative;
+    height: 90px;
+    background: var(--dbit-navy, #0b2468);
+    overflow: hidden;
+}
+
+.dbit-profile-cover::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 6px;
+    height: 100%;
+    background: var(--dbit-accent, #f12b0b);
+}
+
+.dbit-profile-cover-mark {
+    position: absolute;
+    right: 20px;
+    bottom: -18px;
+    color: rgba(255, 255, 255, 0.13);
+    font-size: 4.2rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    user-select: none;
+}
+
+.dbit-profile-body {
+    padding: 0 20px 20px;
+}
+
+.dbit-profile-avatar-wrap {
+    margin-top: -43px;
+    margin-bottom: 10px;
+}
+
+.dbit-profile-avatar {
+    display: inline-flex !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+.dbit-profile-avatar img {
+    width: 88px !important;
+    height: 88px !important;
+    max-width: none !important;
+    border: 4px solid #fff !important;
+    border-radius: 50% !important;
+    background: #eef2fa;
+    box-shadow: 0 4px 14px rgba(11, 36, 104, 0.16);
+    object-fit: cover;
+}
+
+.dbit-profile-name {
+    margin: 0 0 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.dbit-profile-handle {
+    margin: 0 0 8px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.76rem;
+}
+
+.dbit-profile-role {
+    margin: 0 0 10px;
+    color: #333;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.dbit-profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 14px;
+}
+
+.dbit-profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-profile-details li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #444;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+.dbit-profile-details i {
+    flex: 0 0 16px;
+    margin-top: 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.82rem;
+    text-align: center;
+}
+
+.dbit-profile-progress {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    border: 1px solid #e3e9f5;
+    border-radius: 9px;
+    background: #f6f8fc;
+}
+
+.dbit-progress-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    color: #555;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.dbit-progress-head strong {
+    color: var(--dbit-navy, #0b2468);
+    font-weight: 800;
+}
+
+.dbit-progress-track {
+    height: 6px;
+    overflow: hidden;
+    border-radius: 99px;
+    background: #dfe5f0;
+}
+
+.dbit-progress-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--dbit-navy, #0b2468);
+}
+
+.dbit-profile-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.dbit-profile-actions-secondary {
+    margin-bottom: 14px;
+}
+
+.dbit-profile-actions .dbit-inline-form {
+    flex: 1 1 0;
+}
+
+.dbit-profile-actions .dbit-btn-block,
+.dbit-profile-actions .dbit-btn-grow {
+    flex: 1 1 0;
+}
+
+.dbit-profile-actions .dropdown {
+    display: flex;
+    flex: 1 1 0;
+}
+
+.dbit-dropdown-menu {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    box-shadow: 0 12px 30px rgba(11, 36, 104, 0.16);
+}
+
+.dbit-dropdown-menu .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    color: #222;
+    font-size: 0.8rem;
+}
+
+.dbit-dropdown-menu .dropdown-item:hover,
+.dbit-dropdown-menu .dropdown-item:focus {
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-dropdown-menu .dropdown-item i {
+    width: 15px;
+    color: var(--dbit-navy, #0b2468);
+    text-align: center;
+}
+
+.dbit-profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    background: var(--dbit-border, #e2e2e2);
+}
+
+.dbit-profile-stats a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    padding: 9px 4px;
+    background: #fff;
+    color: var(--dbit-muted, #777) !important;
+    text-align: center;
+    text-decoration: none;
+}
+
+.dbit-profile-stats a:hover,
+.dbit-profile-stats a:focus {
+    background: #f6f8fc;
+}
+
+.dbit-profile-stats strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.dbit-profile-stats span {
+    font-size: 0.66rem;
+    font-weight: 600;
+}
+
+.dbit-quicklinks-card .dbit-card-head,
+.dbit-invite-card .dbit-card-head {
+    margin-bottom: 12px;
+}
+
+.dbit-quicklinks {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0 -8px;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-quicklinks li {
+    margin: 0;
+    list-style: none;
+}
+
+.dbit-quicklinks a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    color: #222 !important;
+    text-decoration: none;
+}
+
+.dbit-quicklinks a:hover,
+.dbit-quicklinks a:focus {
+    background: #f2f5fb;
+}
+
+.dbit-quicklink-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 12px;
+}
+
+.dbit-quicklink-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.3;
+}
+
+.dbit-quicklink-copy strong {
+    color: #222;
+    font-size: 0.8rem;
+    font-weight: 650;
+}
+
+.dbit-quicklink-copy small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.69rem;
+}
+
+.dbit-quicklink-arrow {
+    color: #b0b6c2;
+    font-size: 14px;
+}
+
+.dbit-invite-card > p {
+    margin: 0 0 12px;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.dbit-share-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 7px;
+    margin-bottom: 13px;
+}
+
+.dbit-share-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--dbit-navy, #0b2468) !important;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.dbit-share-btn:hover,
+.dbit-share-btn:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    background: #eef2fa;
+}
+
+.dbit-share-whatsapp:hover,
+.dbit-share-whatsapp:focus {
+    border-color: #25d366;
+    background: #eafaf0;
+    color: #128c4b !important;
+}
+
+.dbit-share-linkedin:hover,
+.dbit-share-linkedin:focus {
+    border-color: #0a66c2;
+    background: #eaf3fc;
+    color: #0a66c2 !important;
+}
+
+.dbit-invite-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dbit-welcome {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
     gap: 16px;
     flex-wrap: wrap;
-    margin: 0 0 22px;
 }
 
-.alumni-page-header h1,
-.alumni-page-header h2 {
-    margin: 0 0 6px;
-    color: var(--al-navy);
-    font-size: 1.65rem;
+.dbit-welcome h2 {
+    margin: 0 0 5px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.5rem;
     font-weight: 800;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
 }
 
-.alumni-page-header p {
-    max-width: 720px;
-    color: var(--al-muted);
-    font-size: 0.9rem;
+.dbit-welcome p {
+    max-width: 640px;
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.86rem;
     line-height: 1.55;
 }
 
-.alumni-muted {
-    color: var(--al-muted) !important;
+.dbit-welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
-.alumni-eyebrow {
-    display: inline-block;
-    margin-bottom: 5px;
-    color: var(--al-orange-strong);
+.dbit-composer-card {
+    padding: 20px 22px;
+}
+
+.dbit-composer-head {
+    margin-bottom: 12px;
+}
+
+.dbit-live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 9px;
+    border: 1px solid #cfe6da;
+    border-radius: 99px;
+    background: #f0faf4;
+    color: #1b7f4d;
     font-size: 0.68rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    white-space: nowrap;
 }
 
-.alumni-eyebrow-light {
-    color: #f6a15e;
+.dbit-live-pill > span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1b7f4d;
 }
 
-.alumni-section {
-    margin-bottom: 24px;
+.dbit-composer-body {
+    padding-top: 2px;
 }
 
-.alumni-section-head {
+.dbit-composer-body .wall-entry,
+.dbit-composer-body .panel,
+.dbit-composer-body .contentForm {
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.dbit-composer-body .ProseMirror,
+.dbit-composer-body .contentForm-input {
+    min-height: 84px;
+}
+
+.dbit-section-head {
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
     gap: 12px;
+    margin-bottom: 12px;
+}
+
+.dbit-section-head h2 {
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.dbit-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.dbit-action-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 168px;
+    padding: 17px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 12px;
+    background: #fff;
+    color: #222;
+    font-family: inherit;
+    text-align: left;
+    text-decoration: none !important;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.dbit-action-card:hover,
+.dbit-action-card:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    color: #222;
+    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    transform: translateY(-1px);
+}
+
+.dbit-action-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 17px;
+}
+
+.dbit-action-icon-accent {
+    background: #fff0ed;
+    color: var(--dbit-accent, #f12b0b);
+}
+
+.dbit-action-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dbit-action-copy strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.9rem;
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.dbit-action-copy span {
+    color: var(--dbit-muted, #777);
+    font-size: 0.76rem;
+    line-height: 1.5;
+}
+
+.dbit-action-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.dbit-activity-head {
+    align-items: flex-start;
     flex-wrap: wrap;
+}
+
+.dbit-activity-tools {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.dbit-stream-wrap {
+    min-width: 0;
+}
+
+.dbit-stream .wall-entry,
+.dbit-stream .panel {
+    border-color: var(--dbit-border, #e2e2e2) !important;
+    border-radius: 10px !important;
+    box-shadow: none !important;
+}
+
+.dbit-stream .wall-entry {
     margin-bottom: 14px;
 }
 
-.alumni-section-head h2,
-.alumni-section-head h3 {
-    color: var(--al-navy);
+.dbit-stream .wall-entry:last-child {
+    margin-bottom: 0;
+}
+
+.dbit-stream .placeholder-empty-stream {
+    margin: 0;
+    padding: 26px 18px;
+    border: 1px dashed var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
+    color: var(--dbit-muted, #777);
+    text-align: center;
+}
+
+.dbit-admin-snapshot .dbit-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+}
+
+.dbit-kpi {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 14px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    background: #fafbfd;
+}
+
+.dbit-kpi strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.3rem;
     font-weight: 800;
-    letter-spacing: -0.015em;
+    line-height: 1.15;
+}
+
+.dbit-kpi span {
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+    line-height: 1.35;
+}
+
+.dbit-core-admin {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-core-admin > span {
+    color: var(--dbit-muted, #777);
+    font-size: 0.76rem;
+    font-weight: 650;
+}
+
+.dbit-core-admin-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.dbit-role-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-role-list li {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 11px 12px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    background: #fafbfd;
+}
+
+.dbit-role-list li > i {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 12px;
+}
+
+.dbit-role-list li > div {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.35;
+}
+
+.dbit-role-list strong {
+    color: #222;
+    font-size: 0.82rem;
+}
+
+.dbit-role-list small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+}
+
+/* Quick action modal */
+.dbit-modal {
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.dbit-modal .modal-header {
+    align-items: flex-start;
+    padding: 20px 22px 14px;
+    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-modal .modal-title {
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.dbit-modal .modal-body {
+    padding: 18px 22px;
+}
+
+.dbit-modal .modal-footer {
+    gap: 8px;
+    padding: 14px 22px 18px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    background: #fafbfd;
+}
+
+.dbit-modal .modal-footer .dbit-btn {
+    flex: 0 0 auto;
 }
 
 /* --------------------------------------------------------------------------
-   Dashboard hero
+   Alumni Directory
    -------------------------------------------------------------------------- */
 
-.alumni-dashboard {
-    width: 100%;
-}
-
-.alumni-hero {
-    position: relative;
+.dbit-directory-header {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
     flex-wrap: wrap;
-    margin: 0 0 24px;
-    padding: 28px 32px;
-    overflow: hidden;
-    border-radius: 18px;
-    background-color: #071a33;
-    background-image:
-        radial-gradient(circle at 88% -10%, rgba(232, 119, 34, 0.4), transparent 44%),
-        linear-gradient(120deg, #071a33 0%, #0b2545 55%, #12365f 100%);
-    box-shadow: 0 14px 34px rgba(7, 26, 51, 0.18);
-    color: #ffffff;
+    margin-bottom: 20px;
+    padding: 20px 22px;
 }
 
-.alumni-hero::before,
-.alumni-hero::after {
+.dbit-directory-header h1 {
+    margin: 0 0 4px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.65rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.dbit-directory-header p {
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.84rem;
+}
+
+.dbit-directory-header p strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.95rem;
+}
+
+.dbit-directory-search {
+    flex: 0 1 460px;
+    min-width: 260px;
+    margin: 0;
+}
+
+.dbit-search-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.dbit-search-wrap > i {
     position: absolute;
-    border: 1px solid rgba(255, 255, 255, 0.09);
-    border-radius: 50%;
-    content: "";
+    left: 13px;
+    color: var(--dbit-muted, #777);
+    font-size: 13px;
     pointer-events: none;
 }
 
-.alumni-hero::before {
-    right: -70px;
-    bottom: -130px;
-    width: 280px;
-    height: 280px;
+.dbit-search-wrap input {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 43px;
+    padding: 0 12px 0 36px;
+    border: 0;
+    background: transparent;
+    color: #222;
+    font-family: inherit;
+    font-size: 0.84rem;
+    outline: none;
 }
 
-.alumni-hero::after {
-    right: 40px;
-    bottom: -80px;
-    width: 150px;
-    height: 150px;
-    border-color: rgba(232, 119, 34, 0.28);
+.dbit-search-wrap .dbit-btn {
+    flex: 0 0 auto;
+    height: 43px;
+    border-radius: 0;
 }
 
-.alumni-hero-copy,
-.alumni-hero-actions {
-    position: relative;
-    z-index: 1;
+.dbit-search-wrap:focus-within {
+    border-color: var(--dbit-navy, #0b2468);
+    box-shadow: 0 0 0 3px rgba(11, 36, 104, 0.12);
 }
 
-.alumni-hero-copy {
+.dbit-directory-layout {
+    display: grid;
+    grid-template-columns: 276px minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.dbit-directory-filters {
+    position: static;
+    max-height: none;
+    padding: 18px;
+    overflow: visible;
+}
+
+.dbit-filter-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 11px;
+    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-filter-head h2 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.95rem;
+    font-weight: 750;
+}
+
+.dbit-filter-head h2 i {
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 12px;
+}
+
+.dbit-clear-link {
+    color: var(--dbit-accent, #f12b0b) !important;
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dbit-filter-field {
+    margin-bottom: 11px;
+}
+
+.dbit-filter-label {
+    display: block;
+    margin-bottom: 4px;
+    color: #444;
+    font-size: 0.72rem;
+    font-weight: 650;
+}
+
+.dbit-filter-field .dbit-input {
+    min-height: 36px;
+    padding: 6px 9px;
+    font-size: 0.78rem;
+}
+
+.dbit-filter-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 15px;
+    padding-top: 13px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-filter-actions .dbit-btn {
+    min-height: 37px;
+    font-size: 0.78rem;
+}
+
+.dbit-filter-toggle {
+    display: none;
+}
+
+.dbit-directory-results {
     min-width: 0;
 }
 
-.alumni-hero h1 {
-    margin: 0 0 6px;
-    color: #ffffff;
-    font-size: clamp(1.6rem, 2.4vw, 2.05rem);
-    font-weight: 800;
-    letter-spacing: -0.025em;
-    line-height: 1.1;
+.dbit-alumni-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
 }
 
-.alumni-hero-sub {
-    color: rgba(255, 255, 255, 0.76);
-    font-size: 0.88rem;
+.dbit-alumni-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
-.alumni-hero-actions {
+.dbit-alumni-card:hover {
+    border-color: #c7d2e8;
+    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    transform: translateY(-2px);
+}
+
+.dbit-alumni-card-photo {
     display: flex;
     align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
-.alumni-hero .alumni-hero-btn {
-    display: inline-flex;
-    align-items: center;
     justify-content: center;
-    gap: 8px;
-    padding: 9px 16px;
-    border-radius: 10px;
-    font-size: 0.82rem;
-    font-weight: 600;
-    line-height: 1.2;
+    height: 126px;
+    background: #eef2fa;
+    border-bottom: 1px solid #e2e8f4;
     text-decoration: none;
-    white-space: nowrap;
-    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
-.alumni-hero .alumni-hero-btn.btn-light {
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    background: rgba(255, 255, 255, 0.12);
-    color: #ffffff;
+.dbit-alumni-avatar {
+    display: inline-flex !important;
+    width: auto !important;
+    height: auto !important;
 }
 
-.alumni-hero .alumni-hero-btn.btn-light:hover,
-.alumni-hero .alumni-hero-btn.btn-light:focus-visible {
-    border-color: rgba(255, 255, 255, 0.42);
-    background: rgba(255, 255, 255, 0.2);
-    color: #ffffff;
+.dbit-alumni-avatar img {
+    width: 86px !important;
+    height: 86px !important;
+    max-width: none !important;
+    border: 3px solid #fff !important;
+    border-radius: 50% !important;
+    background: #dfe6f5;
+    box-shadow: 0 3px 10px rgba(11, 36, 104, 0.14);
+    object-fit: cover;
 }
 
-.alumni-hero .alumni-hero-btn-accent {
-    border: 1px solid var(--al-orange);
-    background: var(--al-orange);
-    color: #ffffff !important;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+.dbit-alumni-card-body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    padding: 14px;
 }
 
-.alumni-hero .alumni-hero-btn-accent:hover,
-.alumni-hero .alumni-hero-btn-accent:focus-visible {
-    border-color: #f08a3c;
-    background: #f08a3c;
-    color: #ffffff !important;
+.dbit-alumni-card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.dbit-alumni-name {
+    margin: 0 0 3px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.98rem;
+    font-weight: 750;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.dbit-alumni-name a {
+    color: var(--dbit-navy, #0b2468) !important;
+    text-decoration: none;
+}
+
+.dbit-alumni-name a:hover,
+.dbit-alumni-name a:focus {
+    color: var(--dbit-accent, #f12b0b) !important;
+}
+
+.dbit-alumni-role-line {
+    margin: 0 0 8px;
+    color: #555;
+    font-size: 0.74rem;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.dbit-alumni-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 0 0 13px;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-alumni-meta li {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.dbit-alumni-meta i {
+    flex: 0 0 13px;
+    margin-top: 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.72rem;
+    text-align: center;
+}
+
+.dbit-alumni-card-actions {
+    display: flex;
+    gap: 7px;
+    margin-top: auto;
+}
+
+.dbit-alumni-card-actions .dbit-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 8px;
+    font-size: 0.72rem;
 }
 
 /* --------------------------------------------------------------------------
-   Dashboard two-column layout
+   Alumni Profile
    -------------------------------------------------------------------------- */
 
-.alumni-dashboard-grid {
+.dbit-profile-layout {
     display: grid;
-    grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
+    grid-template-columns: 336px minmax(0, 1fr);
     gap: 24px;
     align-items: start;
 }
 
-.alumni-dashboard-sidebar,
-.alumni-dashboard-main {
+.dbit-profile-side,
+.dbit-profile-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
     min-width: 0;
 }
 
-.alumni-dashboard .alumni-card {
-    height: auto;
-    margin: 0;
-    padding: 22px;
-    border: 1px solid var(--al-border);
-    border-radius: 16px;
-    background: #ffffff;
-    box-shadow: var(--al-shadow-sm);
+.dbit-profile-hero-card .dbit-profile-body {
+    padding: 0 22px 22px;
 }
 
-.alumni-dashboard-sidebar .alumni-card + .alumni-card {
+.dbit-profile-hero-card .dbit-profile-avatar-wrap {
+    margin-top: -52px;
+}
+
+.dbit-profile-hero-card .dbit-profile-avatar img {
+    width: 104px !important;
+    height: 104px !important;
+}
+
+.dbit-profile-hero-card .dbit-profile-name {
+    font-size: 1.35rem;
+}
+
+.dbit-about-block {
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-about-block p {
+    margin: 4px 0 0;
+    color: #333;
+    font-size: 0.84rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.dbit-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+}
+
+.dbit-info-list > div {
+    display: grid;
+    grid-template-columns: minmax(90px, 38%) minmax(0, 1fr);
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dbit-info-list > div:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.dbit-info-list dt {
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
+    font-weight: 600;
+}
+
+.dbit-info-list dd {
+    margin: 0;
+    color: #222;
+    font-size: 0.8rem;
+    font-weight: 550;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.dbit-network-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-network-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    list-style: none;
+}
+
+.dbit-network-list .image-upload-container,
+.dbit-network-list li > span:first-child {
+    flex: 0 0 auto;
+}
+
+.dbit-network-list img {
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-network-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.3;
+}
+
+.dbit-network-copy a {
+    overflow: hidden;
+    color: var(--dbit-navy, #0b2468) !important;
+    font-size: 0.82rem;
+    font-weight: 650;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-network-copy small {
+    overflow: hidden;
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.dbit-experience-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 12px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 9px;
+    background: #fafbfd;
+}
+
+.dbit-experience-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 13px;
+}
+
+.dbit-experience-item > div {
+    min-width: 0;
+}
+
+.dbit-experience-item strong {
+    display: block;
+    color: #222;
+    font-size: 0.82rem;
+    font-weight: 650;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.dbit-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-timeline > li {
+    position: relative;
+    display: flex;
+    gap: 14px;
+    margin: 0;
+    padding: 0 0 0 2px;
+    list-style: none;
+}
+
+.dbit-timeline > li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 38px;
+    bottom: -20px;
+    left: 17px;
+    width: 1px;
+    background: var(--dbit-border, #e2e2e2);
+}
+
+.dbit-timeline-dot {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #d7e0f4;
+    border-radius: 9px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 12px;
+}
+
+.dbit-timeline-content {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0 0 2px;
+}
+
+.dbit-timeline-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.dbit-timeline-head h3 {
+    margin: 0 0 2px;
+    color: #1f2937;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.dbit-timeline-org {
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.dbit-date-pill {
+    flex: 0 0 auto;
+    padding: 3px 8px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 99px;
+    background: #f7f8fa;
+    color: var(--dbit-muted, #777);
+    font-size: 0.68rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.dbit-timeline-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 14px;
+    margin: 7px 0 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
+}
+
+.dbit-timeline-meta i {
+    margin-right: 3px;
+}
+
+.dbit-timeline-desc {
+    margin: 8px 0 0;
+    color: #444;
+    font-size: 0.82rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Profile edit */
+.dbit-edit-layout {
+    display: grid;
+    grid-template-columns: 276px minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.dbit-edit-side {
+    position: sticky;
+    top: calc(var(--hh-fixed-header-height, 126px) + 16px);
+}
+
+.dbit-edit-profile-summary {
+    text-align: center;
+}
+
+.dbit-edit-profile-summary img {
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-edit-profile-summary h2 {
+    margin: 12px 0 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dbit-edit-profile-summary p {
+    margin: 0 0 14px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.78rem;
+}
+
+.dbit-edit-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin: 18px 0 0;
+    padding: 14px 0 0;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    list-style: none;
+    text-align: left;
+}
+
+.dbit-edit-tips li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0;
+    color: #555;
+    font-size: 0.75rem;
+    line-height: 1.45;
+    list-style: none;
+}
+
+.dbit-edit-tips i {
+    flex: 0 0 13px;
+    margin-top: 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 11px;
+}
+
+.dbit-edit-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.dbit-edit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-edit-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #fafbfd;
+    list-style: none;
+}
+
+.dbit-edit-list li > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.4;
+}
+
+.dbit-edit-list strong {
+    color: #222;
+    font-size: 0.82rem;
+}
+
+.dbit-edit-list span {
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
+}
+
+.dbit-role-list,
+.dbit-network-list,
+.dbit-timeline,
+.dbit-edit-list,
+.dbit-conversation-list,
+.dbit-suggestion-list {
+    padding-left: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Messages
+   -------------------------------------------------------------------------- */
+
+.dbit-messages-layout {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.dbit-messages-side {
+    padding: 16px;
+}
+
+.dbit-message-person {
+    text-align: center;
+}
+
+.dbit-message-person img {
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-message-person h2 {
+    margin: 10px 0 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dbit-message-person p {
+    margin: 0 0 14px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.78rem;
+}
+
+.dbit-message-person-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dbit-suggestion-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    list-style: none;
+}
+
+.dbit-suggestion-list li {
+    margin: 0;
+    list-style: none;
+}
+
+.dbit-suggestion-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    color: #222 !important;
+    text-decoration: none;
+}
+
+.dbit-suggestion-list a:hover,
+.dbit-suggestion-list a:focus {
+    background: #f2f5fb;
+}
+
+.dbit-suggestion-list img {
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-suggestion-list a > span {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.3;
+}
+
+.dbit-suggestion-list strong {
+    overflow: hidden;
+    color: #222;
+    font-size: 0.8rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-suggestion-list small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.7rem;
+}
+
+.dbit-suggestion-list .fa-angle-right {
+    color: #b0b6c2;
+    font-size: 14px;
+}
+
+.dbit-conversation-card {
+    padding: 18px 20px;
+}
+
+.dbit-conversation-list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    list-style: none;
+}
+
+.dbit-conversation-item {
+    margin: 0;
+    border-bottom: 1px solid #f0f0f0;
+    list-style: none;
+}
+
+.dbit-conversation-item:last-child {
+    border-bottom: 0;
+}
+
+.dbit-conversation-item > a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 8px;
+    border-radius: 8px;
+    color: #222 !important;
+    text-decoration: none;
+}
+
+.dbit-conversation-item > a:hover,
+.dbit-conversation-item > a:focus {
+    background: #f5f7fb;
+}
+
+.dbit-conversation-avatar {
+    flex: 0 0 auto;
+}
+
+.dbit-conversation-avatar img {
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-conversation-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.dbit-conversation-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.dbit-conversation-top strong {
+    overflow: hidden;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.85rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-conversation-top time {
+    flex: 0 0 auto;
+    color: var(--dbit-muted, #777);
+    font-size: 0.68rem;
+}
+
+.dbit-conversation-preview {
+    overflow: hidden;
+    color: var(--dbit-muted, #777);
+    font-size: 0.77rem;
+    line-height: 1.4;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-conversation-item.is-unread .dbit-conversation-preview {
+    color: #333;
+    font-weight: 600;
+}
+
+.dbit-unread-pill {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-width: 21px;
+    height: 21px;
+    padding: 0 6px;
+    border-radius: 99px;
+    background: var(--dbit-accent, #f12b0b);
+    color: #fff;
+    font-size: 0.66rem;
+    font-weight: 800;
+}
+
+.dbit-conversation-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 520px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.dbit-conversation-panel > .dbit-empty-state {
+    flex: 1 1 auto;
+    justify-content: center;
+}
+
+.dbit-chat-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+    background: #fafbfd;
+}
+
+.dbit-chat-head > div {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.35;
+}
+
+.dbit-chat-head strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.9rem;
+}
+
+.dbit-chat-head small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+}
+
+.dbit-chat-head > i {
+    color: var(--dbit-muted, #777);
+    font-size: 13px;
+}
+
+.dbit-chat-body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 430px;
+    min-height: 260px;
+    padding: 18px 20px;
+    overflow-y: auto;
+    background: #f8f9fb;
+}
+
+.dbit-chat-empty {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--dbit-muted, #777);
+    text-align: center;
+}
+
+.dbit-chat-empty i {
+    color: #b3bbcc;
+    font-size: 28px;
+}
+
+.dbit-chat-empty p {
+    margin: 0;
+    font-size: 0.82rem;
+}
+
+.dbit-chat-row {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.dbit-chat-row.is-mine {
+    justify-content: flex-end;
+}
+
+.dbit-chat-bubble {
+    max-width: min(78%, 520px);
+    padding: 10px 13px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 12px 12px 12px 4px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(11, 36, 104, 0.04);
+}
+
+.dbit-chat-row.is-mine .dbit-chat-bubble {
+    border-color: var(--dbit-navy, #0b2468);
+    border-radius: 12px 12px 4px 12px;
+    background: var(--dbit-navy, #0b2468);
+    color: #fff;
+}
+
+.dbit-chat-bubble p {
+    margin: 0 0 4px;
+    font-size: 0.83rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.dbit-chat-bubble time {
+    display: block;
+    color: var(--dbit-muted, #777);
+    font-size: 0.64rem;
+    text-align: right;
+}
+
+.dbit-chat-row.is-mine .dbit-chat-bubble time {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.dbit-chat-composer {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    margin: 0;
+    padding: 14px 16px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    background: #fff;
+}
+
+.dbit-chat-composer textarea {
+    flex: 1 1 auto;
+    min-height: 46px;
+    max-height: 150px;
+    padding: 9px 12px;
+    resize: vertical;
+}
+
+.dbit-chat-composer .dbit-btn {
+    flex: 0 0 auto;
+    height: 42px;
+}
+
+/* --------------------------------------------------------------------------
+   Static pages (About / Help / FAQs)
+   -------------------------------------------------------------------------- */
+
+.dbit-static-hero {
+    margin-bottom: 22px;
+    padding: 34px 36px;
+    border-radius: 14px;
+    background: var(--dbit-navy, #0b2468);
+    color: #fff;
+}
+
+.dbit-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.74rem;
+}
+
+.dbit-breadcrumb a {
+    color: rgba(255, 255, 255, 0.82) !important;
+    text-decoration: none;
+}
+
+.dbit-breadcrumb a:hover,
+.dbit-breadcrumb a:focus {
+    color: #fff !important;
+    text-decoration: underline;
+}
+
+.dbit-static-hero .dbit-eyebrow {
+    color: #ff9b89;
+}
+
+.dbit-static-hero h1 {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+}
+
+.dbit-static-hero p {
+    max-width: 680px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.dbit-static-layout {
+    display: grid;
+    grid-template-columns: 248px minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.dbit-static-side {
+    position: sticky;
+    top: calc(var(--hh-fixed-header-height, 126px) + 16px);
+    padding: 16px;
+}
+
+.dbit-static-side .dbit-card-head {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+}
+
+.dbit-side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dbit-side-nav a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 9px;
+    border-radius: 7px;
+    color: #333 !important;
+    font-size: 0.8rem;
+    font-weight: 550;
+    text-decoration: none;
+}
+
+.dbit-side-nav a i {
+    width: 15px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 12px;
+    text-align: center;
+}
+
+.dbit-side-nav a:hover,
+.dbit-side-nav a:focus {
+    background: #f2f5fb;
+    color: var(--dbit-navy, #0b2468) !important;
+}
+
+.dbit-side-nav a.is-active {
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468) !important;
+    font-weight: 700;
+}
+
+.dbit-side-nav a.is-active i {
+    color: var(--dbit-accent, #f12b0b);
+}
+
+.dbit-static-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.dbit-prose {
+    padding: 28px 30px;
+}
+
+.dbit-prose h2 {
+    margin: 0 0 12px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.dbit-prose h3 {
+    margin: 20px 0 8px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1rem;
+    font-weight: 750;
+}
+
+.dbit-prose p {
+    margin: 0 0 13px;
+    color: #3b3b3b;
+    font-size: 0.88rem;
+    line-height: 1.75;
+}
+
+.dbit-prose p:last-child {
+    margin-bottom: 0;
+}
+
+.dbit-check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 0;
+    color: #3b3b3b;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    list-style: none;
+}
+
+.dbit-check-list i {
+    flex: 0 0 14px;
+    margin-top: 4px;
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 11px;
+}
+
+.dbit-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.dbit-feature-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dbit-feature-grid > div {
+    padding: 16px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
+}
+
+.dbit-feature-grid i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    margin-bottom: 10px;
+    border-radius: 9px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 14px;
+}
+
+.dbit-feature-grid h3 {
+    margin: 0 0 5px;
+    font-size: 0.9rem;
+}
+
+.dbit-feature-grid p {
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.78rem;
+    line-height: 1.55;
+}
+
+.dbit-quote-card {
+    position: relative;
+    margin-top: 20px;
+    padding: 18px 20px 18px 46px;
+    border-left: 3px solid var(--dbit-accent, #f12b0b);
+    border-radius: 0 9px 9px 0;
+    background: #f7f9fc;
+}
+
+.dbit-quote-card > i {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 18px;
+}
+
+.dbit-quote-card p {
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.65;
+}
+
+.dbit-signoff {
+    margin-top: 18px !important;
+    color: var(--dbit-navy, #0b2468) !important;
+}
+
+.dbit-team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 14px;
     margin-top: 18px;
 }
 
-.alumni-dashboard-main .alumni-card + .alumni-card {
-    margin-top: 22px;
+.dbit-team-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 18px 12px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
+    text-align: center;
 }
 
-.alumni-dashboard .alumni-card-head {
+.dbit-team-card img {
+    margin-bottom: 7px;
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-team-card strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.86rem;
+}
+
+.dbit-team-card small {
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 0.68rem;
+    font-weight: 650;
+}
+
+.dbit-team-card span {
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+}
+
+.dbit-help-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.dbit-help-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
+}
+
+.dbit-help-item > span {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 14px;
+}
+
+.dbit-help-item h3 {
+    margin: 0 0 4px;
+    font-size: 0.88rem;
+}
+
+.dbit-help-item p {
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.78rem;
+    line-height: 1.55;
+}
+
+.dbit-prose-cta {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
     flex-wrap: wrap;
-    margin-bottom: 16px;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
 }
 
-.alumni-card-title {
-    margin: 0 0 12px;
-    color: var(--al-navy);
-    font-size: 1rem;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-}
-
-.alumni-card-head .alumni-card-title {
-    margin-bottom: 0;
-    font-size: 1.2rem;
-    letter-spacing: -0.015em;
-}
-
-/* --------------------------------------------------------------------------
-   Profile card
-   -------------------------------------------------------------------------- */
-
-.alumni-dashboard .alumni-profile-card {
-    padding: 0;
-    overflow: hidden;
-}
-
-.alumni-profile-banner {
-    height: 88px;
-    background-color: var(--al-navy);
-    background-image:
-        radial-gradient(circle at 85% 15%, rgba(232, 119, 34, 0.48), transparent 46%),
-        linear-gradient(120deg, #071a33 0%, #0b2545 52%, #12365f 100%);
-}
-
-.alumni-profile-body {
-    padding: 0 22px 22px;
-    text-align: center;
-}
-
-.alumni-profile-avatar {
-    display: flex;
-    justify-content: center;
-    margin-top: -48px;
-}
-
-.alumni-profile-avatar .alumni-avatar {
-    display: inline-flex;
-    padding: 4px;
-    border-radius: 50%;
-    background: #ffffff;
-    box-shadow: 0 8px 22px rgba(7, 26, 51, 0.18);
-}
-
-.alumni-profile-avatar .alumni-avatar img {
-    display: block;
-    width: 88px !important;
-    height: 88px !important;
-    border-radius: 50% !important;
-    object-fit: cover;
-}
-
-.alumni-profile-name {
-    margin: 12px 0 2px;
-    color: var(--al-navy);
-    font-size: 1.15rem;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    overflow-wrap: anywhere;
-}
-
-.alumni-profile-handle {
+.dbit-prose-cta p {
     margin: 0;
-    color: var(--al-muted);
-    font-size: 0.82rem;
 }
 
-.alumni-profile-badges {
+.dbit-faq-list {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px;
-    margin-top: 12px;
-}
-
-.alumni-profile-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+    flex-direction: column;
+    gap: 10px;
     margin-top: 16px;
 }
 
-.alumni-profile-actions .btn {
-    display: inline-flex;
-    flex: 1 1 110px;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    padding: 7px 10px;
+.dbit-faq-item {
+    border: 1px solid var(--dbit-border, #e2e2e2);
     border-radius: 9px;
-    font-size: 0.78rem;
-    font-weight: 600;
-    white-space: nowrap;
+    background: #fafbfd;
+    overflow: hidden;
 }
 
-/* --------------------------------------------------------------------------
-   Sidebar cards / meta lists
-   -------------------------------------------------------------------------- */
-
-.alumni-dashboard-sidebar .alumni-sidebar-card {
-    padding: 18px 20px;
+.dbit-faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 15px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.86rem;
+    font-weight: 650;
+    list-style: none;
+    cursor: pointer;
 }
 
-.alumni-dashboard .alumni-meta-list li {
-    padding: 9px 0;
-    border-bottom: 1px solid #eef2f7;
+.dbit-faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.dbit-faq-item summary i {
+    flex: 0 0 auto;
+    color: var(--dbit-muted, #777);
+    font-size: 13px;
+    transition: transform 0.15s ease;
+}
+
+.dbit-faq-item[open] summary {
+    background: #eef2fa;
+}
+
+.dbit-faq-item[open] summary i {
+    transform: rotate(180deg);
+}
+
+.dbit-faq-item p {
+    margin: 0;
+    padding: 13px 15px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    color: #444;
     font-size: 0.84rem;
-    line-height: 1.45;
+    line-height: 1.65;
 }
 
-.alumni-dashboard .alumni-meta-list li:first-child {
-    padding-top: 0;
+.dbit-contact-block {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 18px 0 20px;
 }
 
-.alumni-dashboard .alumni-meta-list li:last-child {
-    padding-bottom: 0;
-    border-bottom: 0;
+.dbit-contact-block > div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 16px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
 }
 
-.alumni-dashboard .alumni-meta-list .alumni-meta-label {
-    color: var(--al-muted);
+.dbit-contact-block i {
+    margin-bottom: 6px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 17px;
+}
+
+.dbit-contact-block span {
+    color: var(--dbit-muted, #777);
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
 }
 
-.alumni-dashboard .alumni-meta-list a {
-    color: var(--al-link);
-    font-weight: 600;
-}
-
-.alumni-dashboard .alumni-meta-list a:hover {
-    color: var(--al-orange-strong);
-}
-
-.alumni-dashboard .alumni-admin-card {
-    border-color: #f1dcc6;
-    background: linear-gradient(180deg, #ffffff 0%, #fff8f1 100%);
-}
-
-.alumni-dashboard .alumni-admin-card .alumni-muted {
-    font-size: 0.84rem;
-    line-height: 1.5;
-}
-
-.alumni-dashboard .alumni-admin-card .btn {
-    width: 100%;
-    border-radius: 9px;
-    font-weight: 600;
+.dbit-contact-block a,
+.dbit-contact-block strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.86rem;
+    font-weight: 650;
+    overflow-wrap: anywhere;
 }
 
 /* --------------------------------------------------------------------------
-   Activity card: composer + stream
+   Opportunity / listing pages
    -------------------------------------------------------------------------- */
 
-.alumni-dashboard .alumni-activity-card {
-    padding: 22px 24px;
-}
-
-.alumni-composer {
+.dbit-guest-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
     margin-bottom: 18px;
+    padding: 20px 22px;
 }
 
-.alumni-composer > .panel {
+.dbit-guest-banner h2 {
+    margin: 0 0 4px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.1rem;
+    font-weight: 750;
+}
+
+.dbit-guest-banner p {
     margin: 0;
-    border: 1px solid var(--al-border);
-    border-radius: 12px;
-    background: var(--al-surface-alt);
-    box-shadow: none;
+    color: var(--dbit-muted, #777);
+    font-size: 0.82rem;
 }
 
-.alumni-composer > .panel > .panel-body {
-    padding: 14px 16px;
+.dbit-post-card {
+    margin-bottom: 20px;
+    padding: 0;
+    overflow: hidden;
 }
 
-.alumni-composer .ProseMirror {
-    border-radius: 10px;
-    background: #ffffff;
+.dbit-post-card > summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 20px;
+    list-style: none;
+    cursor: pointer;
 }
 
-.alumni-composer .contentForm_options {
-    margin-top: 12px;
-}
-
-.alumni-composer .contentForm_options > hr {
+.dbit-post-card > summary::-webkit-details-marker {
     display: none;
 }
 
-.alumni-composer .contentForm_options .btn_container {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.alumni-composer .contentForm_options .btn_container .float-end {
-    margin-left: auto;
-}
-
-.alumni-dashboard-stream {
-    margin-top: 4px;
-}
-
-.alumni-dashboard-stream .s2_streamContent > div {
-    margin-bottom: 14px;
-}
-
-.alumni-dashboard-stream .streamMessage .panel {
-    margin: 0 0 16px;
-    border: 1px dashed var(--al-border-strong);
-    border-radius: 12px;
-    background: var(--al-surface-alt);
-    box-shadow: none;
-}
-
-.alumni-dashboard-stream .streamMessage .panel-body {
-    padding: 26px 18px;
-    color: var(--al-muted);
-    font-size: 0.88rem;
-    line-height: 1.5;
-    text-align: center;
-}
-
-.alumni-dashboard-stream .wall-entry .panel,
-.alumni-dashboard-stream .stream-entry .panel {
-    border: 1px solid var(--al-border);
-    border-radius: 14px;
-    box-shadow: var(--al-shadow-sm);
-}
-
-/* --------------------------------------------------------------------------
-   Quick access
-   -------------------------------------------------------------------------- */
-
-.alumni-dashboard .alumni-quick-card {
-    padding: 22px 24px;
-}
-
-.alumni-quick-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 12px;
-}
-
-.alumni-quick-link {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-width: 0;
-    padding: 14px;
-    border: 1px solid var(--al-border);
-    border-radius: 12px;
-    background: #ffffff;
-    color: inherit;
-    text-decoration: none;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
-}
-
-.alumni-quick-link:hover,
-.alumni-quick-link:focus-visible {
-    border-color: rgba(232, 119, 34, 0.55);
-    box-shadow: 0 8px 20px rgba(7, 26, 51, 0.08);
-    color: inherit;
-    text-decoration: none;
-    transform: translateY(-1px);
-}
-
-.alumni-quick-icon {
+.dbit-post-summary-icon {
     display: inline-flex;
     flex: 0 0 auto;
     align-items: center;
@@ -536,376 +2918,1530 @@
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: var(--al-orange-soft);
-    color: var(--al-orange-strong);
-    font-size: 1rem;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 15px;
 }
 
-.alumni-quick-copy {
+.dbit-post-card > summary > span:nth-child(2) {
     display: flex;
+    flex: 1 1 auto;
     flex-direction: column;
     min-width: 0;
-}
-
-.alumni-quick-label {
-    color: var(--al-navy);
-    font-size: 0.88rem;
-    font-weight: 700;
-    line-height: 1.25;
-}
-
-.alumni-quick-desc {
-    margin-top: 2px;
-    color: var(--al-muted);
-    font-size: 0.75rem;
     line-height: 1.35;
 }
 
-/* --------------------------------------------------------------------------
-   Platform overview (admin KPIs)
-   -------------------------------------------------------------------------- */
-
-.alumni-overview .alumni-kpi-grid {
-    gap: 14px;
-    margin-bottom: 18px;
+.dbit-post-card > summary strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.92rem;
 }
 
-.alumni-overview .alumni-kpi {
-    position: relative;
-    padding: 18px;
+.dbit-post-card > summary small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
+}
+
+.dbit-post-summary-cta {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 5px;
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 0.76rem;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.dbit-post-summary-cta i {
+    transition: transform 0.15s ease;
+}
+
+.dbit-post-card[open] .dbit-post-summary-cta i {
+    transform: rotate(180deg);
+}
+
+.dbit-post-form-wrap {
+    padding: 20px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    background: #fafbfd;
+}
+
+.dbit-listing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.dbit-listing-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 20px;
+}
+
+.dbit-listing-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dbit-listing-type {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    border-radius: 99px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.66rem;
+    font-weight: 750;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.dbit-listing-top time {
+    color: var(--dbit-muted, #777);
+    font-size: 0.7rem;
+}
+
+.dbit-listing-card h2 {
+    margin: 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.08rem;
+    font-weight: 750;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.dbit-listing-org,
+.dbit-listing-date {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 14px;
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.77rem;
+}
+
+.dbit-listing-org i,
+.dbit-listing-date i {
+    margin-right: 3px;
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-listing-desc {
+    margin: 2px 0 4px;
+    color: #444;
+    font-size: 0.83rem;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.dbit-listing-author {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: auto;
+    padding-top: 13px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.dbit-listing-author img {
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-listing-author > div {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.dbit-listing-author a {
+    color: var(--dbit-navy, #0b2468) !important;
+    font-size: 0.8rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.dbit-listing-author small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.68rem;
+}
+
+.dbit-listing-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 3px;
+}
+
+.dbit-listing-actions .dbit-inline-form {
+    flex: 0 0 auto;
+    margin-left: auto;
+}
+
+/* Feed */
+.dbit-feed-layout {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.dbit-feed-side {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.dbit-feed-profile h2 {
+    margin: 2px 0;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dbit-feed-profile p {
+    margin: 0 0 10px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.78rem;
+}
+
+.dbit-feed-side-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.dbit-feed-tip h2 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 7px;
+    font-size: 0.92rem;
+}
+
+.dbit-feed-tip h2 i {
+    color: var(--dbit-accent, #f12b0b);
+}
+
+.dbit-feed-tip p {
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.8rem;
+    line-height: 1.55;
+}
+
+/* Galleries */
+.dbit-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.dbit-gallery-item {
+    margin: 0;
     overflow: hidden;
-    border: 1px solid var(--al-border);
-    border-radius: 14px;
-    background: #ffffff;
-    box-shadow: var(--al-shadow-sm);
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
 }
 
-.alumni-overview .alumni-kpi::before {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    width: 4px;
-    background: linear-gradient(180deg, var(--al-orange), var(--al-navy));
-    content: "";
+.dbit-gallery-item > a {
+    display: block;
+    aspect-ratio: 4 / 3;
+    background: #eef2fa;
+    overflow: hidden;
 }
 
-.alumni-overview .alumni-kpi-value {
-    color: var(--al-navy);
-    font-size: 1.85rem;
+.dbit-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.dbit-gallery-item:hover img {
+    transform: scale(1.03);
+}
+
+.dbit-gallery-item figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 11px 12px;
+}
+
+.dbit-gallery-item figcaption strong {
+    overflow: hidden;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.8rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-gallery-item figcaption span {
+    color: var(--dbit-muted, #777);
+    font-size: 0.69rem;
+    line-height: 1.4;
+}
+
+.dbit-gallery-item figcaption a {
+    color: var(--dbit-navy, #0b2468) !important;
+    font-weight: 600;
+}
+
+/* Chapters */
+.dbit-chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.dbit-chapter-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    color: #222 !important;
+    text-decoration: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.dbit-chapter-card:hover,
+.dbit-chapter-card:focus {
+    border-color: var(--dbit-navy, #0b2468);
+    color: #222 !important;
+    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    transform: translateY(-1px);
+}
+
+.dbit-chapter-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 15px;
+}
+
+.dbit-chapter-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.35;
+}
+
+.dbit-chapter-copy strong {
+    overflow: hidden;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.88rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-chapter-copy small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.7rem;
+}
+
+.dbit-chapter-count {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.15;
+}
+
+.dbit-chapter-count strong {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.dbit-chapter-count small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.64rem;
+}
+
+/* Yearbook */
+.dbit-yearbook-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.dbit-year-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    padding: 20px;
+    color: #222 !important;
+    text-decoration: none;
+    border-top: 3px solid var(--dbit-navy, #0b2468);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.dbit-year-card:hover,
+.dbit-year-card:focus {
+    border-top-color: var(--dbit-accent, #f12b0b);
+    color: #222 !important;
+    box-shadow: 0 8px 22px rgba(11, 36, 104, 0.1);
+    transform: translateY(-1px);
+}
+
+.dbit-year-number {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.7rem;
     font-weight: 800;
     letter-spacing: -0.02em;
     line-height: 1.1;
 }
 
-.alumni-overview .alumni-kpi-label {
-    margin-top: 5px;
-    color: var(--al-muted);
-    font-size: 0.78rem;
+.dbit-year-label {
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
     font-weight: 600;
 }
 
-.alumni-dashboard .alumni-core-admin {
+.dbit-year-count {
+    margin-top: 8px;
+    color: #555;
+    font-size: 0.78rem;
+}
+
+.dbit-year-count strong {
+    color: var(--dbit-navy, #0b2468);
+}
+
+.dbit-year-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 8px;
+    color: var(--dbit-accent, #f12b0b);
+    font-size: 0.72rem;
+    font-weight: 750;
+    text-transform: uppercase;
+}
+
+/* Invite */
+.dbit-invite-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.8fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.dbit-invite-panel {
+    padding: 28px;
+}
+
+.dbit-invite-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 14px;
+    border-radius: 11px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 18px;
+}
+
+.dbit-invite-panel h2 {
+    margin: 0 0 8px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.dbit-invite-panel > p {
+    max-width: 580px;
+    margin: 0 0 18px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.86rem;
+    line-height: 1.6;
+}
+
+.dbit-copy-field {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.dbit-copy-field input {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 8px;
+    background: #fafbfd;
+    color: #333;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.76rem;
+}
+
+.dbit-invite-share-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dbit-invite-ideas h2 {
+    margin: 0 0 14px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dbit-invite-sender {
+    margin: 18px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    color: var(--dbit-muted, #777);
+    font-size: 0.78rem;
+}
+
+.dbit-invite-sender strong {
+    color: var(--dbit-navy, #0b2468);
+}
+
+/* Birthdays */
+.dbit-birthday-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.dbit-birthday-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 18px;
+}
+
+.dbit-birthday-card.is-today {
+    border-color: var(--dbit-accent, #f12b0b);
+    box-shadow: 0 6px 20px rgba(241, 43, 11, 0.1);
+}
+
+.dbit-birthday-date {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 66px;
+    border-radius: 10px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    line-height: 1.05;
+}
+
+.dbit-birthday-card.is-today .dbit-birthday-date {
+    background: var(--dbit-accent, #f12b0b);
+    color: #fff;
+}
+
+.dbit-birthday-date strong {
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.dbit-birthday-date span {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.dbit-birthday-date em {
+    margin-top: 3px;
+    font-size: 0.58rem;
+    font-style: normal;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.dbit-birthday-body {
+    display: flex;
+    flex: 1 1 180px;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.dbit-birthday-body img {
+    flex: 0 0 auto;
+    border-radius: 50% !important;
+    object-fit: cover;
+}
+
+.dbit-birthday-body > div {
+    min-width: 0;
+    line-height: 1.3;
+}
+
+.dbit-birthday-body h2 {
+    margin: 0;
+    overflow: hidden;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.92rem;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dbit-birthday-body h2 a {
+    color: var(--dbit-navy, #0b2468) !important;
+    text-decoration: none;
+}
+
+.dbit-birthday-body h2 small {
+    color: var(--dbit-muted, #777);
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.dbit-birthday-body p {
+    margin: 1px 0 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
+}
+
+.dbit-birthday-actions {
+    display: flex;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding-top: 11px;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* Digital ID */
+.dbit-id-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 560px) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+.dbit-id-card {
+    overflow: hidden;
+    border: 1px solid #cfd6e6;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 14px 36px rgba(11, 36, 104, 0.14);
+}
+
+.dbit-id-head {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 16px 20px;
+    background: var(--dbit-navy, #0b2468);
+    color: #fff;
+}
+
+.dbit-id-logo {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 9px;
+    background: var(--dbit-accent, #f12b0b);
+    color: #fff;
+    font-size: 17px;
+}
+
+.dbit-id-head > div {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.dbit-id-head strong {
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+}
+
+.dbit-id-head span {
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 0.66rem;
+    letter-spacing: 0.04em;
+}
+
+.dbit-id-head em {
+    flex: 0 0 auto;
+    padding: 4px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 99px;
+    color: #fff;
+    font-size: 0.62rem;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.dbit-id-body {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 22px 20px;
+}
+
+.dbit-id-photo {
+    flex: 0 0 auto;
+}
+
+.dbit-id-photo img {
+    width: 112px !important;
+    height: 112px !important;
+    border: 4px solid #eef2fa !important;
+    border-radius: 12px !important;
+    object-fit: cover;
+}
+
+.dbit-id-info {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.dbit-id-role {
+    display: inline-block;
+    margin-bottom: 6px;
+    padding: 3px 8px;
+    border-radius: 99px;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.dbit-id-info h2 {
+    margin: 0 0 2px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.35rem;
+    font-weight: 800;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.dbit-id-handle {
+    margin: 0 0 12px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.76rem;
+}
+
+.dbit-id-info dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 14px;
+    margin: 0;
+}
+
+.dbit-id-info dl > div {
+    min-width: 0;
+}
+
+.dbit-id-info dt {
+    margin: 0;
+    color: var(--dbit-muted, #777);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.dbit-id-info dd {
+    margin: 1px 0 0;
+    color: #222;
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.dbit-id-foot {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
+    gap: 12px;
     flex-wrap: wrap;
-    margin: 0;
-    padding: 18px 20px;
-    border: 1px solid var(--al-border);
-    border-radius: 14px;
-    background: var(--al-surface-alt);
-    box-shadow: none;
+    padding: 14px 22px 16px;
+    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    background: #fafbfd;
 }
 
-.alumni-dashboard .alumni-core-admin .alumni-panel-title {
-    margin-bottom: 4px;
-    color: var(--al-navy);
+.dbit-id-foot > div:first-child {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+}
+
+.dbit-id-foot span:not(.dbit-chip) {
+    color: var(--dbit-muted, #777);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.dbit-id-foot strong {
+    color: var(--dbit-navy, #0b2468);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.84rem;
+    letter-spacing: 0.04em;
+}
+
+.dbit-id-strip {
+    height: 8px;
+    background: var(--dbit-navy, #0b2468);
+    border-top: 3px solid var(--dbit-accent, #f12b0b);
+}
+
+.dbit-id-notes h2 {
+    margin: 0 0 12px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dbit-id-notes .dbit-btn {
+    margin-top: 16px;
 }
 
 /* --------------------------------------------------------------------------
-   Generic module components (clubs, admin, forms, tables, badges)
+   Legacy alumni admin / club portal components
    -------------------------------------------------------------------------- */
-
-.alumni-kpi-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    gap: 12px;
-    margin-bottom: 20px;
-}
-
-.alumni-kpi {
-    padding: 16px;
-    border: 1px solid var(--al-border);
-    border-radius: 12px;
-    background: #ffffff;
-    box-shadow: var(--al-shadow-sm);
-}
-
-.alumni-kpi-value {
-    color: var(--al-navy);
-    font-size: 1.8rem;
-    font-weight: 700;
-    line-height: 1.1;
-}
-
-.alumni-kpi-label {
-    margin-top: 4px;
-    color: var(--al-muted);
-    font-size: 0.85rem;
-}
-
-.alumni-card-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 16px;
-}
-
-.alumni-card {
-    height: 100%;
-    padding: 18px;
-    border: 1px solid var(--al-border);
-    border-radius: 14px;
-    background: #ffffff;
-    box-shadow: var(--al-shadow-sm);
-}
-
-.alumni-card h3,
-.alumni-card h4 {
-    margin-top: 0;
-    color: var(--al-navy);
-    font-weight: 700;
-}
 
 .alumni-panel {
     margin-bottom: 20px;
-    padding: 18px;
-    border: 1px solid var(--al-border);
-    border-radius: 14px;
-    background: #ffffff;
-    box-shadow: var(--al-shadow-sm);
+    padding: 20px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
 }
 
 .alumni-panel-title {
-    margin: 0 0 12px;
-    color: var(--al-navy);
-    font-size: 1rem;
+    margin-bottom: 14px;
+    padding: 12px 14px;
+    border-radius: 9px;
+    background: var(--dbit-navy, #0b2468);
+    color: #fff;
+    font-size: 0.92rem;
+    font-weight: 750;
+}
+
+.alumni-admin-nav {
+    gap: 3px;
+    padding: 10px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
+}
+
+.alumni-admin-nav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 11px;
+    border-radius: 7px;
+    color: #333 !important;
+    font-size: 0.82rem;
+    font-weight: 550;
+    text-decoration: none;
+}
+
+.alumni-admin-nav .nav-link:hover,
+.alumni-admin-nav .nav-link:focus,
+.alumni-admin-nav .nav-link.active {
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468) !important;
     font-weight: 700;
 }
 
+.alumni-page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 0 0 20px;
+}
+
+.alumni-page-header h1,
+.alumni-page-header h2 {
+    margin: 0 0 5px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+}
+
+.alumni-page-header p {
+    margin: 0;
+    max-width: 720px;
+    color: var(--dbit-muted, #777);
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+.alumni-muted {
+    color: var(--dbit-muted, #777) !important;
+}
+
+.alumni-empty {
+    padding: 24px 18px;
+    border: 1px dashed var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
+    color: var(--dbit-muted, #777);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
 .alumni-badge {
-    display: inline-block;
-    padding: 3px 9px;
-    border-radius: 999px;
-    background: #e9eef4;
-    color: #44546a;
-    font-size: 0.72rem;
-    font-weight: 600;
-    line-height: 1.45;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 8px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 99px;
+    background: #f5f5f5;
+    color: #555;
+    font-size: 0.66rem;
+    font-weight: 750;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
     white-space: nowrap;
 }
 
 .alumni-badge-active {
-    background: #e3f5ec;
-    color: #146c43;
+    border-color: #bfe3cf;
+    background: #eaf7f0;
+    color: #1b7f4d;
 }
 
 .alumni-badge-inactive {
+    border-color: #f2b8b8;
     background: #fdecec;
-    color: #b02a37;
+    color: #b91c1c;
 }
 
 .alumni-badge-role {
-    background: #e8f1fb;
-    color: #0b4f8a;
+    border-color: #d7e0f4;
+    background: #eef2fa;
+    color: var(--dbit-navy, #0b2468);
 }
 
-.alumni-flash {
-    margin-bottom: 16px;
-    border-radius: 12px;
+.alumni-card {
+    padding: 18px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(11, 36, 104, 0.05);
 }
 
-.alumni-empty {
-    margin: 0;
-    color: var(--al-muted);
-    font-size: 0.86rem;
-    font-style: italic;
+.alumni-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+.alumni-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.alumni-kpi {
+    padding: 14px;
+    border: 1px solid var(--dbit-border, #e2e2e2);
+    border-radius: 10px;
+    background: #fafbfd;
+}
+
+.alumni-kpi-value {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1.45rem;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.alumni-kpi-label {
+    color: var(--dbit-muted, #777);
+    font-size: 0.74rem;
 }
 
 .alumni-meta-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
 .alumni-meta-list li {
-    padding: 6px 0;
-    border-bottom: 1px solid #eef2f7;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    color: #444;
+    font-size: 0.8rem;
+    list-style: none;
 }
 
-.alumni-meta-list li:last-child {
-    border-bottom: 0;
+.alumni-meta-label {
+    color: var(--dbit-muted, #777);
+    font-size: 0.72rem;
+    font-weight: 650;
 }
 
-.alumni-meta-list .alumni-meta-label {
-    color: var(--al-muted);
-    font-size: 0.82rem;
+.alumni-club-name {
+    margin: 0 0 4px;
+    color: var(--dbit-navy, #0b2468);
+    font-size: 1rem;
+    font-weight: 750;
 }
 
-.alumni-position-president {
-    font-weight: 600;
+.alumni-club-description,
+.alumni-club-focus {
+    margin: 0 0 8px;
+    color: #555;
+    font-size: 0.8rem;
+    line-height: 1.5;
 }
-
-.alumni-club-description {
-    white-space: pre-line;
-}
-
-.alumni-audit-summary {
-    word-break: break-word;
-}
-
-.alumni-audit-meta pre {
-    margin: 6px 0 0;
-    padding: 8px;
-    border-radius: 6px;
-    background: var(--al-surface-alt);
-    white-space: pre-wrap;
-}
-
-/* Admin layout */
-
-.alumni-admin-layout {
-    padding-top: 22px;
-}
-
-.alumni-admin-layout .alumni-panel {
-    padding: 16px;
-}
-
-.alumni-admin-nav {
-    gap: 2px;
-}
-
-.alumni-admin-nav .nav-link {
-    padding: 9px 12px;
-    border-radius: 8px;
-    color: var(--al-text);
-    font-size: 0.86rem;
-    font-weight: 500;
-}
-
-.alumni-admin-nav .nav-link:hover {
-    background: var(--al-surface-alt);
-    color: var(--al-navy);
-}
-
-.alumni-admin-nav .nav-link.active {
-    background: #eef4fb;
-    color: var(--al-navy);
-    font-weight: 700;
-}
-
-/* Forms and tables */
 
 .alumni-table-actions {
-    white-space: nowrap;
-}
-
-.alumni-table-actions form {
-    display: inline-block;
-    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: flex-end;
 }
 
 .alumni-inline-form {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    gap: 10px;
+    display: inline-flex;
     margin: 0;
 }
 
-.alumni-inline-form .form-group {
-    min-width: 150px;
-    margin: 0;
+.alumni-flash {
+    margin-bottom: 16px;
+    border-radius: 9px;
+    font-size: 0.84rem;
 }
 
-.alumni-inline-form label {
-    display: block;
-    margin-bottom: 4px;
+.alumni-committee-position,
+.alumni-committee-user,
+.alumni-position-role,
+.alumni-position-user,
+.alumni-position-president,
+.alumni-audit-meta,
+.alumni-audit-summary,
+.alumni-reference-add,
+.alumni-assign-leader-user {
+    max-width: 100%;
+}
+
+.alumni-module .table {
+    margin-bottom: 0;
+    color: #333;
+    font-size: 0.82rem;
+}
+
+.alumni-module .table > :not(caption) > * > * {
+    padding: 9px 10px;
+    border-bottom-color: var(--dbit-border, #e2e2e2);
+}
+
+.alumni-module .table thead th {
+    color: var(--dbit-navy, #0b2468);
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.alumni-module .nav-pills .nav-link {
+    color: var(--dbit-navy, #0b2468);
     font-size: 0.8rem;
-    font-weight: 600;
+}
+
+.alumni-module .nav-pills .nav-link.active {
+    background: var(--dbit-navy, #0b2468);
+    color: #fff;
+}
+
+.alumni-module .form-label {
+    color: #333;
+    font-size: 0.78rem;
+    font-weight: 650;
 }
 
 /* --------------------------------------------------------------------------
-   Responsive
+   Responsive layout
    -------------------------------------------------------------------------- */
 
-@media (max-width: 991.98px) {
-    .alumni-dashboard-grid {
-        grid-template-columns: minmax(0, 1fr);
+@media (max-width: 1399.98px) {
+    .dbit-alumni-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .dbit-gallery-grid,
+    .dbit-yearbook-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .dbit-dashboard-layout {
+        grid-template-columns: 284px minmax(0, 1fr);
         gap: 20px;
+    }
+
+    .dbit-profile-layout {
+        grid-template-columns: 300px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .dbit-directory-layout {
+        grid-template-columns: 252px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .dbit-action-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dbit-chapter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dbit-listing-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dbit-id-stage {
+        grid-template-columns: minmax(0, 500px) minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .alumni-module {
+        padding-top: 20px;
+        padding-bottom: 40px;
+    }
+
+    .dbit-dashboard-layout,
+    .dbit-profile-layout,
+    .dbit-edit-layout,
+    .dbit-directory-layout,
+    .dbit-feed-layout,
+    .dbit-static-layout,
+    .dbit-messages-layout,
+    .dbit-invite-layout,
+    .dbit-id-stage {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dbit-dashboard-side {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .dbit-dashboard-side .dbit-profile-card {
+        grid-column: 1 / -1;
+    }
+
+    .dbit-profile-side {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .dbit-profile-side .dbit-profile-hero-card {
+        grid-column: 1 / -1;
+    }
+
+    .dbit-directory-filters,
+    .dbit-static-side,
+    .dbit-edit-side {
+        position: static;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .dbit-alumni-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dbit-gallery-grid,
+    .dbit-yearbook-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dbit-static-side .dbit-side-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 4px;
+        margin-top: 4px;
+    }
+
+    .dbit-directory-filters {
+        padding: 0;
+    }
+
+    .dbit-directory-filters .dbit-filter-head {
+        margin: 0;
+        padding: 15px 18px;
+        border-bottom: 0;
+    }
+
+    .dbit-filter-toggle {
+        display: inline-flex;
+    }
+
+    .dbit-directory-filters > form {
+        display: none;
+        padding: 4px 18px 18px;
+        border-top: 1px solid var(--dbit-border, #e2e2e2);
+    }
+
+    .dbit-directory-filters.is-open > form {
+        display: block;
+    }
+
+    .dbit-directory-filters.is-open .dbit-filter-head {
+        border-bottom: 0;
+    }
+
+    .dbit-directory-filters .dbit-filter-head {
+        flex-wrap: wrap;
+    }
+
+    .dbit-directory-filters .dbit-filter-head-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .dbit-directory-search {
+        flex: 1 1 100%;
+    }
+
+    .dbit-messages-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dbit-messages-side {
+        order: 2;
+    }
+
+    .dbit-conversation-panel {
+        order: 1;
+        min-height: 0;
+    }
+
+    .dbit-id-stage {
+        max-width: 620px;
     }
 }
 
 @media (max-width: 767.98px) {
-    .alumni-module {
-        padding-top: 16px;
-    }
-
-    .alumni-page-header {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .alumni-page-header h1,
-    .alumni-page-header h2 {
-        font-size: 1.4rem;
-    }
-
-    .alumni-hero {
-        padding: 22px 20px;
-        border-radius: 16px;
-    }
-
-    .alumni-dashboard .alumni-card {
-        padding: 18px;
-    }
-
-    .alumni-dashboard .alumni-profile-card {
-        padding: 0;
-    }
-
-    .alumni-dashboard .alumni-activity-card,
-    .alumni-dashboard .alumni-quick-card {
-        padding: 18px;
-    }
-
-    .alumni-dashboard .alumni-core-admin {
+    .dbit-page-head {
         align-items: flex-start;
+    }
+
+    .dbit-page-head h1 {
+        font-size: 1.5rem;
+    }
+
+    .dbit-card {
+        padding: 18px;
+    }
+
+    .dbit-prose {
+        padding: 22px 20px;
+    }
+
+    .dbit-static-hero {
+        padding: 26px 22px;
+    }
+
+    .dbit-static-hero h1 {
+        font-size: 1.65rem;
+    }
+
+    .dbit-feature-grid,
+    .dbit-feature-grid-2,
+    .dbit-help-grid,
+    .dbit-contact-block {
+        grid-template-columns: 1fr;
+    }
+
+    .dbit-experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dbit-chapter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dbit-birthday-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dbit-id-body {
         flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .dbit-id-info dl {
+        text-align: left;
+    }
+
+    .dbit-id-head em {
+        display: none;
+    }
+
+    .dbit-copy-field {
+        flex-direction: column;
+    }
+
+    .dbit-copy-field .dbit-btn {
+        width: 100%;
     }
 }
 
 @media (max-width: 575.98px) {
-    .alumni-hero {
-        gap: 16px;
-        border-radius: 14px;
+    .alumni-module {
+        padding-top: 16px;
+        padding-bottom: 34px;
     }
 
-    .alumni-hero-actions {
+    .dbit-card {
+        padding: 16px;
+    }
+
+    .dbit-dashboard-side,
+    .dbit-profile-side {
+        display: flex;
+    }
+
+    .dbit-action-grid,
+    .dbit-alumni-grid,
+    .dbit-gallery-grid,
+    .dbit-yearbook-grid,
+    .dbit-birthday-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dbit-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dbit-field-full {
+        grid-column: auto;
+    }
+
+    .dbit-welcome h2 {
+        font-size: 1.28rem;
+    }
+
+    .dbit-welcome-actions {
         width: 100%;
     }
 
-    .alumni-hero-actions .alumni-hero-btn {
+    .dbit-welcome-actions .dbit-btn {
+        flex: 1 1 0;
+        padding: 0 10px;
+    }
+
+    .dbit-profile-actions {
+        flex-wrap: wrap;
+    }
+
+    .dbit-card-head {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .dbit-page-head {
+        margin-bottom: 18px;
+    }
+
+    .dbit-page-head h1 {
+        font-size: 1.38rem;
+    }
+
+    .dbit-page-actions {
+        width: 100%;
+    }
+
+    .dbit-page-actions .dbit-btn {
         flex: 1 1 auto;
     }
 
-    .alumni-overview .alumni-kpi-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .dbit-directory-header {
+        padding: 16px;
     }
 
-    .alumni-quick-grid {
-        grid-template-columns: minmax(0, 1fr);
+    .dbit-directory-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .dbit-directory-search {
+        min-width: 0;
+    }
+
+    .dbit-search-wrap input {
+        font-size: 0.8rem;
+    }
+
+    .dbit-static-side .dbit-side-nav {
+        grid-template-columns: 1fr;
+    }
+
+    .dbit-static-hero {
+        padding: 22px 18px;
+        border-radius: 11px;
+    }
+
+    .dbit-static-hero h1 {
+        font-size: 1.45rem;
+    }
+
+    .dbit-post-card > summary {
+        flex-wrap: wrap;
+        padding: 14px 16px;
+    }
+
+    .dbit-post-summary-cta {
+        margin-left: 52px;
+    }
+
+    .dbit-post-form-wrap {
+        padding: 16px;
+    }
+
+    .dbit-listing-card {
+        padding: 16px;
+    }
+
+    .dbit-chat-body {
+        padding: 14px;
+    }
+
+    .dbit-chat-composer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dbit-chat-composer .dbit-btn {
+        width: 100%;
+    }
+
+    .dbit-chat-bubble {
+        max-width: 88%;
+    }
+
+    .dbit-invite-panel {
+        padding: 20px 18px;
+    }
+
+    .dbit-id-card {
+        border-radius: 12px;
+    }
+
+    .dbit-id-body {
+        padding: 20px 16px 16px;
+    }
+
+    .dbit-id-head {
+        padding: 14px 16px;
+    }
+
+    .dbit-id-foot {
+        padding: 12px 16px 14px;
+    }
+
+    .dbit-id-notes {
+        padding: 16px;
+    }
+
+    .dbit-chapter-card {
+        padding: 14px;
+    }
+
+    .dbit-timeline > li {
+        gap: 10px;
+    }
+
+    .dbit-timeline > li:not(:last-child)::before {
+        left: 16px;
+    }
+
+    .dbit-info-list > div {
+        grid-template-columns: 1fr;
+        gap: 1px;
+    }
+}
+
+/* Print only the Digital ID card when printing that page */
+@media print {
+    .dbit-digital-id-page .dbit-id-stage {
+        display: block;
+    }
+
+    .dbit-id-card {
+        width: 100%;
+        max-width: 560px;
+        border: 1px solid #999;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .dbit-id-head {
+        background: #0b2468 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .dbit-id-strip {
+        background: #0b2468 !important;
+        border-top-color: #f12b0b !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
 }

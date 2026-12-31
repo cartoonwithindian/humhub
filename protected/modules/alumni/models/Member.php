@@ -16,6 +16,17 @@ use RuntimeException;
  * @property int|null $graduation_year_id
  * @property string|null $verified_at
  * @property int|null $verified_by
+ * @property int|null $joining_year
+ * @property string|null $current_city
+ * @property string|null $country
+ * @property string|null $hometown
+ * @property string|null $chapter
+ * @property string|null $company
+ * @property string|null $designation
+ * @property string|null $work_industry
+ * @property string|null $skills
+ * @property string|null $other_institute
+ * @property string|null $other_degree
  * @property string|null $created_at
  * @property string|null $updated_at
  * @property-read User $user
@@ -23,6 +34,8 @@ use RuntimeException;
  * @property-read Course|null $course
  * @property-read GraduationYear|null $graduationYear
  * @property-read User|null $verifier
+ * @property-read WorkExperience[] $workExperiences
+ * @property-read Education[] $educations
  */
 class Member extends ActiveRecord
 {
@@ -55,7 +68,11 @@ class Member extends ActiveRecord
     {
         return [
             [['user_id'], 'required'],
-            [['user_id', 'department_id', 'course_id', 'graduation_year_id', 'verified_by'], 'integer'],
+            [['user_id', 'department_id', 'course_id', 'graduation_year_id', 'verified_by', 'joining_year'], 'integer'],
+            [['joining_year'], 'integer', 'min' => 1940, 'max' => 2040, 'skipOnEmpty' => true],
+            [['current_city', 'country', 'hometown', 'chapter', 'company', 'designation', 'work_industry', 'other_institute', 'other_degree'], 'string', 'max' => 190],
+            [['skills'], 'string', 'max' => 2000],
+            [['current_city', 'country', 'hometown', 'chapter', 'company', 'designation', 'work_industry', 'skills', 'other_institute', 'other_degree'], 'safe'],
             [['member_type'], 'default', 'value' => self::TYPE_STUDENT],
             [['verification_status'], 'default', 'value' => self::VERIFICATION_UNVERIFIED],
             [['member_type'], 'in', 'range' => self::TYPES],
@@ -78,6 +95,17 @@ class Member extends ActiveRecord
             'department_id' => 'Department',
             'course_id' => 'Course',
             'graduation_year_id' => 'Graduation Year',
+            'joining_year' => 'Year of Joining',
+            'current_city' => 'Current City',
+            'country' => 'Country',
+            'hometown' => 'Hometown',
+            'chapter' => 'Alumni Chapter',
+            'company' => 'Company',
+            'designation' => 'Designation',
+            'work_industry' => 'Work Industry',
+            'skills' => 'Skills',
+            'other_institute' => 'Other Institute',
+            'other_degree' => 'Other Degree',
         ];
     }
 
@@ -104,6 +132,42 @@ class Member extends ActiveRecord
     public function getVerifier()
     {
         return $this->hasOne(User::class, ['id' => 'verified_by']);
+    }
+
+    public function getWorkExperiences()
+    {
+        return $this->hasMany(WorkExperience::class, ['user_id' => 'user_id'])->orderBy(['is_current' => SORT_DESC, 'start_year' => SORT_DESC, 'id' => SORT_DESC]);
+    }
+
+    public function getEducations()
+    {
+        return $this->hasMany(Education::class, ['user_id' => 'user_id'])->orderBy(['end_year' => SORT_DESC, 'id' => SORT_DESC]);
+    }
+
+    public function getGraduationYearValue(): ?int
+    {
+        return $this->graduationYear !== null ? (int) $this->graduationYear->year : null;
+    }
+
+    public function getCourseName(): string
+    {
+        return $this->course !== null ? (string) $this->course->name : '';
+    }
+
+    public function getLocationLabel(): string
+    {
+        $parts = array_filter([$this->current_city, $this->country], static fn($v) => $v !== null && trim((string) $v) !== '');
+        if ($parts !== []) {
+            return implode(', ', $parts);
+        }
+        $profile = $this->user !== null ? $this->user->profile : null;
+        if ($profile !== null) {
+            $parts = array_filter([$profile->city, $profile->country], static fn($v) => $v !== null && trim((string) $v) !== '');
+            if ($parts !== []) {
+                return implode(', ', $parts);
+            }
+        }
+        return '';
     }
 
     public static function ensureForUser(int $userId): ?self

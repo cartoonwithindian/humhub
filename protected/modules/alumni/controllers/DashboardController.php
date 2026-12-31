@@ -6,6 +6,9 @@ use humhub\components\access\ControllerAccess;
 use humhub\modules\alumni\components\AlumniController;
 use humhub\modules\alumni\Module;
 use humhub\modules\alumni\models\Member;
+use humhub\modules\alumni\models\Message;
+use humhub\modules\alumni\models\WorkExperience;
+use humhub\modules\friendship\models\Friendship;
 use humhub\modules\alumni\permissions\ManagePlatform;
 use humhub\modules\alumni\services\DashboardService;
 use Yii;
@@ -40,7 +43,11 @@ class DashboardController extends AlumniController
         $canAccessAdmin = Module::canAccessAdmin();
         $canManagePlatform = Yii::$app->user->can(ManagePlatform::class);
         $kpis = $canManagePlatform ? DashboardService::getAdminKpis() : [];
+        $unreadMessages = Message::unreadCount($userId);
+        $networkCount = (int) Friendship::getFriendsQuery($user)->count();
+        $workCount = (int) WorkExperience::find()->where(['user_id' => $userId])->count();
 
+        $this->view->setPageTitle('Dashboard');
         return $this->render('index', [
             'user' => $user,
             'member' => $member,
@@ -50,6 +57,9 @@ class DashboardController extends AlumniController
             'canManagePlatform' => $canManagePlatform,
             'canManageCore' => $canManageCore,
             'kpis' => $kpis,
+            'unreadMessages' => $unreadMessages,
+            'networkCount' => $networkCount,
+            'workCount' => $workCount,
         ]);
     }
 }

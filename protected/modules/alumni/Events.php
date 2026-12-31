@@ -5,6 +5,8 @@ namespace humhub\modules\alumni;
 use humhub\helpers\ControllerHelper;
 use humhub\modules\alumni\models\Club;
 use humhub\modules\alumni\models\Member;
+use humhub\modules\dashboard\Module as DashboardModule;
+use humhub\yii\base\Application;
 use humhub\modules\ui\menu\MenuLink;
 use humhub\modules\user\models\User;
 use Throwable;
@@ -69,6 +71,37 @@ class Events
                 'isActive' => ControllerHelper::isActivePath('alumni', 'admin'),
             ]));
         }
+    }
+
+    /**
+     * Makes public profile posts from all members part of the community dashboard feed.
+     * Private content visibility rules remain enforced by HumHub.
+     */
+    public static function onBeforeRequest($event): void
+    {
+        if (Yii::$app->request->isConsoleRequest || !Yii::$app->hasModule('dashboard')) {
+            return;
+        }
+        $dashboard = Yii::$app->getModule('dashboard');
+        if ($dashboard instanceof DashboardModule && empty($dashboard->autoIncludeProfilePosts)) {
+            $dashboard->autoIncludeProfilePosts = DashboardModule::STREAM_AUTO_INCLUDE_PROFILE_POSTS_ALWAYS;
+        }
+    }
+
+    /**
+     * Sends logged-in users from the stock HumHub dashboard to the branded DBIT dashboard.
+     * Stream polling endpoints remain untouched.
+     */
+    public static function onDashboardBeforeAction($event): void
+    {
+        if (Yii::$app->user->isGuest || Yii::$app->request->isAjax || Yii::$app->request->isPjax) {
+            return;
+        }
+        if (!isset($event->action) || $event->action->id !== 'index') {
+            return;
+        }
+        $event->isValid = false;
+        Yii::$app->response->redirect(['/alumni/dashboard/index']);
     }
 
     /**

@@ -39,6 +39,28 @@ class Module extends BaseModule
     /**
      * @inheritdoc
      */
+    /**
+     * Short portal URLs such as alumni/about or alumni/jobs resolve to
+     * PortalController actions, while explicit alumni/portal/... routes also work.
+     */
+    public function createController($route)
+    {
+        $shortPortalActions = [
+            'feed', 'about', 'features', 'team', 'college', 'chairman', 'principal',
+            'events', 'galleries', 'chapters', 'nearby', 'yearbook', 'invite',
+            'business-connect', 'contribute', 'mentorship', 'jobs', 'internships',
+            'couchsurfing', 'stories', 'memories', 'birthdays', 'digital-id',
+            'help', 'faqs', 'contact',
+        ];
+
+        $route = trim((string) $route, '/');
+        if (in_array($route, $shortPortalActions, true)) {
+            return parent::createController('portal/' . $route);
+        }
+
+        return parent::createController($route);
+    }
+
     public function getPermissions($contentContainer = null)
     {
         if ($contentContainer !== null) {

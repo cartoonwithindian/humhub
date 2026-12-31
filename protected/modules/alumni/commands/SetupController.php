@@ -14,6 +14,7 @@ use humhub\modules\alumni\services\ReferenceDataService;
 use humhub\modules\user\models\Group;
 use humhub\modules\user\models\GroupUser;
 use humhub\modules\user\models\User;
+use humhub\helpers\ThemeHelper;
 use RuntimeException;
 use Throwable;
 use Yii;
@@ -113,6 +114,18 @@ class SetupController extends Controller
             return ExitCode::UNSPECIFIED_ERROR;
         }
 
+        // Enable the core friendship module after the DB transaction commits so
+        // no concurrent settings cache reload can miss the uncommitted setting.
+        $friendshipModule = Yii::$app->getModule('friendship');
+        if ($friendshipModule !== null) {
+            $enabledNow = !$friendshipModule->settings->get('enable');
+            if ($enabledNow) {
+                $friendshipModule->settings->set('enable', 1);
+                $groupChanges[] = 'Enabled friendship/network requests for alumni profiles.';
+            }
+            $friendshipModule->settings->reload();
+        }
+
         $this->stdout("\nAlumni module setup completed.\n", Console::FG_GREEN, Console::BOLD);
         $this->stdout('Administrator: ' . $summary['admin']->username . ' (ID ' . (int) $summary['admin']->id . ")\n");
 
@@ -160,6 +173,26 @@ class SetupController extends Controller
             $totals['years']
         ));
 
+        return ExitCode::OK;
+    }
+
+    /**
+     * Rebuilds the DBIT theme CSS after SCSS changes.
+     */
+    public function actionBuildTheme(): int
+    {
+        $theme = ThemeHelper::getThemeByName('dbit-alumni');
+        if ($theme === null) {
+            $this->stderr("DBIT theme not found.\n", Console::FG_RED);
+            return ExitCode::UNSPECIFIED_ERROR;
+        }
+        $theme->publishResources(true);
+        $result = ThemeHelper::buildCss($theme);
+        if ($result !== true) {
+            $this->stderr("Theme build failed:\n" . $result . "\n", Console::FG_RED);
+            return ExitCode::UNSPECIFIED_ERROR;
+        }
+        $this->stdout("DBIT theme CSS built successfully.\n", Console::FG_GREEN);
         return ExitCode::OK;
     }
 

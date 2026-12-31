@@ -12,7 +12,9 @@ class AlumniAsset extends AssetBundle
         'css/alumni.css',
     ];
 
-    public $js = [];
+    public $js = [
+        'js/alumni.js',
+    ];
 
     public $depends = [];
 }
