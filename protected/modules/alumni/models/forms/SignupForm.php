@@ -35,6 +35,15 @@ class SignupForm extends Model
     /** @var Password|null */
     private $_password;
 
+    public function rules()
+    {
+        // Required so Model::load() accepts the submitted fields; the actual
+        // validation is delegated to the core User, Profile and Password models.
+        return [
+            [['username', 'email', 'firstname', 'lastname', 'password', 'passwordConfirm'], 'safe'],
+        ];
+    }
+
     public function attributeLabels()
     {
         return [
