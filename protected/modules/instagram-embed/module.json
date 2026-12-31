@@ -1,0 +1,15 @@
+{
+    "id": "instagram-embed",
+    "name": "Instagram Post Embed",
+    "description": "Embeds public Instagram posts, reels and videos as iframes when Instagram links are pasted into posts and comments.",
+    "keywords": [
+        "instagram",
+        "embed",
+        "oembed",
+        "social"
+    ],
+    "version": "1.0.0",
+    "humhub": {
+        "minVersion": "1.18"
+    }
+}

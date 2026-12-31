@@ -1,0 +1,16 @@
+{
+    "id": "youtube-embed",
+    "name": "YouTube Video Embed",
+    "description": "Embeds public YouTube videos, Shorts and live streams as responsive iframes when YouTube links are pasted into posts and comments.",
+    "keywords": [
+        "youtube",
+        "embed",
+        "oembed",
+        "video",
+        "shorts"
+    ],
+    "version": "1.0.0",
+    "humhub": {
+        "minVersion": "1.18"
+    }
+}

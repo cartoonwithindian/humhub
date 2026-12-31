@@ -6,3 +6,11 @@
 # Track the custom Alumni module
 !alumni/
 !alumni/**
+
+# Track the custom social embed modules
+!instagram-embed/
+!instagram-embed/**
+!linkedin-embed/
+!linkedin-embed/**
+!youtube-embed/
+!youtube-embed/**

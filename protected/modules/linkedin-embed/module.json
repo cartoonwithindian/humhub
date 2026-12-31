@@ -1,0 +1,15 @@
+{
+    "id": "linkedin-embed",
+    "name": "LinkedIn Post Embed",
+    "description": "Embeds public LinkedIn posts as iframes when LinkedIn post URLs are pasted into posts and comments.",
+    "keywords": [
+        "linkedin",
+        "embed",
+        "oembed",
+        "social"
+    ],
+    "version": "1.0.0",
+    "humhub": {
+        "minVersion": "1.18"
+    }
+}
