@@ -4,6 +4,7 @@ use humhub\assets\AppAsset;
 use humhub\components\View;
 use humhub\helpers\DeviceDetectorHelper;
 use humhub\helpers\Html;
+use humhub\modules\alumni\assets\AlumniAsset;
 use humhub\modules\alumni\components\NotificationArea;
 use humhub\modules\user\widgets\AccountTopMenu;
 use humhub\widgets\SiteLogo;
@@ -13,6 +14,8 @@ use yii\helpers\Url;
 /* @var $content string */
 
 AppAsset::register($this);
+$alumniAsset = AlumniAsset::register($this);
+$alumniAssetBase = rtrim((string) $alumniAsset->baseUrl, '/');
 
 $route = Yii::$app->controller !== null ? (string) Yii::$app->controller->getRoute() : '';
 $route = str_starts_with($route, 'alumni/portal/')
@@ -160,7 +163,7 @@ if ($route === 'alumni/dashboard/index') {
         <title><?= Html::encode($this->pageTitle) ?></title>
         <meta charset="<?= Yii::$app->charset ?>">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="theme-color" content="#26005c">
+        <meta name="theme-color" content="#3a0066">
         <?php $this->head() ?>
         <?= $this->render('head') ?>
     </head>
@@ -188,6 +191,13 @@ if ($route === 'alumni/dashboard/index') {
                 </div>
 
                 <div class="dbit-header-right">
+                    <a class="dbit-header-messages" href="<?= Html::encode(Url::to(['/alumni/messages/index'])) ?>" aria-label="Messages" title="Messages">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                            <path d="M4.2 6.2A2.6 2.6 0 0 1 6.8 3.6h10.4a2.6 2.6 0 0 1 2.6 2.6v7.2a2.6 2.6 0 0 1-2.6 2.6h-5.9l-4.2 3.2a.5.5 0 0 1-.8-.4V16h-.1a2.6 2.6 0 0 1-2.6-2.6V6.2Z"/>
+                        </svg>
+                        <span>Messages</span>
+                    </a>
+
                     <div class="notifications">
                         <?= NotificationArea::widget() ?>
                     </div>
@@ -265,6 +275,33 @@ if ($route === 'alumni/dashboard/index') {
                     <input id="dbit-mobile-search-input" type="search" name="keyword" placeholder="Search alumni...">
                     <button type="submit">Go</button>
                 </form>
+                <?php
+                $mobileExploreItems = [
+                    ['label' => 'Home', 'img' => 'nav_home.png', 'url' => ['/alumni/dashboard/index']],
+                    ['label' => 'Messages', 'img' => 'nav_messages.png', 'url' => ['/alumni/messages/index']],
+                    ['label' => 'Feeds', 'img' => 'nav_feeds.png', 'url' => ['/alumni/feed']],
+                    ['label' => 'Batchmates', 'img' => 'nav_batchmates.png', 'url' => ['/alumni/directory/index']],
+                    ['label' => 'Opportunities', 'img' => 'nav_opportunities.png', 'url' => ['/alumni/business-connect']],
+                    ['label' => 'Services', 'img' => 'nav_services.png', 'url' => ['/alumni/digital-id']],
+                    ['label' => 'Events', 'img' => 'nav_events.png', 'url' => ['/alumni/events']],
+                    ['label' => 'Alumni', 'img' => 'nav_alumni.png', 'url' => ['/alumni/about']],
+                    ['label' => 'Community', 'img' => 'nav_community.png', 'url' => ['/alumni/club/index']],
+                    ['label' => 'Help', 'img' => 'nav_help.png', 'url' => ['/alumni/help']],
+                ];
+                ?>
+                <section class="dbit-mobile-explore" aria-label="Explore the portal">
+                    <h2>Explore</h2>
+                    <ul>
+                        <?php foreach ($mobileExploreItems as $exploreItem): ?>
+                            <li>
+                                <a href="<?= Html::encode(Url::to($exploreItem['url'])) ?>">
+                                    <img src="<?= Html::encode($alumniAssetBase . '/img/dbit/nav/' . $exploreItem['img']) ?>" alt="" width="46" height="50" loading="lazy">
+                                    <span><?= Html::encode($exploreItem['label']) ?></span>
+                                </a>
+                            </li>
+                        <?php endforeach; ?>
+                    </ul>
+                </section>
                 <?php foreach ($navGroups as $group): ?>
                     <section class="dbit-mobile-group">
                         <h2><?= Html::encode($group['label']) ?></h2>
