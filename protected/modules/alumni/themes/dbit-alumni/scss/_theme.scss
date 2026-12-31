@@ -253,8 +253,11 @@ a:focus {
         font-weight: 600;
         text-decoration: none;
 
-        i {
-            font-size: 16px;
+        .dbit-header-msg-icon {
+            display: block;
+            flex: 0 0 auto;
+            width: 18px;
+            height: 18px;
             color: var(--dbit-accent);
         }
 

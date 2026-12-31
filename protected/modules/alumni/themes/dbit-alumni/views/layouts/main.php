@@ -192,7 +192,11 @@ if ($route === 'alumni/dashboard/index') {
                 <div class="dbit-header-right">
                     <?php if ($isLoggedIn): ?>
                         <a class="dbit-header-msg" href="<?= Html::encode(Url::to(['/mail/mail/index', 'id' => (int) Yii::$app->user->id])) ?>" aria-label="Messages<?= $unreadMessages > 0 ? ' (' . $unreadMessages . ' unread)' : '' ?>" title="Messages">
-                            <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                            <svg class="dbit-header-msg-icon" width="18" height="18" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                <path d="M172 132V96C172 76 185 66 203 66H457C477 66 488 80 488 98V348C488 368 475 381 457 381H422" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M172 132H391C411 132 422 145 422 164V414C422 434 410 446 391 446H24" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M24 446C71 446 106 410 106 363V164C106 145 119 132 138 132H172" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
                             <span class="dbit-header-msg-label">Messages</span>
                             <?php if ($unreadMessages > 0): ?>
                                 <span class="dbit-header-badge"><?= $unreadMessages > 99 ? '99+' : $unreadMessages ?></span>
