@@ -405,6 +405,22 @@
         });
     }
 
+    function initHeaderMessages() {
+        var toggle = document.getElementById('icon-messages');
+        if (!toggle) {
+            return;
+        }
+        if (!toggle.hasAttribute('aria-label')) {
+            toggle.setAttribute('aria-label', 'Messages');
+        }
+        if (!toggle.hasAttribute('title')) {
+            toggle.setAttribute('title', 'Messages');
+        }
+        if (!toggle.hasAttribute('aria-haspopup')) {
+            toggle.setAttribute('aria-haspopup', 'true');
+        }
+    }
+
     function initFeedbackWidget() {
         var widget = document.querySelector('[data-dbit-feedback-widget]');
         if (!widget) {
@@ -470,6 +486,7 @@
         initBackToTop();
         initPrint();
         initComposerToolbar();
+        initHeaderMessages();
         initFeedbackWidget();
     }
 
