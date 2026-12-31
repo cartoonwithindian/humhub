@@ -1747,3 +1747,623 @@ body.dbit-login-body {
         padding: 0;
     }
 }
+
+// ---------------------------------------------------------------------------
+// DBIT Alumni Portal visual refresh — deep purple, violet, warm ivory, gold
+// ---------------------------------------------------------------------------
+
+.btn,
+.form-control,
+.form-select,
+.dropdown-menu,
+.panel {
+    border-radius: 8px;
+}
+
+.modal-content {
+    border-radius: 14px;
+}
+
+.btn-primary {
+    border-color: var(--dbit-primary);
+    background: var(--dbit-primary);
+
+    &:hover,
+    &:focus {
+        border-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
+    }
+}
+
+.dbit-header-messages {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    height: 38px;
+    padding: 0 13px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 10px;
+    background: var(--dbit-surface);
+    color: var(--dbit-primary) !important;
+    font-family: var(--dbit-font-body);
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: border-color var(--dbit-transition), background-color var(--dbit-transition), color var(--dbit-transition);
+
+    svg {
+        flex: 0 0 auto;
+        width: 17px;
+        height: 17px;
+        color: var(--dbit-primary);
+    }
+
+    &:hover,
+    &:focus-visible {
+        border-color: var(--dbit-gold);
+        background: var(--dbit-violet-soft);
+        color: var(--dbit-primary) !important;
+    }
+}
+
+#topbar-first.dbit-header {
+    --dbit-navy: var(--dbit-primary);
+    --dbit-navy-2: var(--dbit-primary-dark);
+    --dbit-navy-soft: var(--dbit-violet-soft);
+    --dbit-accent: var(--dbit-primary);
+    height: 76px;
+    border-bottom: 1px solid var(--dbit-border);
+    background: var(--dbit-surface);
+    box-shadow: 0 2px 14px rgba(58, 0, 102, 0.06);
+
+    > .container {
+        max-width: var(--dbit-container);
+        gap: 18px;
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .dbit-brand {
+        gap: 12px;
+    }
+
+    .dbit-brand-mark {
+        width: 42px;
+        height: 42px;
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(58, 0, 102, 0.22);
+    }
+
+    .dbit-brand-title {
+        color: var(--dbit-primary);
+        font-family: var(--dbit-font-heading);
+        font-size: 1.36rem;
+        font-weight: 900;
+        letter-spacing: 0.01em;
+        line-height: 1;
+    }
+
+    .dbit-brand-subtitle {
+        margin-top: 4px;
+        color: var(--dbit-gold-dark);
+        font-size: 0.6rem;
+        font-weight: 700;
+        letter-spacing: 0.17em;
+    }
+
+    .dbit-header-tagline {
+        span {
+            color: var(--dbit-primary);
+            font-size: 0.94rem;
+            font-weight: 700;
+            letter-spacing: -0.005em;
+        }
+
+        small {
+            margin-top: 3px;
+            color: var(--dbit-gold-dark);
+            font-size: 0.61rem;
+            font-weight: 700;
+            letter-spacing: 0.17em;
+        }
+    }
+
+    .dbit-header-right {
+        gap: 8px;
+    }
+
+    .notifications {
+        gap: 4px;
+
+        #notification_widget {
+            order: 1;
+        }
+
+        > .btn-group:not(#notification_widget) {
+            order: 2;
+        }
+
+        #icon-messages {
+            width: 40px;
+            height: 40px;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            background: transparent;
+            color: var(--dbit-primary) !important;
+            transition: border-color var(--dbit-transition), background-color var(--dbit-transition);
+
+            i {
+                width: 19px;
+                height: 19px;
+            }
+
+            &:hover,
+            &:focus {
+                border-color: var(--dbit-border);
+                background: var(--dbit-violet-soft);
+                color: var(--dbit-primary) !important;
+            }
+        }
+
+        #icon-notifications {
+            width: 40px;
+            height: 40px;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            color: var(--dbit-primary) !important;
+            transition: border-color var(--dbit-transition), background-color var(--dbit-transition);
+
+            i {
+                font-size: 17px;
+            }
+
+            &:hover,
+            &:focus {
+                border-color: var(--dbit-border);
+                background: var(--dbit-violet-soft);
+                color: var(--dbit-primary) !important;
+            }
+        }
+
+        #badge-messages,
+        #notification_widget > .badge {
+            top: 2px;
+            right: 0;
+            border: 2px solid var(--dbit-surface);
+            border-radius: 999px;
+            background: var(--dbit-gold) !important;
+            color: var(--dbit-text) !important;
+        }
+
+        .dropdown-menu {
+            margin-top: 10px !important;
+            border: 1px solid var(--dbit-border);
+            border-radius: 14px;
+            box-shadow: var(--dbit-shadow-lg);
+        }
+
+        .dropdown-header {
+            color: var(--dbit-primary);
+            font-family: var(--dbit-font-heading);
+            font-weight: 700;
+        }
+
+        .dropdown-footer .btn {
+            border-color: transparent;
+            border-radius: 10px;
+            background: var(--dbit-violet-soft);
+            color: var(--dbit-primary);
+            font-weight: 600;
+        }
+    }
+
+    .topbar-actions {
+        .account > a.dropdown-toggle {
+            border-radius: 12px;
+
+            &:hover,
+            &:focus {
+                background: var(--dbit-violet-soft) !important;
+            }
+
+            img {
+                border-radius: 50%;
+            }
+        }
+
+        .account .user-title strong {
+            color: var(--dbit-primary);
+            font-weight: 700;
+        }
+
+        .dropdown-menu {
+            margin-top: 10px !important;
+            border: 1px solid var(--dbit-border) !important;
+            border-radius: 14px;
+            box-shadow: var(--dbit-shadow-lg);
+
+            .dropdown-item {
+                border-radius: 8px;
+
+                &:hover,
+                &:focus {
+                    background: var(--dbit-violet-soft) !important;
+                    color: var(--dbit-primary) !important;
+                }
+
+                i {
+                    color: var(--dbit-primary);
+                }
+            }
+        }
+    }
+}
+
+#topbar-second.dbit-primary-bar {
+    top: 76px;
+    height: 50px;
+    background: linear-gradient(90deg, #25003f 0%, #3a0066 52%, #4c0e7c 100%);
+    background-image: linear-gradient(90deg, #25003f 0%, #3a0066 52%, #4c0e7c 100%);
+    box-shadow: 0 4px 14px rgba(31, 0, 54, 0.18), inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+
+    > .container {
+        max-width: var(--dbit-container);
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+}
+
+.dbit-nav-toggle,
+.dbit-nav-search {
+    padding-right: 13px;
+    padding-left: 13px;
+    font-size: 11px;
+    letter-spacing: 0.055em;
+}
+
+.dbit-nav-item {
+    &.is-active > .dbit-nav-toggle,
+    &.is-active > .dbit-nav-search,
+    &.is-open > .dbit-nav-toggle {
+        border-bottom-color: var(--dbit-gold);
+        background: rgba(255, 255, 255, 0.08);
+    }
+}
+
+.dbit-nav-toggle:hover,
+.dbit-nav-toggle:focus-visible {
+    border-bottom-color: var(--dbit-gold);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.dbit-nav-dropdown {
+    min-width: 258px;
+    padding: 8px;
+    border: 1px solid var(--dbit-border);
+    border-top: 3px solid var(--dbit-gold);
+    border-radius: 14px;
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow-lg);
+
+    a {
+        padding: 9px 11px;
+        border-radius: 8px;
+
+        i {
+            color: var(--dbit-gold-dark);
+        }
+
+        &:hover,
+        &:focus,
+        &.is-active {
+            background: var(--dbit-violet-soft);
+            color: var(--dbit-primary) !important;
+
+            i {
+                color: var(--dbit-primary);
+            }
+        }
+    }
+}
+
+.dbit-nav-search {
+    height: 34px;
+    margin: 8px 0;
+    padding: 0 15px;
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.09);
+    font-size: 10.5px;
+    letter-spacing: 0.05em;
+
+    &:hover,
+    &:focus-visible {
+        border-color: var(--dbit-gold);
+        background: rgba(255, 255, 255, 0.16);
+    }
+}
+
+.dbit-mobile-nav {
+    width: min(390px, 90vw);
+    background: var(--dbit-background);
+}
+
+.dbit-mobile-head {
+    border-bottom: 1px solid rgba(212, 160, 23, 0.55);
+    background: linear-gradient(120deg, #280046 0%, #4a0e78 100%);
+}
+
+.dbit-mobile-body {
+    padding: 16px 16px 32px;
+}
+
+.dbit-mobile-explore {
+    margin-bottom: 14px;
+    padding: 14px 12px 10px;
+    border: 1px solid var(--dbit-border);
+    border-radius: var(--dbit-radius);
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow-sm);
+
+    h2 {
+        margin: 0 0 10px;
+        color: var(--dbit-primary);
+        font-family: var(--dbit-font-heading);
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 0;
+        text-transform: none;
+    }
+
+    ul {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px 4px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        margin: 0;
+        padding: 0;
+    }
+
+    a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+        padding: 4px 2px;
+        border-radius: 10px;
+        color: var(--dbit-text) !important;
+        font-size: 0.62rem;
+        font-weight: 600;
+        line-height: 1.2;
+        text-align: center;
+        text-decoration: none !important;
+
+        &:hover,
+        &:focus {
+            background: var(--dbit-violet-soft);
+            color: var(--dbit-primary) !important;
+        }
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        max-width: 46px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(58, 0, 102, 0.12);
+    }
+}
+
+#dbit-mobile-nav .dbit-mobile-group {
+    border-top-color: var(--dbit-border);
+
+    h2 {
+        color: var(--dbit-violet);
+        letter-spacing: 0.13em;
+    }
+
+    a {
+        border-radius: 8px;
+        color: var(--dbit-text) !important;
+
+        i {
+            color: var(--dbit-gold-dark);
+        }
+
+        &:hover,
+        &:focus,
+        &.is-active {
+            background: var(--dbit-violet-soft);
+            color: var(--dbit-primary) !important;
+        }
+    }
+}
+
+.dbit-site-footer {
+    border-top: 3px solid var(--dbit-gold);
+    background: linear-gradient(160deg, #25003f 0%, #3a0066 62%, #320059 100%);
+
+    > .container {
+        max-width: var(--dbit-container);
+        padding: 44px 24px 0;
+    }
+}
+
+.dbit-footer-logo span {
+    font-family: var(--dbit-font-heading);
+    font-weight: 900;
+    letter-spacing: 0.02em;
+}
+
+.dbit-footer-col h2 {
+    color: var(--dbit-gold);
+    letter-spacing: 0.14em;
+}
+
+@media (max-width: 1199.98px) {
+    #topbar-first.dbit-header {
+        > .container {
+            gap: 12px;
+        }
+
+        .dbit-header-tagline span {
+            font-size: 0.84rem;
+        }
+
+        .dbit-brand-title {
+            font-size: 1.18rem;
+        }
+
+        .dbit-brand-mark {
+            width: 38px;
+            height: 38px;
+        }
+    }
+
+    #topbar-second.dbit-primary-bar > .container {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .dbit-nav-toggle {
+        padding-right: 9px;
+        padding-left: 9px;
+        font-size: 10.2px;
+        letter-spacing: 0.03em;
+    }
+
+    .dbit-nav-search {
+        padding: 0 11px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    #topbar-first.dbit-header {
+        height: 64px;
+
+        > .container {
+            gap: 8px;
+            padding-right: 14px;
+            padding-left: 14px;
+        }
+
+        .dbit-brand {
+            gap: 8px;
+        }
+
+        .dbit-brand-mark {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+        }
+
+        .dbit-brand-title {
+            font-size: 1.1rem;
+        }
+
+        .dbit-brand-subtitle {
+            margin-top: 2px;
+            font-size: 0.54rem;
+        }
+
+        .dbit-header-messages {
+            width: 40px;
+            height: 40px;
+            padding: 0;
+
+            span {
+                display: none;
+            }
+        }
+
+        .notifications {
+            gap: 2px;
+
+            > .btn-group:not(#notification_widget) {
+                display: inline-flex;
+            }
+
+            #icon-messages,
+            #icon-notifications {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    }
+}
+
+@media (max-width: 575.98px) {
+    #topbar-first.dbit-header {
+        > .container {
+            gap: 4px;
+            padding-right: 10px;
+            padding-left: 10px;
+        }
+
+        .dbit-brand {
+            gap: 8px;
+        }
+
+        .dbit-brand-mark {
+            width: 34px;
+            height: 34px;
+        }
+
+        .dbit-brand-title {
+            font-size: 1.04rem;
+        }
+
+        .dbit-brand-subtitle {
+            display: none;
+        }
+
+        .dbit-header-right {
+            gap: 2px;
+        }
+
+        .dbit-header-messages {
+            width: 36px;
+            height: 36px;
+        }
+
+        .notifications {
+            #icon-messages,
+            #icon-notifications {
+                width: 36px;
+                height: 36px;
+            }
+
+            #icon-messages {
+                --dbit-header-msg-logo-size: 17px;
+            }
+
+            #icon-notifications i {
+                font-size: 16px;
+            }
+        }
+
+        .topbar-actions .account > a.dropdown-toggle {
+            height: 38px;
+            padding: 2px;
+        }
+    }
+
+    .dbit-mobile-explore {
+        padding: 12px 10px 8px;
+
+        img {
+            max-width: 42px;
+        }
+    }
+}
