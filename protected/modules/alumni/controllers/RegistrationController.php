@@ -29,6 +29,10 @@ class RegistrationController extends Controller
             && $model->load(Yii::$app->request->post())
             && ($user = $model->register()) !== null
         ) {
+            // Password::afterSave() rotates the stored auth_key on a separately
+            // loaded User instance. Refresh so the session stores the current
+            // key and the user stays authenticated on the next request.
+            $user->refresh();
             Yii::$app->user->login($user);
             return $this->redirect(['/alumni/dashboard/index']);
         }
