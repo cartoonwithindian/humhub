@@ -5,47 +5,58 @@
 $dbit-header-message-icon: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20512%20512%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22none%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%20preserveAspectRatio%3D%22xMidYMid%20meet%22%3E%3Cpath%20d%3D%22M172%20132V96C172%2076%20185%2066%20203%2066H457C477%2066%20488%2080%20488%2098V348C488%20368%20475%20381%20457%20381H422%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M172%20132H391C411%20132%20422%20145%20422%20164V414C422%20434%20410%20446%20391%20446H24%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M24%20446C71%20446%20106%20410%20106%20363V164C106%20145%20119%20132%20138%20132H172%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 
 :root {
-    // Modern Classy — Square Edge foundation tokens
-    --dbit-primary: #26005c;
-    --dbit-primary-dark: #19003d;
-    --dbit-gold: #c99a3d;
-    --dbit-gold-dark: #9a6c18;
-    --dbit-background: #f8f7f5;
-    --dbit-surface: #ffffff;
-    --dbit-text: #241a35;
-    --dbit-muted: #77717e;
-    --dbit-border: #ded9e5;
-    --dbit-border-strong: #bcb2ca;
-    --dbit-success: #16845b;
-    --dbit-success-soft: #edf7f2;
-    --dbit-danger: #c81e1e;
-    --dbit-danger-soft: #fdecec;
-    --dbit-shadow-sm: 0 1px 3px rgba(38, 0, 92, 0.05);
-    --dbit-shadow: 0 2px 8px rgba(38, 0, 92, 0.045);
-    --dbit-shadow-hover: 0 5px 16px rgba(38, 0, 92, 0.09);
-    --dbit-shadow-lg: 0 12px 32px rgba(38, 0, 92, 0.14);
+    // DBIT Alumni Portal palette — deep purple, violet, warm ivory, muted gold
+    --dbit-primary: #3a0066;
+    --dbit-primary-dark: #280046;
+    --dbit-primary-deeper: #1f0036;
+    --dbit-violet: #6a1b9a;
+    --dbit-violet-soft: #f4ecfa;
+    --dbit-gold: #d4a017;
+    --dbit-gold-dark: #946b08;
+    --dbit-gold-soft: #fbf1d7;
+    --dbit-background: #fff8eb;
+    --dbit-surface: #fffdf9;
+    --dbit-surface-soft: #fffaf2;
+    --dbit-text: #2a1733;
+    --dbit-muted: #71657a;
+    --dbit-border: #ecdfc9;
+    --dbit-border-strong: #d9c8ad;
+    --dbit-success: #1e8e5a;
+    --dbit-success-soft: #eaf6ef;
+    --dbit-danger: #c02a2a;
+    --dbit-danger-soft: #fdeeee;
+    --dbit-shadow-sm: 0 1px 3px rgba(58, 0, 102, 0.05);
+    --dbit-shadow: 0 4px 14px rgba(58, 0, 102, 0.06);
+    --dbit-shadow-hover: 0 12px 26px rgba(58, 0, 102, 0.11);
+    --dbit-shadow-lg: 0 18px 44px rgba(38, 0, 74, 0.18);
     --dbit-transition: 180ms ease;
+    --dbit-radius-sm: 10px;
+    --dbit-radius: 14px;
+    --dbit-radius-lg: 20px;
+    --dbit-font-heading: "Merriweather", Georgia, "Times New Roman", serif;
+    --dbit-font-body: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --dbit-container: 1320px;
 
     // Legacy aliases used by existing templates and module styles
     --dbit-navy: var(--dbit-primary);
     --dbit-navy-2: var(--dbit-primary-dark);
     --dbit-navy-dark: var(--dbit-primary-dark);
-    --dbit-navy-soft: #f1edf6;
+    --dbit-navy-soft: var(--dbit-violet-soft);
     --dbit-bg: var(--dbit-background);
     --dbit-card: var(--dbit-surface);
     --dbit-accent: var(--dbit-primary);
     --dbit-accent-dark: var(--dbit-primary-dark);
-    --dbit-accent-soft: #f1edf6;
+    --dbit-accent-soft: var(--dbit-violet-soft);
 
     --hh-fixed-header-height: 126px;
 
-    --bs-primary: #26005c;
-    --bs-primary-rgb: 38, 0, 92;
-    --bs-body-bg: #f8f7f5;
-    --bs-body-color: #241a35;
-    --bs-border-color: #ded9e5;
-    --bs-link-color: #26005c;
-    --bs-link-hover-color: #9a6c18;
+    --bs-primary: #3a0066;
+    --bs-primary-rgb: 58, 0, 102;
+    --bs-body-bg: #fff8eb;
+    --bs-body-color: #2a1733;
+    --bs-border-color: #ecdfc9;
+    --bs-link-color: #3a0066;
+    --bs-link-hover-color: #946b08;
 }
 
 * {
@@ -61,9 +72,9 @@ body.dbit-body {
     flex-direction: column;
     min-height: 100vh;
     padding-top: var(--hh-fixed-header-height);
-    background: var(--dbit-bg);
+    background: var(--dbit-background);
     color: var(--dbit-text);
-    font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--dbit-font-body);
     font-size: 14px;
     line-height: 1.55;
     -webkit-font-smoothing: antialiased;

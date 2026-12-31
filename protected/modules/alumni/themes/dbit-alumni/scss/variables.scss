@@ -1,47 +1,46 @@
 /**
  * DBIT Alumni Portal child theme variables.
- * Modern Classy — Square Edge design system.
- * Palette: Deep purple #26005C, dark purple #19003D, subtle gold #C99A3D,
- * ivory #F8F7F5, surface #FFFFFF, text #241A35, muted #77717E,
- * borders #DED9E5 / #BCB2CA, success #16845B.
+ * Palette: Deep purple #3A0066, violet #6A1B9A, muted gold #D4A017,
+ * warm ivory #FFF8EB, surface #FFFDF9, text #2A1733, muted #71657A,
+ * borders #ECDFC9 / #D9C8AD, success #1E8E5A.
  */
 
 $baseTheme: "HumHub";
 
 // Brand palette
-$primary: #26005c;
-$secondary: #19003d;
-$accent: #c99a3d;
-$link-color: #26005c;
-$link-hover-color: #9a6c18;
+$primary: #3a0066;
+$secondary: #6a1b9a;
+$accent: #d4a017;
+$link-color: #3a0066;
+$link-hover-color: #946b08;
 
 // Surfaces and text
-$body-bg: #f8f7f5;
-$body-color: #241a35;
-$text-color-main: #241a35;
-$text-color-default: #241a35;
-$text-color-secondary: #77717e;
-$text-color-highlight: #26005c;
-$text-color-soft: #77717e;
+$body-bg: #fff8eb;
+$body-color: #2a1733;
+$text-color-main: #2a1733;
+$text-color-default: #2a1733;
+$text-color-secondary: #71657a;
+$text-color-highlight: #3a0066;
+$text-color-soft: #71657a;
 
-$background-color-main: #ffffff;
-$background-color-secondary: #f8f7f5;
-$background-color-page: #f8f7f5;
-$background3: #ded9e5;
-$background4: #bcb2ca;
+$background-color-main: #fffdf9;
+$background-color-secondary: #fff8eb;
+$background-color-page: #fff8eb;
+$background3: #ecdfc9;
+$background4: #d9c8ad;
 
 // Typography
 $font-family-base: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-family-sans-serif: $font-family-base;
 
-// Shape — strict square edges
-$border-radius: 0;
-$border-radius-sm: 0;
-$border-radius-lg: 0;
-$border-radius-xl: 0;
-$btn-border-radius: 0;
-$btn-border-radius-sm: 0;
-$btn-border-radius-lg: 0;
+// Shape — soft, editorial cards
+$border-radius: 8px;
+$border-radius-sm: 6px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+$btn-border-radius: 10px;
+$btn-border-radius-sm: 8px;
+$btn-border-radius-lg: 12px;
 $btn-font-weight: 600;
 
 // Layout
