@@ -1,38 +1,51 @@
 // DBIT Alumni Portal theme shell.
 // Loaded after the HumHub core theme so these rules define the branded header,
-// red primary navigation, secondary navy accents, mobile drawer, footer and authentication screens.
+// deep purple primary navigation, subtle gold accents, mobile drawer, footer and authentication screens.
 
 $dbit-header-message-icon: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20512%20512%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22none%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%20preserveAspectRatio%3D%22xMidYMid%20meet%22%3E%3Cpath%20d%3D%22M172%20132V96C172%2076%20185%2066%20203%2066H457C477%2066%20488%2080%20488%2098V348C488%20368%20475%20381%20457%20381H422%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M172%20132H391C411%20132%20422%20145%20422%20164V414C422%20434%20410%20446%20391%20446H24%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M24%20446C71%20446%20106%20410%20106%20363V164C106%20145%20119%20132%20138%20132H172%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
 
 :root {
-    --dbit-navy: #07294d;
-    --dbit-navy-2: #0b355f;
-    --dbit-navy-dark: #041b33;
-    --dbit-navy-soft: #edf2f7;
-    --dbit-bg: #f5f5f5;
-    --dbit-card: #ffffff;
-    --dbit-text: #252525;
-    --dbit-muted: #777777;
-    --dbit-border: #e2e2e2;
-    --dbit-accent: #bf1212;
-    --dbit-accent-dark: #9c0e0e;
-    --dbit-accent-soft: #fcebeb;
-    --dbit-success: #1b7f4d;
-    --dbit-success-soft: #eaf7f0;
+    // Modern Classy — Square Edge foundation tokens
+    --dbit-primary: #26005c;
+    --dbit-primary-dark: #19003d;
+    --dbit-gold: #c99a3d;
+    --dbit-gold-dark: #9a6c18;
+    --dbit-background: #f8f7f5;
+    --dbit-surface: #ffffff;
+    --dbit-text: #241a35;
+    --dbit-muted: #77717e;
+    --dbit-border: #ded9e5;
+    --dbit-border-strong: #bcb2ca;
+    --dbit-success: #16845b;
+    --dbit-success-soft: #edf7f2;
     --dbit-danger: #c81e1e;
     --dbit-danger-soft: #fdecec;
-    --dbit-shadow-sm: 0 1px 3px rgba(37, 37, 37, 0.06);
-    --dbit-shadow: 0 10px 28px rgba(37, 37, 37, 0.1);
-    --dbit-shadow-lg: 0 18px 48px rgba(37, 37, 37, 0.16);
+    --dbit-shadow-sm: 0 1px 3px rgba(38, 0, 92, 0.05);
+    --dbit-shadow: 0 2px 8px rgba(38, 0, 92, 0.045);
+    --dbit-shadow-hover: 0 5px 16px rgba(38, 0, 92, 0.09);
+    --dbit-shadow-lg: 0 12px 32px rgba(38, 0, 92, 0.14);
+    --dbit-transition: 180ms ease;
+
+    // Legacy aliases used by existing templates and module styles
+    --dbit-navy: var(--dbit-primary);
+    --dbit-navy-2: var(--dbit-primary-dark);
+    --dbit-navy-dark: var(--dbit-primary-dark);
+    --dbit-navy-soft: #f1edf6;
+    --dbit-bg: var(--dbit-background);
+    --dbit-card: var(--dbit-surface);
+    --dbit-accent: var(--dbit-primary);
+    --dbit-accent-dark: var(--dbit-primary-dark);
+    --dbit-accent-soft: #f1edf6;
+
     --hh-fixed-header-height: 126px;
 
-    --bs-primary: #bf1212;
-    --bs-primary-rgb: 191, 18, 18;
-    --bs-body-bg: #f5f5f5;
-    --bs-body-color: #252525;
-    --bs-border-color: #e2e2e2;
-    --bs-link-color: #252525;
-    --bs-link-hover-color: #bf1212;
+    --bs-primary: #26005c;
+    --bs-primary-rgb: 38, 0, 92;
+    --bs-body-bg: #f8f7f5;
+    --bs-body-color: #241a35;
+    --bs-border-color: #ded9e5;
+    --bs-link-color: #26005c;
+    --bs-link-hover-color: #9a6c18;
 }
 
 * {
@@ -63,7 +76,7 @@ body.dbit-body {
 }
 
 ::selection {
-    background: rgba(7, 41, 77, 0.16);
+    background: rgba(38, 0, 92, 0.16);
 }
 
 a {
@@ -86,7 +99,7 @@ a:focus {
     left: 16px;
     z-index: 2000;
     padding: 10px 16px;
-    border-radius: 8px;
+    border-radius: 0;
     background: var(--dbit-accent);
     color: #fff !important;
     font-weight: 700;
@@ -154,10 +167,10 @@ a:focus {
 // ---------------------------------------------------------------------------
 
 #topbar-first.dbit-header {
-    --dbit-navy: #252525;
-    --dbit-navy-2: #111111;
-    --dbit-navy-soft: #fcebeb;
-    --dbit-accent: #bf1212;
+    --dbit-navy: var(--dbit-primary);
+    --dbit-navy-2: var(--dbit-primary-dark);
+    --dbit-navy-soft: #f1edf6;
+    --dbit-accent: var(--dbit-primary);
     position: fixed;
     top: 0;
     right: 0;
@@ -168,9 +181,9 @@ a:focus {
     border: 0;
     border-bottom: 1px solid var(--dbit-border);
     border-radius: 0;
-    background: #ffffff;
+    background: var(--dbit-surface);
     background-image: none;
-    box-shadow: 0 2px 12px rgba(37, 37, 37, 0.06);
+    box-shadow: var(--dbit-shadow);
     color: var(--dbit-text);
 
     > .container {
@@ -216,7 +229,7 @@ a:focus {
         pointer-events: none;
 
         span {
-            color: var(--dbit-text);
+            color: var(--dbit-primary);
             font-size: 0.94rem;
             font-weight: 800;
             letter-spacing: -0.01em;
@@ -225,7 +238,7 @@ a:focus {
 
         small {
             margin-top: 2px;
-            color: var(--dbit-accent);
+            color: var(--dbit-gold-dark);
             font-size: 0.64rem;
             font-weight: 700;
             letter-spacing: 0.12em;
@@ -269,7 +282,7 @@ a:focus {
             height: 40px;
             padding: 0;
             border: 1.5px solid var(--dbit-accent);
-            border-radius: 9px;
+            border-radius: 0;
             background: #fff;
             color: var(--dbit-accent) !important;
             text-decoration: none;
@@ -296,9 +309,9 @@ a:focus {
 
             &:hover,
             &:focus {
-                border-color: var(--dbit-accent-dark);
+                border-color: var(--dbit-gold);
                 background: var(--dbit-accent-soft);
-                color: var(--dbit-accent) !important;
+                color: var(--dbit-primary) !important;
             }
 
             &::after {
@@ -311,15 +324,16 @@ a:focus {
             top: 3px;
             right: 2px;
             z-index: 1;
-            min-width: 17px;
-            height: 17px;
+            min-width: 18px;
+            height: 18px;
             padding: 0 4px;
             border: 2px solid #fff;
-            border-radius: 99px;
-            background: var(--dbit-accent) !important;
-            color: #fff !important;
+            border-radius: 0;
+            background: var(--dbit-gold) !important;
+            color: var(--dbit-text) !important;
             font-size: 0.6rem;
-            line-height: 13px;
+            font-weight: 800;
+            line-height: 14px;
             pointer-events: none;
         }
 
@@ -330,9 +344,10 @@ a:focus {
             width: 40px;
             height: 40px;
             padding: 0;
-            border-radius: 9px;
+            border: 1.5px solid transparent;
+            border-radius: 0;
             background: transparent;
-            color: var(--dbit-navy) !important;
+            color: var(--dbit-primary) !important;
 
             i {
                 font-size: 16px;
@@ -340,8 +355,9 @@ a:focus {
 
             &:hover,
             &:focus {
+                border-color: var(--dbit-gold);
                 background: var(--dbit-navy-soft);
-                color: var(--dbit-navy) !important;
+                color: var(--dbit-primary) !important;
             }
 
             &::after {
@@ -353,15 +369,16 @@ a:focus {
             position: absolute;
             top: 3px;
             right: 2px;
-            min-width: 17px;
-            height: 17px;
+            min-width: 18px;
+            height: 18px;
             padding: 0 4px;
             border: 2px solid #fff;
-            border-radius: 99px;
-            background: var(--dbit-accent) !important;
-            color: #fff !important;
+            border-radius: 0;
+            background: var(--dbit-gold) !important;
+            color: var(--dbit-text) !important;
             font-size: 0.6rem;
-            line-height: 13px;
+            font-weight: 800;
+            line-height: 14px;
             pointer-events: none;
         }
 
@@ -371,7 +388,7 @@ a:focus {
             margin-top: 8px !important;
             padding: 0;
             border: 1px solid var(--dbit-border);
-            border-radius: 12px;
+            border-radius: 0;
             box-shadow: var(--dbit-shadow-lg);
             overflow: hidden;
         }
@@ -383,7 +400,7 @@ a:focus {
             margin: 0;
             padding: 12px 16px;
             border-bottom: 1px solid var(--dbit-border);
-            color: var(--dbit-navy);
+            color: var(--dbit-primary);
             font-size: 0.92rem;
             font-weight: 700;
         }
@@ -435,7 +452,7 @@ a:focus {
             gap: 9px;
             height: 44px;
             padding: 4px 8px 4px 10px;
-            border-radius: 10px;
+            border-radius: 0;
             background: transparent !important;
             color: var(--dbit-text) !important;
             text-decoration: none;
@@ -480,7 +497,7 @@ a:focus {
             img {
                 width: 34px !important;
                 height: 34px !important;
-                border-radius: 50%;
+                border-radius: 0;
                 object-fit: cover;
             }
         }
@@ -490,7 +507,7 @@ a:focus {
             margin-top: 8px !important;
             padding: 6px;
             border: 1px solid var(--dbit-border) !important;
-            border-radius: 10px;
+            border-radius: 0;
             background: var(--dbit-card) !important;
             background-color: var(--dbit-card) !important;
             box-shadow: var(--dbit-shadow-lg);
@@ -519,7 +536,7 @@ a:focus {
                 align-items: center;
                 gap: 9px;
                 padding: 8px 10px;
-                border-radius: 6px;
+                border-radius: 0;
                 background: transparent !important;
                 color: var(--dbit-text) !important;
                 font-size: 0.82rem;
@@ -550,7 +567,7 @@ a:focus {
     height: 40px;
     padding: 0;
     border: 1px solid var(--dbit-border);
-    border-radius: 9px;
+    border-radius: 0;
     background: #fff;
     color: var(--dbit-accent);
     font-size: 17px;
@@ -563,7 +580,7 @@ a:focus {
 }
 
 // ---------------------------------------------------------------------------
-// Orange primary navigation
+// Deep purple primary navigation
 // ---------------------------------------------------------------------------
 
 #topbar-second.dbit-primary-bar {
@@ -577,9 +594,9 @@ a:focus {
     padding: 0;
     border: 0;
     border-radius: 0;
-    background: #bf1212;
+    background: var(--dbit-primary);
     background-image: none;
-    box-shadow: 0 4px 14px rgba(191, 18, 18, 0.2);
+    box-shadow: 0 2px 8px rgba(38, 0, 92, 0.12), inset 0 -2px 0 rgba(201, 154, 61, 0.35);
     overflow: visible;
 
     > .container {
@@ -615,8 +632,8 @@ a:focus {
 
     &.is-active > .dbit-nav-toggle,
     &.is-active > .dbit-nav-search {
-        border-bottom-color: #ffffff;
-        background: #9c0e0e;
+        border-bottom-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
         color: #fff;
     }
 }
@@ -651,8 +668,8 @@ a:focus {
 
     &:hover,
     &:focus-visible {
-        border-bottom-color: rgba(255, 255, 255, 0.55);
-        background: #9c0e0e;
+        border-bottom-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
         color: #fff;
     }
 
@@ -663,8 +680,8 @@ a:focus {
 }
 
 .dbit-nav-item.is-open > .dbit-nav-toggle {
-    border-bottom-color: #ffffff;
-    background: #9c0e0e;
+    border-bottom-color: var(--dbit-gold);
+    background: var(--dbit-primary-dark);
 }
 
 .dbit-nav-dropdown {
@@ -677,9 +694,9 @@ a:focus {
     margin: 0;
     padding: 8px;
     border: 1px solid var(--dbit-border);
-    border-top: 3px solid #bf1212;
-    border-radius: 0 0 10px 10px;
-    background: #ffffff;
+    border-top: 3px solid var(--dbit-gold);
+    border-radius: 0;
+    background: var(--dbit-surface);
     box-shadow: var(--dbit-shadow-lg);
     list-style: none;
 
@@ -694,7 +711,7 @@ a:focus {
         align-items: center;
         gap: 10px;
         padding: 9px 11px;
-        border-radius: 6px;
+        border-radius: 0;
         color: var(--dbit-text) !important;
         font-size: 0.82rem;
         font-weight: 500;
@@ -704,25 +721,29 @@ a:focus {
 
         i {
             width: 16px;
-            color: var(--dbit-navy);
+            color: var(--dbit-gold-dark);
             font-size: 0.84rem;
             text-align: center;
         }
 
         &:hover,
         &:focus {
-            background: #fcebeb;
-            color: #9c0e0e !important;
+            background: #f1edf6;
+            color: var(--dbit-primary) !important;
             text-decoration: none;
+
+            i {
+                color: var(--dbit-primary);
+            }
         }
 
         &.is-active {
-            background: #fcebeb;
-            color: #9c0e0e !important;
+            background: #f1edf6;
+            color: var(--dbit-primary) !important;
             font-weight: 700;
 
             i {
-                color: #bf1212;
+                color: var(--dbit-primary);
             }
         }
     }
@@ -746,14 +767,14 @@ a:focus {
     margin: 8px 0;
     padding: 0 14px;
     border: 1px solid rgba(255, 255, 255, 0.45);
-    border-radius: 6px;
+    border-radius: 0;
     background: rgba(255, 255, 255, 0.08);
     font-size: 11px;
 
     &:hover,
     &:focus-visible {
-        border-color: #fff;
-        background: #9c0e0e;
+        border-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
     }
 }
 
@@ -765,7 +786,7 @@ a:focus {
     position: fixed;
     inset: 0;
     z-index: 1055;
-    background: rgba(8, 16, 36, 0.55);
+    background: rgba(25, 0, 61, 0.62);
     backdrop-filter: blur(2px);
 
     &[hidden] {
@@ -801,8 +822,8 @@ a:focus {
     align-items: center;
     justify-content: space-between;
     padding: 16px 18px;
-    border-bottom: 1px solid var(--dbit-border);
-    background: #bf1212;
+    border-bottom: 3px solid var(--dbit-gold);
+    background: var(--dbit-primary);
     color: #fff;
 }
 
@@ -824,7 +845,7 @@ a:focus {
     height: 38px;
     padding: 0;
     border: 1px solid rgba(255, 255, 255, 0.35);
-    border-radius: 8px;
+    border-radius: 0;
     background: transparent;
     color: #fff;
     font-size: 17px;
@@ -867,13 +888,13 @@ a:focus {
         height: 40px;
         padding: 0 64px 0 34px;
         border: 1px solid var(--dbit-border);
-        border-radius: 8px 0 0 8px;
+        border-radius: 0;
         background: #fff;
         color: var(--dbit-text);
         font-size: 0.86rem;
 
         &:focus {
-            border-color: #bf1212;
+            border-color: var(--dbit-gold);
             outline: none;
         }
     }
@@ -882,15 +903,15 @@ a:focus {
         height: 40px;
         padding: 0 14px;
         border: 0;
-        border-radius: 0 8px 8px 0;
-        background: #bf1212;
+        border-radius: 0;
+        background: var(--dbit-primary);
         color: #fff;
         font-size: 0.78rem;
         font-weight: 700;
         cursor: pointer;
 
         &:hover {
-            background: #9c0e0e;
+            background: var(--dbit-primary-dark);
         }
     }
 }
@@ -901,7 +922,7 @@ a:focus {
 
     h2 {
         margin: 0 0 7px;
-        color: #bf1212;
+        color: #26005c;
         font-size: 0.68rem;
         font-weight: 800;
         letter-spacing: 0.1em;
@@ -922,7 +943,7 @@ a:focus {
         align-items: flex-start;
         gap: 8px;
         padding: 7px 6px;
-        border-radius: 6px;
+        border-radius: 0;
         color: var(--dbit-text) !important;
         font-size: 0.8rem;
         line-height: 1.35;
@@ -930,20 +951,20 @@ a:focus {
         i {
             width: 14px;
             margin-top: 3px;
-            color: #bf1212;
+            color: var(--dbit-gold-dark);
             font-size: 0.76rem;
             text-align: center;
         }
 
         &:hover,
         &:focus {
-            background: #fcebeb;
-            color: #9c0e0e !important;
+            background: #f1edf6;
+            color: var(--dbit-primary) !important;
         }
 
         &.is-active {
-            background: #fcebeb;
-            color: #9c0e0e !important;
+            background: #f1edf6;
+            color: var(--dbit-primary) !important;
             font-weight: 700;
         }
     }
@@ -959,7 +980,8 @@ body.dbit-menu-open {
 
 .dbit-site-footer {
     flex-shrink: 0;
-    background: #252525;
+    border-top: 1px solid var(--dbit-gold);
+    background: var(--dbit-primary-dark);
     color: rgba(255, 255, 255, 0.78);
     font-size: 0.8rem;
 
@@ -992,7 +1014,7 @@ body.dbit-menu-open {
 
     small {
         margin-top: 4px;
-        color: #f29a9a;
+        color: var(--dbit-gold);
         font-size: 0.66rem;
         font-weight: 700;
         letter-spacing: 0.13em;
@@ -1010,7 +1032,7 @@ body.dbit-menu-open {
 .dbit-footer-col {
     h2 {
         margin: 0 0 13px;
-        color: #fff;
+        color: var(--dbit-gold);
         font-size: 0.72rem;
         font-weight: 800;
         letter-spacing: 0.11em;
@@ -1064,9 +1086,9 @@ body.dbit-menu-open {
     width: 42px;
     height: 42px;
     padding: 0;
-    border: 0;
-    border-radius: 10px;
-    background: #bf1212;
+    border: 1px solid var(--dbit-primary);
+    border-radius: 0;
+    background: var(--dbit-primary);
     color: #fff;
     font-size: 18px;
     box-shadow: var(--dbit-shadow);
@@ -1074,7 +1096,8 @@ body.dbit-menu-open {
 
     &:hover,
     &:focus {
-        background: #9c0e0e;
+        border-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
     }
 
     &[hidden] {
@@ -1089,7 +1112,7 @@ body.dbit-menu-open {
     z-index: 1080;
     max-width: min(360px, calc(100vw - 32px));
     padding: 11px 16px;
-    border-radius: 9px;
+    border-radius: 0;
     background: var(--dbit-navy-dark);
     color: #fff;
     box-shadow: var(--dbit-shadow-lg);
@@ -1107,43 +1130,55 @@ body.dbit-menu-open {
 
 .panel {
     border: 1px solid var(--dbit-border);
-    border-radius: 12px;
+    border-radius: 0;
     background: #fff;
     box-shadow: var(--dbit-shadow-sm);
 }
 
 .panel-default > .panel-heading {
     border-bottom: 1px solid var(--dbit-border);
-    border-radius: 12px 12px 0 0;
+    border-radius: 0;
     background: #fff;
     font-weight: 700;
 }
 
+.btn,
+.btn-primary,
+.form-control,
+.form-select,
+.modal-content,
+.dropdown-menu,
+.panel {
+    border-radius: 0;
+}
+
 .btn-primary {
-    border-color: #bf1212;
-    background: #bf1212;
+    border-color: var(--dbit-primary);
+    background: var(--dbit-primary);
+    color: #fff;
 
     &:hover,
     &:focus {
-        border-color: #9c0e0e;
-        background: #9c0e0e;
+        border-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
+        color: #fff;
     }
 }
 
 .form-control,
 .form-select {
     border-color: var(--dbit-border);
-    border-radius: 8px;
+    border-radius: 0;
 
     &:focus {
-        border-color: #bf1212;
-        box-shadow: 0 0 0 3px rgba(191, 18, 18, 0.14);
+        border-color: var(--dbit-gold);
+        box-shadow: 0 0 0 2px rgba(201, 154, 61, 0.14);
     }
 }
 
 .modal-content {
     border: 1px solid var(--dbit-border);
-    border-radius: 14px;
+    border-radius: 0;
     box-shadow: var(--dbit-shadow-lg);
 }
 
@@ -1179,7 +1214,7 @@ body.dbit-login-body {
     max-width: 920px;
     overflow: hidden;
     border: 1px solid var(--dbit-border);
-    border-radius: 18px;
+    border-radius: 0;
     background: #fff;
     box-shadow: var(--dbit-shadow-lg);
 }
@@ -1215,7 +1250,7 @@ body.dbit-login-body {
 .dbit-auth-eyebrow {
     display: inline-block;
     margin-bottom: 10px;
-    color: #f29a9a;
+    color: #d9bc85;
     font-size: 0.68rem;
     font-weight: 800;
     letter-spacing: 0.13em;
@@ -1265,9 +1300,9 @@ body.dbit-login-body {
         width: 28px;
         height: 28px;
         margin-top: 1px;
-        border-radius: 7px;
+        border-radius: 0;
         background: rgba(255, 255, 255, 0.1);
-        color: #f29a9a;
+        color: #d9bc85;
         font-size: 12px;
     }
 }
@@ -1321,7 +1356,7 @@ body.dbit-login-body {
 
         .form-control {
             height: 44px;
-            border-radius: 8px;
+            border-radius: 0;
         }
 
         .form-check {
@@ -1331,13 +1366,13 @@ body.dbit-login-body {
 
         .btn-primary {
             height: 44px;
-            border-radius: 8px;
+            border-radius: 0;
             font-weight: 700;
         }
     }
 
     .alert {
-        border-radius: 8px;
+        border-radius: 0;
         font-size: 0.82rem;
     }
 }
@@ -1399,7 +1434,7 @@ body.dbit-login-body {
     padding: 28px 20px;
 
     .panel {
-        border-radius: 14px;
+        border-radius: 0;
         box-shadow: var(--dbit-shadow);
     }
 
@@ -1635,6 +1670,23 @@ body.dbit-login-body {
 
     .dbit-auth-title {
         font-size: 1.25rem;
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Reduced motion
+// ---------------------------------------------------------------------------
+
+@media (prefers-reduced-motion: reduce) {
+    .dbit-mobile-nav,
+    .dbit-action-card,
+    .dbit-quicklinks a,
+    .dbit-btn,
+    .dbit-feedback-widget,
+    .dbit-nav-toggle,
+    .dbit-nav-search {
+        transition: none !important;
+        animation: none !important;
     }
 }
 

@@ -160,7 +160,7 @@ if ($route === 'alumni/dashboard/index') {
         <title><?= Html::encode($this->pageTitle) ?></title>
         <meta charset="<?= Yii::$app->charset ?>">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="theme-color" content="#bf1212">
+        <meta name="theme-color" content="#26005c">
         <?php $this->head() ?>
         <?= $this->render('head') ?>
     </head>
@@ -170,7 +170,7 @@ if ($route === 'alumni/dashboard/index') {
 
         <a class="dbit-skip-link" href="#main-content">Skip to main content</a>
 
-        <!-- White branded header -->
+        <!-- Branded header -->
         <div id="topbar-first" class="topbar fixed-top navbar dbit-header">
             <div class="container dbit-header-inner">
                 <button type="button" class="dbit-menu-toggle" data-dbit-menu-toggle aria-controls="dbit-mobile-nav" aria-expanded="false">
@@ -199,7 +199,7 @@ if ($route === 'alumni/dashboard/index') {
             </div>
         </div>
 
-        <!-- Navy primary navigation -->
+        <!-- Deep purple primary navigation -->
         <div id="topbar-second" class="topbar fixed-top navbar dbit-primary-bar">
             <div class="container dbit-primary-inner">
                 <nav class="dbit-primary-nav" aria-label="Primary navigation">

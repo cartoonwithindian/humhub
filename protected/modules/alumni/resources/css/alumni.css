@@ -9,7 +9,7 @@
     padding-left: 16px;
     padding-top: 26px;
     padding-bottom: 56px;
-    color: var(--dbit-text, #222);
+    color: var(--dbit-text, #241a35);
 }
 
 .alumni-module *,
@@ -20,24 +20,24 @@
 
 .dbit-page {
     width: 100%;
-    color: var(--dbit-text, #222);
+    color: var(--dbit-text, #241a35);
 }
 
 .dbit-page h1,
 .dbit-page h2,
 .dbit-page h3,
 .dbit-page h4 {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-muted {
-    color: var(--dbit-muted, #777) !important;
+    color: var(--dbit-muted, #77717e) !important;
 }
 
 .dbit-eyebrow {
     display: block;
     margin-bottom: 4px;
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 0.68rem;
     font-weight: 800;
     letter-spacing: 0.11em;
@@ -55,7 +55,7 @@
 
 .dbit-page-head h1 {
     margin: 0 0 6px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.75rem;
     font-weight: 800;
     letter-spacing: -0.015em;
@@ -65,13 +65,13 @@
 .dbit-page-head p {
     max-width: 740px;
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.88rem;
     line-height: 1.55;
 }
 
 .dbit-page-head p strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-page-actions {
@@ -91,10 +91,10 @@
 .dbit-card {
     position: relative;
     padding: 22px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
 }
 
 .dbit-card-head {
@@ -107,7 +107,7 @@
 
 .dbit-card-head h2 {
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.05rem;
     font-weight: 750;
     line-height: 1.3;
@@ -125,7 +125,7 @@
 .dbit-divider {
     margin: 22px 0;
     border: 0;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
     opacity: 1;
 }
 
@@ -133,7 +133,7 @@
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-size: 0.78rem;
     font-weight: 700;
     text-decoration: none;
@@ -142,7 +142,7 @@
 
 .dbit-link:hover,
 .dbit-link:focus {
-    color: var(--dbit-accent, #bf1212) !important;
+    color: var(--dbit-accent, #26005c) !important;
 }
 
 .dbit-count-pill {
@@ -153,8 +153,8 @@
     height: 22px;
     padding: 0 8px;
     border-radius: 99px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 0.7rem;
     font-weight: 800;
     vertical-align: middle;
@@ -171,7 +171,7 @@
     border: 1px solid transparent;
     border-radius: 8px;
     background: transparent;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-family: inherit;
     font-size: 0.82rem;
     font-weight: 650;
@@ -193,52 +193,52 @@
 }
 
 .dbit-btn:focus-visible {
-    outline: 2px solid var(--dbit-accent, #bf1212) !important;
+    outline: 2px solid var(--dbit-accent, #26005c) !important;
     outline-offset: 2px;
 }
 
 .dbit-btn-navy {
-    border-color: var(--dbit-navy, #07294d);
-    background: var(--dbit-navy, #07294d);
+    border-color: var(--dbit-navy, #26005c);
+    background: var(--dbit-navy, #26005c);
     color: #fff !important;
 }
 
 .dbit-btn-navy:hover,
 .dbit-btn-navy:focus {
-    border-color: var(--dbit-navy-2, #0b355f);
-    background: var(--dbit-navy-2, #0b355f);
+    border-color: var(--dbit-navy-2, #19003d);
+    background: var(--dbit-navy-2, #19003d);
     color: #fff !important;
 }
 
 .dbit-btn-accent {
-    border-color: var(--dbit-accent, #bf1212);
-    background: var(--dbit-accent, #bf1212);
+    border-color: var(--dbit-accent, #26005c);
+    background: var(--dbit-accent, #26005c);
     color: #fff !important;
 }
 
 .dbit-btn-accent:hover,
 .dbit-btn-accent:focus {
-    border-color: #9c0e0e;
-    background: #9c0e0e;
+    border-color: #19003d;
+    background: #19003d;
     color: #fff !important;
 }
 
 .dbit-btn-outline {
-    border-color: #cbd5df;
+    border-color: #bcb2ca;
     background: #fff;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
 }
 
 .dbit-btn-outline:hover,
 .dbit-btn-outline:focus {
-    border-color: var(--dbit-navy, #07294d);
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d) !important;
+    border-color: var(--dbit-navy, #26005c);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c) !important;
 }
 
 .dbit-btn-light {
-    border-color: var(--dbit-border, #e2e2e2);
-    background: #f5f5f5;
+    border-color: var(--dbit-border, #ded9e5);
+    background: #f8f7f5;
     color: #333 !important;
 }
 
@@ -249,15 +249,15 @@
 }
 
 .dbit-btn-success {
-    border-color: #1b7f4d;
-    background: #1b7f4d;
+    border-color: #16845b;
+    background: #16845b;
     color: #fff !important;
 }
 
 .dbit-btn-success:hover,
 .dbit-btn-success:focus {
-    border-color: #156a3f;
-    background: #156a3f;
+    border-color: #0f6a48;
+    background: #0f6a48;
 }
 
 .dbit-btn-sm {
@@ -287,7 +287,7 @@
     width: 34px;
     height: 34px;
     padding: 0;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
     background: #fff;
     color: #444;
@@ -297,9 +297,9 @@
 
 .dbit-icon-btn:hover,
 .dbit-icon-btn:focus {
-    border-color: #cbd5df;
-    background: #f4f7f9;
-    color: var(--dbit-navy, #07294d);
+    border-color: #bcb2ca;
+    background: #f8f7f5;
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-icon-btn-danger {
@@ -320,17 +320,17 @@
     justify-content: center;
     width: 32px;
     height: 32px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-size: 12px;
     text-decoration: none;
 }
 
 .dbit-icon-link:hover,
 .dbit-icon-link:focus {
-    border-color: var(--dbit-navy, #07294d);
-    background: #edf2f7;
+    border-color: var(--dbit-navy, #26005c);
+    background: #f1edf6;
 }
 
 /* Chips */
@@ -339,9 +339,9 @@
     align-items: center;
     gap: 4px;
     padding: 4px 8px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 99px;
-    background: #f5f5f5;
+    background: #f8f7f5;
     color: #555;
     font-size: 0.64rem;
     font-weight: 750;
@@ -352,21 +352,21 @@
 }
 
 .dbit-chip-navy {
-    border-color: var(--dbit-navy, #07294d);
-    background: var(--dbit-navy, #07294d);
+    border-color: var(--dbit-navy, #26005c);
+    background: var(--dbit-navy, #26005c);
     color: #fff;
 }
 
 .dbit-chip-role {
-    border-color: #d3e0ec;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    border-color: #ded9e5;
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-chip-verified {
     border-color: #bfe3cf;
-    background: #eaf7f0;
-    color: #1b7f4d;
+    background: #edf7f2;
+    color: #16845b;
 }
 
 .dbit-chip-danger {
@@ -378,7 +378,7 @@
 .dbit-label {
     display: block;
     margin-bottom: 2px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -389,7 +389,7 @@
 .dbit-alert {
     margin-bottom: 16px;
     padding: 12px 15px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
     background: #fff;
     font-size: 0.84rem;
@@ -427,14 +427,14 @@
     height: 58px;
     margin-bottom: 14px;
     border-radius: 50%;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 22px;
 }
 
 .dbit-empty-state h2 {
     margin: 0 0 6px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.15rem;
     font-weight: 750;
 }
@@ -442,7 +442,7 @@
 .dbit-empty-state p {
     max-width: 480px;
     margin: 0 0 16px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.86rem;
     line-height: 1.55;
 }
@@ -461,10 +461,10 @@
 .dbit-empty-inline {
     margin: 0 0 12px;
     padding: 13px 15px;
-    border: 1px dashed var(--dbit-border, #e2e2e2);
+    border: 1px dashed var(--dbit-border, #ded9e5);
     border-radius: 8px;
-    background: #f9fbfc;
-    color: var(--dbit-muted, #777);
+    background: #faf9f7;
+    color: var(--dbit-muted, #77717e);
     font-size: 0.82rem;
     line-height: 1.5;
 }
@@ -502,17 +502,17 @@
 }
 
 .dbit-field label span[aria-hidden="true"] {
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
 }
 
 .dbit-input {
     width: 100%;
     min-height: 41px;
     padding: 8px 12px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
     background: #ffffff;
-    color: var(--dbit-text, #222);
+    color: var(--dbit-text, #241a35);
     font-family: inherit;
     font-size: 0.85rem;
     line-height: 1.4;
@@ -524,9 +524,9 @@ textarea.dbit-input {
 }
 
 .dbit-input:focus {
-    border-color: var(--dbit-navy, #07294d);
+    border-color: var(--dbit-navy, #26005c);
     outline: none;
-    box-shadow: 0 0 0 3px rgba(7, 41, 77, 0.12);
+    box-shadow: 0 0 0 3px rgba(38, 0, 92, 0.12);
 }
 
 .dbit-input::placeholder {
@@ -547,7 +547,7 @@ textarea.dbit-input {
 .dbit-check input {
     width: 16px;
     height: 16px;
-    accent-color: var(--dbit-navy, #07294d);
+    accent-color: var(--dbit-navy, #26005c);
 }
 
 .dbit-field-error {
@@ -566,12 +566,12 @@ textarea.dbit-input {
 .dbit-subsection {
     margin-top: 20px;
     padding-top: 18px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-subsection h3 {
     margin: 0 0 12px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.92rem;
     font-weight: 700;
 }
@@ -603,10 +603,10 @@ textarea.dbit-input {
     min-width: 36px;
     height: 36px;
     padding: 0 11px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
     background: #fff;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-size: 0.78rem;
     font-weight: 650;
     text-decoration: none;
@@ -614,13 +614,13 @@ textarea.dbit-input {
 
 .dbit-pagination a:hover,
 .dbit-pagination a:focus {
-    border-color: var(--dbit-navy, #07294d);
-    background: #edf2f7;
+    border-color: var(--dbit-navy, #26005c);
+    background: #f1edf6;
 }
 
 .dbit-pagination .active a {
-    border-color: var(--dbit-navy, #07294d);
-    background: var(--dbit-navy, #07294d);
+    border-color: var(--dbit-navy, #26005c);
+    background: var(--dbit-navy, #26005c);
     color: #fff !important;
 }
 
@@ -663,7 +663,7 @@ textarea.dbit-input {
 .dbit-profile-cover {
     position: relative;
     height: 90px;
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
     overflow: hidden;
 }
 
@@ -674,7 +674,7 @@ textarea.dbit-input {
     right: 0;
     width: 6px;
     height: 100%;
-    background: var(--dbit-accent, #bf1212);
+    background: var(--dbit-accent, #26005c);
 }
 
 .dbit-profile-cover-mark {
@@ -710,14 +710,14 @@ textarea.dbit-input {
     max-width: none !important;
     border: 4px solid #fff !important;
     border-radius: 50% !important;
-    background: #edf2f7;
-    box-shadow: 0 4px 14px rgba(7, 41, 77, 0.16);
+    background: #f1edf6;
+    box-shadow: 0 4px 14px rgba(38, 0, 92, 0.16);
     object-fit: cover;
 }
 
 .dbit-profile-name {
     margin: 0 0 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.2rem;
     font-weight: 800;
     line-height: 1.25;
@@ -726,7 +726,7 @@ textarea.dbit-input {
 
 .dbit-profile-handle {
     margin: 0 0 8px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.76rem;
 }
 
@@ -765,7 +765,7 @@ textarea.dbit-input {
 .dbit-profile-details i {
     flex: 0 0 16px;
     margin-top: 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.82rem;
     text-align: center;
 }
@@ -773,9 +773,9 @@ textarea.dbit-input {
 .dbit-profile-progress {
     margin-bottom: 16px;
     padding: 10px 12px;
-    border: 1px solid #e0e8f0;
+    border: 1px solid #ded9e5;
     border-radius: 9px;
-    background: #f5f8fa;
+    background: #f8f7f5;
 }
 
 .dbit-progress-head {
@@ -789,7 +789,7 @@ textarea.dbit-input {
 }
 
 .dbit-progress-head strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-weight: 800;
 }
 
@@ -797,14 +797,14 @@ textarea.dbit-input {
     height: 6px;
     overflow: hidden;
     border-radius: 99px;
-    background: #dfe5f0;
+    background: #ded9e5;
 }
 
 .dbit-progress-track span {
     display: block;
     height: 100%;
     border-radius: inherit;
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
 }
 
 .dbit-profile-actions {
@@ -834,9 +834,9 @@ textarea.dbit-input {
 .dbit-dropdown-menu {
     width: 100%;
     padding: 5px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
-    box-shadow: 0 12px 30px rgba(7, 41, 77, 0.16);
+    box-shadow: 0 12px 30px rgba(38, 0, 92, 0.16);
 }
 
 .dbit-dropdown-menu .dropdown-item {
@@ -845,19 +845,19 @@ textarea.dbit-input {
     gap: 8px;
     padding: 8px 10px;
     border-radius: 6px;
-    color: #222;
+    color: #241a35;
     font-size: 0.8rem;
 }
 
 .dbit-dropdown-menu .dropdown-item:hover,
 .dbit-dropdown-menu .dropdown-item:focus {
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-dropdown-menu .dropdown-item i {
     width: 15px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     text-align: center;
 }
 
@@ -866,9 +866,9 @@ textarea.dbit-input {
     grid-template-columns: repeat(3, 1fr);
     gap: 1px;
     overflow: hidden;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
-    background: var(--dbit-border, #e2e2e2);
+    background: var(--dbit-border, #ded9e5);
 }
 
 .dbit-profile-stats a {
@@ -878,18 +878,18 @@ textarea.dbit-input {
     gap: 1px;
     padding: 9px 4px;
     background: #fff;
-    color: var(--dbit-muted, #777) !important;
+    color: var(--dbit-muted, #77717e) !important;
     text-align: center;
     text-decoration: none;
 }
 
 .dbit-profile-stats a:hover,
 .dbit-profile-stats a:focus {
-    background: #f5f8fa;
+    background: #f8f7f5;
 }
 
 .dbit-profile-stats strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1rem;
     font-weight: 800;
     line-height: 1.1;
@@ -925,13 +925,13 @@ textarea.dbit-input {
     gap: 10px;
     padding: 8px;
     border-radius: 8px;
-    color: #222 !important;
+    color: #241a35 !important;
     text-decoration: none;
 }
 
 .dbit-quicklinks a:hover,
 .dbit-quicklinks a:focus {
-    background: #f1f5f9;
+    background: #f8f7f5;
 }
 
 .dbit-quicklink-icon {
@@ -942,8 +942,8 @@ textarea.dbit-input {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 12px;
 }
 
@@ -956,18 +956,18 @@ textarea.dbit-input {
 }
 
 .dbit-quicklink-copy strong {
-    color: #222;
+    color: #241a35;
     font-size: 0.8rem;
     font-weight: 650;
 }
 
 .dbit-quicklink-copy small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.69rem;
 }
 
 .dbit-quicklink-arrow {
-    color: #b0b6c2;
+    color: #bcb2ca;
     font-size: 14px;
 }
 
@@ -989,10 +989,10 @@ textarea.dbit-input {
     align-items: center;
     justify-content: center;
     height: 36px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
     background: #fff;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-size: 14px;
     cursor: pointer;
     text-decoration: none;
@@ -1000,8 +1000,8 @@ textarea.dbit-input {
 
 .dbit-share-btn:hover,
 .dbit-share-btn:focus {
-    border-color: var(--dbit-navy, #07294d);
-    background: #edf2f7;
+    border-color: var(--dbit-navy, #26005c);
+    background: #f1edf6;
 }
 
 .dbit-share-whatsapp:hover,
@@ -1034,7 +1034,7 @@ textarea.dbit-input {
 
 .dbit-welcome h2 {
     margin: 0 0 5px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: -0.015em;
@@ -1044,7 +1044,7 @@ textarea.dbit-input {
 .dbit-welcome p {
     max-width: 640px;
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.86rem;
     line-height: 1.55;
 }
@@ -1068,10 +1068,10 @@ textarea.dbit-input {
     align-items: center;
     gap: 6px;
     padding: 4px 9px;
-    border: 1px solid #cfe6da;
+    border: 1px solid #c7e3d5;
     border-radius: 99px;
-    background: #f0faf4;
-    color: #1b7f4d;
+    background: #edf7f2;
+    color: #16845b;
     font-size: 0.68rem;
     font-weight: 700;
     white-space: nowrap;
@@ -1081,7 +1081,7 @@ textarea.dbit-input {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: #1b7f4d;
+    background: #16845b;
 }
 
 .dbit-composer-body {
@@ -1102,7 +1102,7 @@ textarea.dbit-input {
 .alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror,
 .alumni-module .dbit-composer-body .contentForm-input {
     min-height: 84px;
-    border: 1px solid var(--dbit-border, #e2e2e2) !important;
+    border: 1px solid var(--dbit-border, #ded9e5) !important;
     border-radius: 0 0 8px 8px !important;
     outline: none !important;
     box-shadow: none !important;
@@ -1116,9 +1116,9 @@ textarea.dbit-input {
 .alumni-module .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror.ProseMirror-focused,
 .alumni-module .dbit-composer-body .contentForm-input:focus,
 .alumni-module .dbit-composer-body .contentForm-input:focus-visible {
-    border-color: var(--dbit-navy, #07294d) !important;
+    border-color: var(--dbit-navy, #26005c) !important;
     outline: none !important;
-    box-shadow: 0 0 0 3px rgba(7, 41, 77, 0.12) !important;
+    box-shadow: 0 0 0 3px rgba(38, 0, 92, 0.12) !important;
 }
 
 .dbit-section-head {
@@ -1131,7 +1131,7 @@ textarea.dbit-input {
 
 .dbit-section-head h2 {
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.15rem;
     font-weight: 800;
 }
@@ -1149,23 +1149,23 @@ textarea.dbit-input {
     gap: 12px;
     min-height: 168px;
     padding: 17px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 12px;
     background: #fff;
-    color: #222;
+    color: #241a35;
     font-family: inherit;
     text-align: left;
     text-decoration: none !important;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
     cursor: pointer;
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-action-card:hover,
 .dbit-action-card:focus {
-    border-color: var(--dbit-navy, #07294d);
-    color: #222;
-    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
+    border-color: var(--dbit-navy, #26005c);
+    color: #241a35;
+    box-shadow: 0 8px 22px rgba(38, 0, 92, 0.1);
     transform: translateY(-1px);
 }
 
@@ -1176,14 +1176,14 @@ textarea.dbit-input {
     width: 42px;
     height: 42px;
     border-radius: 10px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 17px;
 }
 
 .dbit-action-icon-accent {
-    background: #fdefef;
-    color: var(--dbit-accent, #bf1212);
+    background: #f1edf6;
+    color: var(--dbit-accent, #26005c);
 }
 
 .dbit-action-copy {
@@ -1194,14 +1194,14 @@ textarea.dbit-input {
 }
 
 .dbit-action-copy strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.9rem;
     font-weight: 750;
     line-height: 1.3;
 }
 
 .dbit-action-copy span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.76rem;
     line-height: 1.5;
 }
@@ -1210,7 +1210,7 @@ textarea.dbit-input {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 0.72rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -1234,7 +1234,7 @@ textarea.dbit-input {
 
 .dbit-stream .wall-entry,
 .dbit-stream .panel {
-    border-color: var(--dbit-border, #e2e2e2) !important;
+    border-color: var(--dbit-border, #ded9e5) !important;
     border-radius: 10px !important;
     box-shadow: none !important;
 }
@@ -1250,10 +1250,10 @@ textarea.dbit-input {
 .dbit-stream .placeholder-empty-stream {
     margin: 0;
     padding: 26px 18px;
-    border: 1px dashed var(--dbit-border, #e2e2e2);
+    border: 1px dashed var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
-    color: var(--dbit-muted, #777);
+    background: #faf9f7;
+    color: var(--dbit-muted, #77717e);
     text-align: center;
 }
 
@@ -1268,20 +1268,20 @@ textarea.dbit-input {
     flex-direction: column;
     gap: 2px;
     padding: 12px 14px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .dbit-kpi strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.3rem;
     font-weight: 800;
     line-height: 1.15;
 }
 
 .dbit-kpi span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
     line-height: 1.35;
 }
@@ -1294,11 +1294,11 @@ textarea.dbit-input {
     flex-wrap: wrap;
     margin-top: 16px;
     padding-top: 14px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-core-admin > span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.76rem;
     font-weight: 650;
 }
@@ -1323,9 +1323,9 @@ textarea.dbit-input {
     align-items: center;
     gap: 11px;
     padding: 11px 12px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .dbit-role-list li > i {
@@ -1336,8 +1336,8 @@ textarea.dbit-input {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 12px;
 }
 
@@ -1350,12 +1350,12 @@ textarea.dbit-input {
 }
 
 .dbit-role-list strong {
-    color: #222;
+    color: #241a35;
     font-size: 0.82rem;
 }
 
 .dbit-role-list small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
 }
 
@@ -1368,12 +1368,12 @@ textarea.dbit-input {
 .dbit-modal .modal-header {
     align-items: flex-start;
     padding: 20px 22px 14px;
-    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+    border-bottom: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-modal .modal-title {
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.2rem;
     font-weight: 800;
 }
@@ -1385,8 +1385,8 @@ textarea.dbit-input {
 .dbit-modal .modal-footer {
     gap: 8px;
     padding: 14px 22px 18px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
-    background: #f9fbfc;
+    border-top: 1px solid var(--dbit-border, #ded9e5);
+    background: #faf9f7;
 }
 
 .dbit-modal .modal-footer .dbit-btn {
@@ -1409,7 +1409,7 @@ textarea.dbit-input {
 
 .dbit-directory-header h1 {
     margin: 0 0 4px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.65rem;
     font-weight: 800;
     line-height: 1.2;
@@ -1417,12 +1417,12 @@ textarea.dbit-input {
 
 .dbit-directory-header p {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.84rem;
 }
 
 .dbit-directory-header p strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.95rem;
 }
 
@@ -1437,7 +1437,7 @@ textarea.dbit-input {
     display: flex;
     align-items: center;
     width: 100%;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
     background: #fff;
     overflow: hidden;
@@ -1446,7 +1446,7 @@ textarea.dbit-input {
 .dbit-search-wrap > i {
     position: absolute;
     left: 13px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 13px;
     pointer-events: none;
 }
@@ -1458,7 +1458,7 @@ textarea.dbit-input {
     padding: 0 12px 0 36px;
     border: 0;
     background: transparent;
-    color: #222;
+    color: #241a35;
     font-family: inherit;
     font-size: 0.84rem;
     outline: none;
@@ -1471,8 +1471,8 @@ textarea.dbit-input {
 }
 
 .dbit-search-wrap:focus-within {
-    border-color: var(--dbit-navy, #07294d);
-    box-shadow: 0 0 0 3px rgba(7, 41, 77, 0.12);
+    border-color: var(--dbit-navy, #26005c);
+    box-shadow: 0 0 0 3px rgba(38, 0, 92, 0.12);
 }
 
 .dbit-directory-layout {
@@ -1496,7 +1496,7 @@ textarea.dbit-input {
     gap: 10px;
     margin-bottom: 14px;
     padding-bottom: 11px;
-    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+    border-bottom: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-filter-head h2 {
@@ -1504,18 +1504,18 @@ textarea.dbit-input {
     align-items: center;
     gap: 7px;
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.95rem;
     font-weight: 750;
 }
 
 .dbit-filter-head h2 i {
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 12px;
 }
 
 .dbit-clear-link {
-    color: var(--dbit-accent, #bf1212) !important;
+    color: var(--dbit-accent, #26005c) !important;
     font-size: 0.74rem;
     font-weight: 700;
     text-decoration: none;
@@ -1545,7 +1545,7 @@ textarea.dbit-input {
     gap: 7px;
     margin-top: 15px;
     padding-top: 13px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-filter-actions .dbit-btn {
@@ -1572,16 +1572,16 @@ textarea.dbit-input {
     flex-direction: column;
     min-width: 0;
     overflow: hidden;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-alumni-card:hover {
     border-color: #c3d3e1;
-    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
+    box-shadow: 0 8px 22px rgba(38, 0, 92, 0.1);
     transform: translateY(-2px);
 }
 
@@ -1590,8 +1590,8 @@ textarea.dbit-input {
     align-items: center;
     justify-content: center;
     height: 126px;
-    background: #edf2f7;
-    border-bottom: 1px solid #dfe7ef;
+    background: #f1edf6;
+    border-bottom: 1px solid #ded9e5;
     text-decoration: none;
 }
 
@@ -1607,8 +1607,8 @@ textarea.dbit-input {
     max-width: none !important;
     border: 3px solid #fff !important;
     border-radius: 50% !important;
-    background: #dde6ef;
-    box-shadow: 0 3px 10px rgba(7, 41, 77, 0.14);
+    background: #ded9e5;
+    box-shadow: 0 3px 10px rgba(38, 0, 92, 0.14);
     object-fit: cover;
 }
 
@@ -1628,7 +1628,7 @@ textarea.dbit-input {
 
 .dbit-alumni-name {
     margin: 0 0 3px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.98rem;
     font-weight: 750;
     line-height: 1.3;
@@ -1636,13 +1636,13 @@ textarea.dbit-input {
 }
 
 .dbit-alumni-name a {
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     text-decoration: none;
 }
 
 .dbit-alumni-name a:hover,
 .dbit-alumni-name a:focus {
-    color: var(--dbit-accent, #bf1212) !important;
+    color: var(--dbit-accent, #26005c) !important;
 }
 
 .dbit-alumni-role-line {
@@ -1666,7 +1666,7 @@ textarea.dbit-input {
     display: flex;
     align-items: flex-start;
     gap: 6px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
     line-height: 1.35;
     overflow-wrap: anywhere;
@@ -1675,7 +1675,7 @@ textarea.dbit-input {
 .dbit-alumni-meta i {
     flex: 0 0 13px;
     margin-top: 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.72rem;
     text-align: center;
 }
@@ -1732,7 +1732,7 @@ textarea.dbit-input {
 .dbit-about-block {
     margin-bottom: 14px;
     padding-bottom: 14px;
-    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+    border-bottom: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-about-block p {
@@ -1755,7 +1755,7 @@ textarea.dbit-input {
     grid-template-columns: minmax(90px, 38%) minmax(0, 1fr);
     gap: 10px;
     padding: 8px 0;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid #ece8f2;
 }
 
 .dbit-info-list > div:last-child {
@@ -1765,14 +1765,14 @@ textarea.dbit-input {
 
 .dbit-info-list dt {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
     font-weight: 600;
 }
 
 .dbit-info-list dd {
     margin: 0;
-    color: #222;
+    color: #241a35;
     font-size: 0.8rem;
     font-weight: 550;
     line-height: 1.4;
@@ -1816,7 +1816,7 @@ textarea.dbit-input {
 
 .dbit-network-copy a {
     overflow: hidden;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-size: 0.82rem;
     font-weight: 650;
     text-decoration: none;
@@ -1826,7 +1826,7 @@ textarea.dbit-input {
 
 .dbit-network-copy small {
     overflow: hidden;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -1843,9 +1843,9 @@ textarea.dbit-input {
     align-items: flex-start;
     gap: 11px;
     padding: 12px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .dbit-experience-icon {
@@ -1856,8 +1856,8 @@ textarea.dbit-input {
     width: 34px;
     height: 34px;
     border-radius: 8px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 13px;
 }
 
@@ -1867,7 +1867,7 @@ textarea.dbit-input {
 
 .dbit-experience-item strong {
     display: block;
-    color: #222;
+    color: #241a35;
     font-size: 0.82rem;
     font-weight: 650;
     line-height: 1.4;
@@ -1899,7 +1899,7 @@ textarea.dbit-input {
     bottom: -20px;
     left: 17px;
     width: 1px;
-    background: var(--dbit-border, #e2e2e2);
+    background: var(--dbit-border, #ded9e5);
 }
 
 .dbit-timeline-dot {
@@ -1909,10 +1909,10 @@ textarea.dbit-input {
     justify-content: center;
     width: 34px;
     height: 34px;
-    border: 1px solid #d3e0ec;
+    border: 1px solid #ded9e5;
     border-radius: 9px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 12px;
 }
 
@@ -1940,7 +1940,7 @@ textarea.dbit-input {
 
 .dbit-timeline-org {
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.82rem;
     font-weight: 600;
 }
@@ -1948,10 +1948,10 @@ textarea.dbit-input {
 .dbit-date-pill {
     flex: 0 0 auto;
     padding: 3px 8px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 99px;
     background: #f7f8fa;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.68rem;
     font-weight: 600;
     white-space: nowrap;
@@ -1962,7 +1962,7 @@ textarea.dbit-input {
     flex-wrap: wrap;
     gap: 5px 14px;
     margin: 7px 0 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
 }
 
@@ -2002,14 +2002,14 @@ textarea.dbit-input {
 
 .dbit-edit-profile-summary h2 {
     margin: 12px 0 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.05rem;
     font-weight: 750;
 }
 
 .dbit-edit-profile-summary p {
     margin: 0 0 14px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.78rem;
 }
 
@@ -2019,7 +2019,7 @@ textarea.dbit-input {
     gap: 9px;
     margin: 18px 0 0;
     padding: 14px 0 0;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
     list-style: none;
     text-align: left;
 }
@@ -2038,7 +2038,7 @@ textarea.dbit-input {
 .dbit-edit-tips i {
     flex: 0 0 13px;
     margin-top: 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 11px;
 }
 
@@ -2064,9 +2064,9 @@ textarea.dbit-input {
     justify-content: space-between;
     gap: 12px;
     padding: 10px 12px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
-    background: #f9fbfc;
+    background: #faf9f7;
     list-style: none;
 }
 
@@ -2078,12 +2078,12 @@ textarea.dbit-input {
 }
 
 .dbit-edit-list strong {
-    color: #222;
+    color: #241a35;
     font-size: 0.82rem;
 }
 
 .dbit-edit-list span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
 }
 
@@ -2122,14 +2122,14 @@ textarea.dbit-input {
 
 .dbit-message-person h2 {
     margin: 10px 0 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.05rem;
     font-weight: 750;
 }
 
 .dbit-message-person p {
     margin: 0 0 14px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.78rem;
 }
 
@@ -2158,13 +2158,13 @@ textarea.dbit-input {
     gap: 10px;
     padding: 8px;
     border-radius: 8px;
-    color: #222 !important;
+    color: #241a35 !important;
     text-decoration: none;
 }
 
 .dbit-suggestion-list a:hover,
 .dbit-suggestion-list a:focus {
-    background: #f1f5f9;
+    background: #f8f7f5;
 }
 
 .dbit-suggestion-list img {
@@ -2182,19 +2182,19 @@ textarea.dbit-input {
 
 .dbit-suggestion-list strong {
     overflow: hidden;
-    color: #222;
+    color: #241a35;
     font-size: 0.8rem;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
 
 .dbit-suggestion-list small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.7rem;
 }
 
 .dbit-suggestion-list .fa-angle-right {
-    color: #b0b6c2;
+    color: #bcb2ca;
     font-size: 14px;
 }
 
@@ -2211,7 +2211,7 @@ textarea.dbit-input {
 
 .dbit-conversation-item {
     margin: 0;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid #ece8f2;
     list-style: none;
 }
 
@@ -2225,13 +2225,13 @@ textarea.dbit-input {
     gap: 12px;
     padding: 12px 8px;
     border-radius: 8px;
-    color: #222 !important;
+    color: #241a35 !important;
     text-decoration: none;
 }
 
 .dbit-conversation-item > a:hover,
 .dbit-conversation-item > a:focus {
-    background: #f4f7f9;
+    background: #f8f7f5;
 }
 
 .dbit-conversation-avatar {
@@ -2260,7 +2260,7 @@ textarea.dbit-input {
 
 .dbit-conversation-top strong {
     overflow: hidden;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.85rem;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -2268,13 +2268,13 @@ textarea.dbit-input {
 
 .dbit-conversation-top time {
     flex: 0 0 auto;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.68rem;
 }
 
 .dbit-conversation-preview {
     overflow: hidden;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.77rem;
     line-height: 1.4;
     text-overflow: ellipsis;
@@ -2295,7 +2295,7 @@ textarea.dbit-input {
     height: 21px;
     padding: 0 6px;
     border-radius: 99px;
-    background: var(--dbit-accent, #bf1212);
+    background: var(--dbit-accent, #26005c);
     color: #fff;
     font-size: 0.66rem;
     font-weight: 800;
@@ -2320,8 +2320,8 @@ textarea.dbit-input {
     justify-content: space-between;
     gap: 12px;
     padding: 15px 20px;
-    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
-    background: #f9fbfc;
+    border-bottom: 1px solid var(--dbit-border, #ded9e5);
+    background: #faf9f7;
 }
 
 .dbit-chat-head > div {
@@ -2331,17 +2331,17 @@ textarea.dbit-input {
 }
 
 .dbit-chat-head strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.9rem;
 }
 
 .dbit-chat-head small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
 }
 
 .dbit-chat-head > i {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 13px;
 }
 
@@ -2354,7 +2354,7 @@ textarea.dbit-input {
     min-height: 260px;
     padding: 18px 20px;
     overflow-y: auto;
-    background: #f8f9fb;
+    background: #faf9f7;
 }
 
 .dbit-chat-empty {
@@ -2364,7 +2364,7 @@ textarea.dbit-input {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     text-align: center;
 }
 
@@ -2390,16 +2390,16 @@ textarea.dbit-input {
 .dbit-chat-bubble {
     max-width: min(78%, 520px);
     padding: 10px 13px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 12px 12px 12px 4px;
     background: #fff;
-    box-shadow: 0 1px 2px rgba(7, 41, 77, 0.04);
+    box-shadow: 0 1px 2px rgba(38, 0, 92, 0.04);
 }
 
 .dbit-chat-row.is-mine .dbit-chat-bubble {
-    border-color: var(--dbit-navy, #07294d);
+    border-color: var(--dbit-navy, #26005c);
     border-radius: 12px 12px 4px 12px;
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
     color: #fff;
 }
 
@@ -2412,7 +2412,7 @@ textarea.dbit-input {
 
 .dbit-chat-bubble time {
     display: block;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.64rem;
     text-align: right;
 }
@@ -2427,7 +2427,7 @@ textarea.dbit-input {
     gap: 10px;
     margin: 0;
     padding: 14px 16px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
     background: #fff;
 }
 
@@ -2452,7 +2452,7 @@ textarea.dbit-input {
     margin-bottom: 22px;
     padding: 34px 36px;
     border-radius: 14px;
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
     color: #fff;
 }
 
@@ -2478,7 +2478,7 @@ textarea.dbit-input {
 }
 
 .dbit-static-hero .dbit-eyebrow {
-    color: #f29a9a;
+    color: #d9bc85;
 }
 
 .dbit-static-hero h1 {
@@ -2514,7 +2514,7 @@ textarea.dbit-input {
 .dbit-static-side .dbit-card-head {
     margin-bottom: 10px;
     padding-bottom: 10px;
-    border-bottom: 1px solid var(--dbit-border, #e2e2e2);
+    border-bottom: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-side-nav {
@@ -2537,25 +2537,25 @@ textarea.dbit-input {
 
 .dbit-side-nav a i {
     width: 15px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 12px;
     text-align: center;
 }
 
 .dbit-side-nav a:hover,
 .dbit-side-nav a:focus {
-    background: #f1f5f9;
-    color: var(--dbit-navy, #07294d) !important;
+    background: #f8f7f5;
+    color: var(--dbit-navy, #26005c) !important;
 }
 
 .dbit-side-nav a.is-active {
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d) !important;
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c) !important;
     font-weight: 700;
 }
 
 .dbit-side-nav a.is-active i {
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
 }
 
 .dbit-static-content {
@@ -2571,7 +2571,7 @@ textarea.dbit-input {
 
 .dbit-prose h2 {
     margin: 0 0 12px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.35rem;
     font-weight: 800;
     line-height: 1.3;
@@ -2579,7 +2579,7 @@ textarea.dbit-input {
 
 .dbit-prose h3 {
     margin: 20px 0 8px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1rem;
     font-weight: 750;
 }
@@ -2618,7 +2618,7 @@ textarea.dbit-input {
 .dbit-check-list i {
     flex: 0 0 14px;
     margin-top: 4px;
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 11px;
 }
 
@@ -2635,9 +2635,9 @@ textarea.dbit-input {
 
 .dbit-feature-grid > div {
     padding: 16px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .dbit-feature-grid i {
@@ -2648,8 +2648,8 @@ textarea.dbit-input {
     height: 36px;
     margin-bottom: 10px;
     border-radius: 9px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 14px;
 }
 
@@ -2660,7 +2660,7 @@ textarea.dbit-input {
 
 .dbit-feature-grid p {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.78rem;
     line-height: 1.55;
 }
@@ -2669,22 +2669,22 @@ textarea.dbit-input {
     position: relative;
     margin-top: 20px;
     padding: 18px 20px 18px 46px;
-    border-left: 3px solid var(--dbit-accent, #bf1212);
+    border-left: 3px solid var(--dbit-accent, #26005c);
     border-radius: 0 9px 9px 0;
-    background: #f7f9fc;
+    background: #faf9f7;
 }
 
 .dbit-quote-card > i {
     position: absolute;
     top: 18px;
     left: 18px;
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 18px;
 }
 
 .dbit-quote-card p {
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.9rem;
     font-style: italic;
     line-height: 1.65;
@@ -2692,7 +2692,7 @@ textarea.dbit-input {
 
 .dbit-signoff {
     margin-top: 18px !important;
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
 }
 
 .dbit-team-grid {
@@ -2708,9 +2708,9 @@ textarea.dbit-input {
     align-items: center;
     gap: 3px;
     padding: 18px 12px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
+    background: #faf9f7;
     text-align: center;
 }
 
@@ -2721,18 +2721,18 @@ textarea.dbit-input {
 }
 
 .dbit-team-card strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.86rem;
 }
 
 .dbit-team-card small {
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 0.68rem;
     font-weight: 650;
 }
 
 .dbit-team-card span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
 }
 
@@ -2748,9 +2748,9 @@ textarea.dbit-input {
     align-items: flex-start;
     gap: 12px;
     padding: 15px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .dbit-help-item > span {
@@ -2761,8 +2761,8 @@ textarea.dbit-input {
     width: 36px;
     height: 36px;
     border-radius: 9px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 14px;
 }
 
@@ -2773,7 +2773,7 @@ textarea.dbit-input {
 
 .dbit-help-item p {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.78rem;
     line-height: 1.55;
 }
@@ -2786,7 +2786,7 @@ textarea.dbit-input {
     flex-wrap: wrap;
     margin-top: 22px;
     padding-top: 18px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
 }
 
 .dbit-prose-cta p {
@@ -2801,9 +2801,9 @@ textarea.dbit-input {
 }
 
 .dbit-faq-item {
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 9px;
-    background: #f9fbfc;
+    background: #faf9f7;
     overflow: hidden;
 }
 
@@ -2813,7 +2813,7 @@ textarea.dbit-input {
     justify-content: space-between;
     gap: 12px;
     padding: 13px 15px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.86rem;
     font-weight: 650;
     list-style: none;
@@ -2826,13 +2826,13 @@ textarea.dbit-input {
 
 .dbit-faq-item summary i {
     flex: 0 0 auto;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 13px;
     transition: transform 0.15s ease;
 }
 
 .dbit-faq-item[open] summary {
-    background: #edf2f7;
+    background: #f1edf6;
 }
 
 .dbit-faq-item[open] summary i {
@@ -2842,7 +2842,7 @@ textarea.dbit-input {
 .dbit-faq-item p {
     margin: 0;
     padding: 13px 15px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
     color: #444;
     font-size: 0.84rem;
     line-height: 1.65;
@@ -2860,19 +2860,19 @@ textarea.dbit-input {
     flex-direction: column;
     gap: 3px;
     padding: 16px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .dbit-contact-block i {
     margin-bottom: 6px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 17px;
 }
 
 .dbit-contact-block span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.06em;
@@ -2881,7 +2881,7 @@ textarea.dbit-input {
 
 .dbit-contact-block a,
 .dbit-contact-block strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.86rem;
     font-weight: 650;
     overflow-wrap: anywhere;
@@ -2903,14 +2903,14 @@ textarea.dbit-input {
 
 .dbit-guest-banner h2 {
     margin: 0 0 4px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.1rem;
     font-weight: 750;
 }
 
 .dbit-guest-banner p {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.82rem;
 }
 
@@ -2941,8 +2941,8 @@ textarea.dbit-input {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 15px;
 }
 
@@ -2955,12 +2955,12 @@ textarea.dbit-input {
 }
 
 .dbit-post-card > summary strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.92rem;
 }
 
 .dbit-post-card > summary small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
 }
 
@@ -2969,7 +2969,7 @@ textarea.dbit-input {
     flex: 0 0 auto;
     align-items: center;
     gap: 5px;
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 0.76rem;
     font-weight: 750;
     white-space: nowrap;
@@ -2985,8 +2985,8 @@ textarea.dbit-input {
 
 .dbit-post-form-wrap {
     padding: 20px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
-    background: #f9fbfc;
+    border-top: 1px solid var(--dbit-border, #ded9e5);
+    background: #faf9f7;
 }
 
 .dbit-listing-grid {
@@ -3016,8 +3016,8 @@ textarea.dbit-input {
     gap: 5px;
     padding: 4px 8px;
     border-radius: 99px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 0.66rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -3025,13 +3025,13 @@ textarea.dbit-input {
 }
 
 .dbit-listing-top time {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.7rem;
 }
 
 .dbit-listing-card h2 {
     margin: 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.08rem;
     font-weight: 750;
     line-height: 1.35;
@@ -3044,14 +3044,14 @@ textarea.dbit-input {
     flex-wrap: wrap;
     gap: 5px 14px;
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.77rem;
 }
 
 .dbit-listing-org i,
 .dbit-listing-date i {
     margin-right: 3px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-listing-desc {
@@ -3068,7 +3068,7 @@ textarea.dbit-input {
     gap: 9px;
     margin-top: auto;
     padding-top: 13px;
-    border-top: 1px solid #f0f0f0;
+    border-top: 1px solid #ece8f2;
 }
 
 .dbit-listing-author img {
@@ -3083,14 +3083,14 @@ textarea.dbit-input {
 }
 
 .dbit-listing-author a {
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-size: 0.8rem;
     font-weight: 650;
     text-decoration: none;
 }
 
 .dbit-listing-author small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.68rem;
 }
 
@@ -3123,14 +3123,14 @@ textarea.dbit-input {
 
 .dbit-feed-profile h2 {
     margin: 2px 0;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.05rem;
     font-weight: 750;
 }
 
 .dbit-feed-profile p {
     margin: 0 0 10px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.78rem;
 }
 
@@ -3150,12 +3150,12 @@ textarea.dbit-input {
 }
 
 .dbit-feed-tip h2 i {
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
 }
 
 .dbit-feed-tip p {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.8rem;
     line-height: 1.55;
 }
@@ -3170,16 +3170,16 @@ textarea.dbit-input {
 .dbit-gallery-item {
     margin: 0;
     overflow: hidden;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 11px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
 }
 
 .dbit-gallery-item > a {
     display: block;
     aspect-ratio: 4 / 3;
-    background: #edf2f7;
+    background: #f1edf6;
     overflow: hidden;
 }
 
@@ -3204,20 +3204,20 @@ textarea.dbit-input {
 
 .dbit-gallery-item figcaption strong {
     overflow: hidden;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.8rem;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
 
 .dbit-gallery-item figcaption span {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.69rem;
     line-height: 1.4;
 }
 
 .dbit-gallery-item figcaption a {
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     font-weight: 600;
 }
 
@@ -3233,16 +3233,16 @@ textarea.dbit-input {
     align-items: center;
     gap: 12px;
     padding: 16px;
-    color: #222 !important;
+    color: #241a35 !important;
     text-decoration: none;
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-chapter-card:hover,
 .dbit-chapter-card:focus {
-    border-color: var(--dbit-navy, #07294d);
-    color: #222 !important;
-    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
+    border-color: var(--dbit-navy, #26005c);
+    color: #241a35 !important;
+    box-shadow: 0 8px 22px rgba(38, 0, 92, 0.1);
     transform: translateY(-1px);
 }
 
@@ -3254,8 +3254,8 @@ textarea.dbit-input {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 15px;
 }
 
@@ -3269,14 +3269,14 @@ textarea.dbit-input {
 
 .dbit-chapter-copy strong {
     overflow: hidden;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.88rem;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
 
 .dbit-chapter-copy small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.7rem;
 }
 
@@ -3289,13 +3289,13 @@ textarea.dbit-input {
 }
 
 .dbit-chapter-count strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1rem;
     font-weight: 800;
 }
 
 .dbit-chapter-count small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.64rem;
 }
 
@@ -3312,22 +3312,22 @@ textarea.dbit-input {
     align-items: flex-start;
     gap: 3px;
     padding: 20px;
-    color: #222 !important;
+    color: #241a35 !important;
     text-decoration: none;
-    border-top: 3px solid var(--dbit-navy, #07294d);
+    border-top: 3px solid var(--dbit-navy, #26005c);
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-year-card:hover,
 .dbit-year-card:focus {
-    border-top-color: var(--dbit-accent, #bf1212);
-    color: #222 !important;
-    box-shadow: 0 8px 22px rgba(7, 41, 77, 0.1);
+    border-top-color: var(--dbit-accent, #26005c);
+    color: #241a35 !important;
+    box-shadow: 0 8px 22px rgba(38, 0, 92, 0.1);
     transform: translateY(-1px);
 }
 
 .dbit-year-number {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.7rem;
     font-weight: 800;
     letter-spacing: -0.02em;
@@ -3335,7 +3335,7 @@ textarea.dbit-input {
 }
 
 .dbit-year-label {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
     font-weight: 600;
 }
@@ -3347,7 +3347,7 @@ textarea.dbit-input {
 }
 
 .dbit-year-count strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
 }
 
 .dbit-year-link {
@@ -3355,7 +3355,7 @@ textarea.dbit-input {
     align-items: center;
     gap: 5px;
     margin-top: 8px;
-    color: var(--dbit-accent, #bf1212);
+    color: var(--dbit-accent, #26005c);
     font-size: 0.72rem;
     font-weight: 750;
     text-transform: uppercase;
@@ -3381,14 +3381,14 @@ textarea.dbit-input {
     height: 46px;
     margin-bottom: 14px;
     border-radius: 11px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 18px;
 }
 
 .dbit-invite-panel h2 {
     margin: 0 0 8px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.3rem;
     font-weight: 800;
 }
@@ -3396,7 +3396,7 @@ textarea.dbit-input {
 .dbit-invite-panel > p {
     max-width: 580px;
     margin: 0 0 18px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.86rem;
     line-height: 1.6;
 }
@@ -3412,9 +3412,9 @@ textarea.dbit-input {
     min-width: 0;
     height: 42px;
     padding: 0 12px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 8px;
-    background: #f9fbfc;
+    background: #faf9f7;
     color: #333;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.76rem;
@@ -3428,7 +3428,7 @@ textarea.dbit-input {
 
 .dbit-invite-ideas h2 {
     margin: 0 0 14px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -3436,13 +3436,13 @@ textarea.dbit-input {
 .dbit-invite-sender {
     margin: 18px 0 0;
     padding-top: 14px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
-    color: var(--dbit-muted, #777);
+    border-top: 1px solid var(--dbit-border, #ded9e5);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.78rem;
 }
 
 .dbit-invite-sender strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
 }
 
 /* Birthdays */
@@ -3461,8 +3461,8 @@ textarea.dbit-input {
 }
 
 .dbit-birthday-card.is-today {
-    border-color: var(--dbit-accent, #bf1212);
-    box-shadow: 0 6px 20px rgba(191, 18, 18, 0.1);
+    border-color: var(--dbit-accent, #26005c);
+    box-shadow: 0 6px 20px rgba(38, 0, 92, 0.1);
 }
 
 .dbit-birthday-date {
@@ -3474,13 +3474,13 @@ textarea.dbit-input {
     width: 58px;
     height: 66px;
     border-radius: 10px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     line-height: 1.05;
 }
 
 .dbit-birthday-card.is-today .dbit-birthday-date {
-    background: var(--dbit-accent, #bf1212);
+    background: var(--dbit-accent, #26005c);
     color: #fff;
 }
 
@@ -3527,7 +3527,7 @@ textarea.dbit-input {
 .dbit-birthday-body h2 {
     margin: 0;
     overflow: hidden;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.92rem;
     font-weight: 750;
     text-overflow: ellipsis;
@@ -3535,19 +3535,19 @@ textarea.dbit-input {
 }
 
 .dbit-birthday-body h2 a {
-    color: var(--dbit-navy, #07294d) !important;
+    color: var(--dbit-navy, #26005c) !important;
     text-decoration: none;
 }
 
 .dbit-birthday-body h2 small {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.7rem;
     font-weight: 500;
 }
 
 .dbit-birthday-body p {
     margin: 1px 0 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
 }
 
@@ -3557,7 +3557,7 @@ textarea.dbit-input {
     flex-wrap: wrap;
     gap: 7px;
     padding-top: 11px;
-    border-top: 1px solid #f0f0f0;
+    border-top: 1px solid #ece8f2;
 }
 
 /* Digital ID */
@@ -3570,10 +3570,10 @@ textarea.dbit-input {
 
 .dbit-id-card {
     overflow: hidden;
-    border: 1px solid #cbd5df;
+    border: 1px solid #bcb2ca;
     border-radius: 16px;
     background: #fff;
-    box-shadow: 0 14px 36px rgba(7, 41, 77, 0.14);
+    box-shadow: 0 14px 36px rgba(38, 0, 92, 0.14);
 }
 
 .dbit-id-head {
@@ -3581,7 +3581,7 @@ textarea.dbit-input {
     align-items: center;
     gap: 11px;
     padding: 16px 20px;
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
     color: #fff;
 }
 
@@ -3593,7 +3593,7 @@ textarea.dbit-input {
     width: 38px;
     height: 38px;
     border-radius: 9px;
-    background: var(--dbit-accent, #bf1212);
+    background: var(--dbit-accent, #26005c);
     color: #fff;
     font-size: 17px;
 }
@@ -3644,7 +3644,7 @@ textarea.dbit-input {
 .dbit-id-photo img {
     width: 112px !important;
     height: 112px !important;
-    border: 4px solid #edf2f7 !important;
+    border: 4px solid #f1edf6 !important;
     border-radius: 12px !important;
     object-fit: cover;
 }
@@ -3659,8 +3659,8 @@ textarea.dbit-input {
     margin-bottom: 6px;
     padding: 3px 8px;
     border-radius: 99px;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
     font-size: 0.62rem;
     font-weight: 800;
     letter-spacing: 0.06em;
@@ -3669,7 +3669,7 @@ textarea.dbit-input {
 
 .dbit-id-info h2 {
     margin: 0 0 2px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.35rem;
     font-weight: 800;
     line-height: 1.2;
@@ -3678,7 +3678,7 @@ textarea.dbit-input {
 
 .dbit-id-handle {
     margin: 0 0 12px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.76rem;
 }
 
@@ -3695,7 +3695,7 @@ textarea.dbit-input {
 
 .dbit-id-info dt {
     margin: 0;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.62rem;
     font-weight: 700;
     letter-spacing: 0.06em;
@@ -3704,7 +3704,7 @@ textarea.dbit-input {
 
 .dbit-id-info dd {
     margin: 1px 0 0;
-    color: #222;
+    color: #241a35;
     font-size: 0.78rem;
     font-weight: 600;
     line-height: 1.35;
@@ -3718,8 +3718,8 @@ textarea.dbit-input {
     gap: 12px;
     flex-wrap: wrap;
     padding: 14px 22px 16px;
-    border-top: 1px solid var(--dbit-border, #e2e2e2);
-    background: #f9fbfc;
+    border-top: 1px solid var(--dbit-border, #ded9e5);
+    background: #faf9f7;
 }
 
 .dbit-id-foot > div:first-child {
@@ -3729,7 +3729,7 @@ textarea.dbit-input {
 }
 
 .dbit-id-foot span:not(.dbit-chip) {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.62rem;
     font-weight: 700;
     letter-spacing: 0.06em;
@@ -3737,7 +3737,7 @@ textarea.dbit-input {
 }
 
 .dbit-id-foot strong {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.84rem;
     letter-spacing: 0.04em;
@@ -3745,13 +3745,13 @@ textarea.dbit-input {
 
 .dbit-id-strip {
     height: 8px;
-    background: var(--dbit-navy, #07294d);
-    border-top: 3px solid var(--dbit-accent, #bf1212);
+    background: var(--dbit-navy, #26005c);
+    border-top: 3px solid var(--dbit-accent, #26005c);
 }
 
 .dbit-id-notes h2 {
     margin: 0 0 12px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.05rem;
     font-weight: 750;
 }
@@ -3767,17 +3767,17 @@ textarea.dbit-input {
 .alumni-panel {
     margin-bottom: 20px;
     padding: 20px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
 }
 
 .alumni-panel-title {
     margin-bottom: 14px;
     padding: 12px 14px;
     border-radius: 9px;
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
     color: #fff;
     font-size: 0.92rem;
     font-weight: 750;
@@ -3786,10 +3786,10 @@ textarea.dbit-input {
 .alumni-admin-nav {
     gap: 3px;
     padding: 10px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 12px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
 }
 
 .alumni-admin-nav .nav-link {
@@ -3807,8 +3807,8 @@ textarea.dbit-input {
 .alumni-admin-nav .nav-link:hover,
 .alumni-admin-nav .nav-link:focus,
 .alumni-admin-nav .nav-link.active {
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d) !important;
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c) !important;
     font-weight: 700;
 }
 
@@ -3824,7 +3824,7 @@ textarea.dbit-input {
 .alumni-page-header h1,
 .alumni-page-header h2 {
     margin: 0 0 5px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.55rem;
     font-weight: 800;
     letter-spacing: -0.015em;
@@ -3833,21 +3833,21 @@ textarea.dbit-input {
 .alumni-page-header p {
     margin: 0;
     max-width: 720px;
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.86rem;
     line-height: 1.55;
 }
 
 .alumni-muted {
-    color: var(--dbit-muted, #777) !important;
+    color: var(--dbit-muted, #77717e) !important;
 }
 
 .alumni-empty {
     padding: 24px 18px;
-    border: 1px dashed var(--dbit-border, #e2e2e2);
+    border: 1px dashed var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
-    color: var(--dbit-muted, #777);
+    background: #faf9f7;
+    color: var(--dbit-muted, #77717e);
     font-size: 0.85rem;
     text-align: center;
 }
@@ -3857,9 +3857,9 @@ textarea.dbit-input {
     align-items: center;
     gap: 4px;
     padding: 3px 8px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 99px;
-    background: #f5f5f5;
+    background: #f8f7f5;
     color: #555;
     font-size: 0.66rem;
     font-weight: 750;
@@ -3870,8 +3870,8 @@ textarea.dbit-input {
 
 .alumni-badge-active {
     border-color: #bfe3cf;
-    background: #eaf7f0;
-    color: #1b7f4d;
+    background: #edf7f2;
+    color: #16845b;
 }
 
 .alumni-badge-inactive {
@@ -3881,17 +3881,17 @@ textarea.dbit-input {
 }
 
 .alumni-badge-role {
-    border-color: #d3e0ec;
-    background: #edf2f7;
-    color: var(--dbit-navy, #07294d);
+    border-color: #ded9e5;
+    background: #f1edf6;
+    color: var(--dbit-navy, #26005c);
 }
 
 .alumni-card {
     padding: 18px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 11px;
     background: #fff;
-    box-shadow: 0 1px 3px rgba(7, 41, 77, 0.05);
+    box-shadow: 0 1px 3px rgba(38, 0, 92, 0.05);
 }
 
 .alumni-card-grid {
@@ -3908,20 +3908,20 @@ textarea.dbit-input {
 
 .alumni-kpi {
     padding: 14px;
-    border: 1px solid var(--dbit-border, #e2e2e2);
+    border: 1px solid var(--dbit-border, #ded9e5);
     border-radius: 10px;
-    background: #f9fbfc;
+    background: #faf9f7;
 }
 
 .alumni-kpi-value {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1.45rem;
     font-weight: 800;
     line-height: 1.15;
 }
 
 .alumni-kpi-label {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.74rem;
 }
 
@@ -3944,14 +3944,14 @@ textarea.dbit-input {
 }
 
 .alumni-meta-label {
-    color: var(--dbit-muted, #777);
+    color: var(--dbit-muted, #77717e);
     font-size: 0.72rem;
     font-weight: 650;
 }
 
 .alumni-club-name {
     margin: 0 0 4px;
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 1rem;
     font-weight: 750;
 }
@@ -4002,11 +4002,11 @@ textarea.dbit-input {
 
 .alumni-module .table > :not(caption) > * > * {
     padding: 9px 10px;
-    border-bottom-color: var(--dbit-border, #e2e2e2);
+    border-bottom-color: var(--dbit-border, #ded9e5);
 }
 
 .alumni-module .table thead th {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.72rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -4015,12 +4015,12 @@ textarea.dbit-input {
 }
 
 .alumni-module .nav-pills .nav-link {
-    color: var(--dbit-navy, #07294d);
+    color: var(--dbit-navy, #26005c);
     font-size: 0.8rem;
 }
 
 .alumni-module .nav-pills .nav-link.active {
-    background: var(--dbit-navy, #07294d);
+    background: var(--dbit-navy, #26005c);
     color: #fff;
 }
 
@@ -4157,7 +4157,7 @@ textarea.dbit-input {
     .dbit-directory-filters > form {
         display: none;
         padding: 4px 18px 18px;
-        border-top: 1px solid var(--dbit-border, #e2e2e2);
+        border-top: 1px solid var(--dbit-border, #ded9e5);
     }
 
     .dbit-directory-filters.is-open > form {
@@ -4456,14 +4456,14 @@ textarea.dbit-input {
     }
 
     .dbit-id-head {
-        background: #07294d !important;
+        background: #26005c !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
 
     .dbit-id-strip {
-        background: #07294d !important;
-        border-top-color: #bf1212 !important;
+        background: #26005c !important;
+        border-top-color: #26005c !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
     }
@@ -4471,32 +4471,32 @@ textarea.dbit-input {
 
 /* --------------------------------------------------------------------------
    Redesigned DBIT Alumni Dashboard
-   Palette: orange #bf1212, white #FFFFFF, bg #F5F5F5,
-   text #252525, secondary #777777, borders #E2E2E2
+   Palette: orange #26005c, white #FFFFFF, bg #f8f7f5,
+   text #241a35, secondary #77717e, borders #ded9e5
    -------------------------------------------------------------------------- */
 
 .dbit-btn-accent {
-    border-color: #bf1212;
-    background: #bf1212;
+    border-color: #26005c;
+    background: #26005c;
 }
 
 .dbit-btn-accent:hover,
 .dbit-btn-accent:focus {
-    border-color: #9c0e0e;
-    background: #9c0e0e;
+    border-color: #19003d;
+    background: #19003d;
 }
 
 .dbit-dashboard-page {
-    --dbit-navy: #bf1212;
-    --dbit-navy-2: #9c0e0e;
-    --dbit-navy-dark: #7a0a0a;
-    --dbit-navy-soft: #fcebeb;
-    --dbit-text: #252525;
-    --dbit-muted: #777777;
-    --dbit-border: #e2e2e2;
-    --dbit-accent: #bf1212;
-    --dbit-accent-dark: #9c0e0e;
-    --dbit-accent-soft: #fcebeb;
+    --dbit-navy: #26005c;
+    --dbit-navy-2: #19003d;
+    --dbit-navy-dark: #19003d;
+    --dbit-navy-soft: #f1edf6;
+    --dbit-text: #241a35;
+    --dbit-muted: #77717e;
+    --dbit-border: #ded9e5;
+    --dbit-accent: #26005c;
+    --dbit-accent-dark: #19003d;
+    --dbit-accent-soft: #f1edf6;
     color: var(--dbit-text);
 }
 
@@ -4522,53 +4522,53 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-card {
-    border: 1px solid #e2e2e2;
+    border: 1px solid #ded9e5;
     border-radius: 12px;
     background: #ffffff;
-    box-shadow: 0 2px 10px rgba(37, 37, 37, 0.05);
+    box-shadow: 0 2px 10px rgba(38, 0, 92, 0.05);
 }
 
 .dbit-dashboard-page .dbit-card-head h2 {
-    color: #252525;
+    color: #241a35;
 }
 
 .dbit-dashboard-page .dbit-card-head p {
-    color: #777777;
+    color: #77717e;
 }
 
 .dbit-dashboard-page .dbit-btn-navy {
-    border-color: #bf1212;
-    background: #bf1212;
+    border-color: #26005c;
+    background: #26005c;
     color: #ffffff !important;
 }
 
 .dbit-dashboard-page .dbit-btn-navy:hover,
 .dbit-dashboard-page .dbit-btn-navy:focus {
-    border-color: #9c0e0e;
-    background: #9c0e0e;
+    border-color: #19003d;
+    background: #19003d;
     color: #ffffff !important;
 }
 
 .dbit-dashboard-page .dbit-btn-outline {
-    border-color: #e4c4c4;
+    border-color: #bcb2ca;
     background: #ffffff;
-    color: #9c0e0e !important;
+    color: #19003d !important;
 }
 
 .dbit-dashboard-page .dbit-btn-outline:hover,
 .dbit-dashboard-page .dbit-btn-outline:focus {
-    border-color: #bf1212;
-    background: #fcebeb;
-    color: #9c0e0e !important;
+    border-color: #26005c;
+    background: #f1edf6;
+    color: #19003d !important;
 }
 
 .dbit-dashboard-page .dbit-link {
-    color: #9c0e0e;
+    color: #19003d;
 }
 
 .dbit-dashboard-page .dbit-link:hover,
 .dbit-dashboard-page .dbit-link:focus {
-    color: #7a0a0a;
+    color: #19003d;
 }
 
 /* Left: profile card */
@@ -4580,7 +4580,7 @@ textarea.dbit-input {
 .dbit-dashboard-page .dbit-profile-cover {
     position: relative;
     height: 96px;
-    background: linear-gradient(135deg, #d14242 0%, #bf1212 48%, #9c0e0e 100%);
+    background: linear-gradient(135deg, #3a1b6e 0%, #26005c 48%, #19003d 100%);
     overflow: hidden;
 }
 
@@ -4614,14 +4614,14 @@ textarea.dbit-input {
     height: 88px !important;
     border: 4px solid #ffffff !important;
     border-radius: 50% !important;
-    background: #f5f5f5;
-    box-shadow: 0 8px 20px rgba(37, 37, 37, 0.16);
+    background: #f8f7f5;
+    box-shadow: 0 8px 20px rgba(38, 0, 92, 0.16);
     object-fit: cover;
 }
 
 .dbit-dashboard-page .dbit-profile-name {
     margin: 0 0 2px;
-    color: #252525;
+    color: #241a35;
     font-size: 1.18rem;
     font-weight: 800;
     line-height: 1.25;
@@ -4629,7 +4629,7 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-profile-handle {
     margin: 0 0 8px;
-    color: #777777;
+    color: #77717e;
     font-size: 0.76rem;
 }
 
@@ -4648,15 +4648,15 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-chip-role {
-    border-color: #f8d2d2;
-    background: #fcebeb;
-    color: #9c0e0e;
+    border-color: #ded9e5;
+    background: #f1edf6;
+    color: #19003d;
 }
 
 .dbit-dashboard-page .dbit-chip-pending {
-    border-color: #f0d7a0;
+    border-color: #e2cda3;
     background: #fff8e8;
-    color: #8a5a00;
+    color: #7a5510;
 }
 
 .dbit-dashboard-page .dbit-profile-details {
@@ -4669,15 +4669,15 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-profile-details i {
-    color: #bf1212;
+    color: #26005c;
 }
 
 .dbit-dashboard-page .dbit-profile-progress {
     margin-bottom: 15px;
     padding: 10px 12px;
-    border: 1px solid #e8d3d3;
+    border: 1px solid #ded9e5;
     border-radius: 9px;
-    background: #fdf7f7;
+    background: #f8f7f5;
 }
 
 .dbit-dashboard-page .dbit-progress-head {
@@ -4688,24 +4688,24 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-progress-head strong {
-    color: #bf1212;
+    color: #26005c;
     font-weight: 800;
 }
 
 .dbit-dashboard-page .dbit-progress-track {
     height: 6px;
     border-radius: 99px;
-    background: #e6d2d2;
+    background: #ded9e5;
 }
 
 .dbit-dashboard-page .dbit-progress-track span {
     border-radius: inherit;
-    background: #bf1212;
+    background: #26005c;
 }
 
 .dbit-dashboard-page .dbit-progress-status {
     margin: 6px 0 0;
-    color: #777777;
+    color: #77717e;
     font-size: 0.69rem;
     font-weight: 600;
 }
@@ -4724,49 +4724,49 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-profile-stats {
-    border-color: #e2e2e2;
+    border-color: #ded9e5;
     border-radius: 9px;
-    background: #e2e2e2;
+    background: #ded9e5;
 }
 
 .dbit-dashboard-page .dbit-profile-stats a:hover,
 .dbit-dashboard-page .dbit-profile-stats a:focus {
-    background: #fdf6f6;
+    background: #f8f5fb;
 }
 
 .dbit-dashboard-page .dbit-profile-stats strong {
-    color: #bf1212;
+    color: #26005c;
 }
 
 .dbit-dashboard-page .dbit-profile-stats span {
-    color: #777777;
+    color: #77717e;
 }
 
 /* Left: quick links */
 .dbit-dashboard-page .dbit-quicklinks a {
-    color: #252525 !important;
+    color: #241a35 !important;
 }
 
 .dbit-dashboard-page .dbit-quicklinks a:hover,
 .dbit-dashboard-page .dbit-quicklinks a:focus {
-    background: #fdf6f6;
+    background: #f8f5fb;
 }
 
 .dbit-dashboard-page .dbit-quicklink-icon {
-    background: #fcebeb;
-    color: #bf1212;
+    background: #f1edf6;
+    color: #26005c;
 }
 
 .dbit-dashboard-page .dbit-quicklink-copy strong {
-    color: #252525;
+    color: #241a35;
 }
 
 .dbit-dashboard-page .dbit-quicklink-copy small {
-    color: #777777;
+    color: #77717e;
 }
 
 .dbit-dashboard-page .dbit-quicklink-arrow {
-    color: #b9b9b9;
+    color: #a7a0b3;
 }
 
 /* Left: social invitation */
@@ -4779,18 +4779,18 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-share-btn {
     height: 38px;
-    border: 1px solid #e2e2e2;
+    border: 1px solid #ded9e5;
     border-radius: 9px;
     background: #ffffff;
-    color: #777777 !important;
+    color: #77717e !important;
     font-size: 15px;
 }
 
 .dbit-dashboard-page .dbit-share-btn:hover,
 .dbit-dashboard-page .dbit-share-btn:focus {
-    border-color: #bf1212;
-    background: #fdf6f6;
-    color: #bf1212 !important;
+    border-color: #26005c;
+    background: #f8f5fb;
+    color: #26005c !important;
 }
 
 .dbit-dashboard-page .dbit-share-facebook:hover,
@@ -4816,9 +4816,9 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-share-x:hover,
 .dbit-dashboard-page .dbit-share-x:focus {
-    border-color: #252525;
+    border-color: #241a35;
     background: #f2f2f2;
-    color: #252525 !important;
+    color: #241a35 !important;
 }
 
 .dbit-dashboard-page .dbit-share-telegram:hover,
@@ -4855,14 +4855,14 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-composer-head h2 {
-    color: #252525;
+    color: #241a35;
     font-size: 1.08rem;
 }
 
 .dbit-dashboard-page .dbit-composer-body .ProseMirror,
 .dbit-dashboard-page .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror,
 .dbit-dashboard-page .dbit-composer-body .contentForm-input {
-    border-color: #e2e2e2 !important;
+    border-color: #ded9e5 !important;
     border-radius: 0 0 8px 8px !important;
 }
 
@@ -4872,8 +4872,8 @@ textarea.dbit-input {
 .dbit-dashboard-page .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror:focus,
 .dbit-dashboard-page .dbit-composer-body .ProsemirrorEditor.plainMenu .ProseMirror.ProseMirror-focused,
 .dbit-dashboard-page .dbit-composer-body .contentForm-input:focus {
-    border-color: #bf1212 !important;
-    box-shadow: 0 0 0 3px rgba(191, 18, 18, 0.14) !important;
+    border-color: #26005c !important;
+    box-shadow: 0 0 0 3px rgba(38, 0, 92, 0.14) !important;
 }
 
 /* Right: Digital Alumni ID banner */
@@ -4884,9 +4884,9 @@ textarea.dbit-input {
     gap: 16px;
     padding: 20px 22px;
     border-radius: 14px;
-    background: linear-gradient(135deg, #bf1212 0%, #a81010 55%, #8c0d0d 100%);
+    background: linear-gradient(135deg, #26005c 0%, #19003d 55%, #19003d 100%);
     color: #ffffff;
-    box-shadow: 0 10px 26px rgba(191, 18, 18, 0.22);
+    box-shadow: 0 10px 26px rgba(38, 0, 92, 0.22);
     overflow: hidden;
 }
 
@@ -4961,7 +4961,7 @@ textarea.dbit-input {
 .dbit-digital-id-banner .dbit-chip-verified {
     border-color: transparent;
     background: #ffffff;
-    color: #1b7f4d;
+    color: #16845b;
 }
 
 .dbit-id-banner-btn {
@@ -4972,21 +4972,21 @@ textarea.dbit-input {
     padding: 0 18px;
     border-color: #ffffff !important;
     background: #ffffff !important;
-    color: #bf1212 !important;
+    color: #26005c !important;
     font-weight: 750;
-    box-shadow: 0 4px 12px rgba(37, 37, 37, 0.14);
+    box-shadow: 0 4px 12px rgba(38, 0, 92, 0.14);
 }
 
 .dbit-id-banner-btn:hover,
 .dbit-id-banner-btn:focus {
     border-color: #ffffff !important;
-    background: #fdf6f6 !important;
-    color: #9c0e0e !important;
+    background: #f8f5fb !important;
+    color: #19003d !important;
 }
 
 /* Right: quick action cards */
 .dbit-dashboard-page .dbit-section-head h2 {
-    color: #252525;
+    color: #241a35;
     font-size: 1.12rem;
 }
 
@@ -5003,20 +5003,20 @@ textarea.dbit-input {
     gap: 11px;
     min-height: 148px;
     padding: 16px;
-    border: 1px solid #e2e2e2;
+    border: 1px solid #ded9e5;
     border-radius: 12px;
     background: #ffffff;
-    color: #252525;
+    color: #241a35;
     text-align: left;
-    box-shadow: 0 2px 8px rgba(37, 37, 37, 0.04);
+    box-shadow: 0 2px 8px rgba(38, 0, 92, 0.04);
     transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .dbit-dashboard-page .dbit-action-card:hover,
 .dbit-dashboard-page .dbit-action-card:focus {
-    border-color: #bf1212;
-    color: #252525;
-    box-shadow: 0 10px 24px rgba(191, 18, 18, 0.12);
+    border-color: #26005c;
+    color: #241a35;
+    box-shadow: 0 10px 24px rgba(38, 0, 92, 0.12);
     transform: translateY(-1px);
 }
 
@@ -5027,8 +5027,8 @@ textarea.dbit-input {
     width: 40px;
     height: 40px;
     border-radius: 10px;
-    background: #fcebeb;
-    color: #bf1212;
+    background: #f1edf6;
+    color: #26005c;
     font-size: 16px;
 }
 
@@ -5040,14 +5040,14 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-action-copy strong {
-    color: #252525;
+    color: #241a35;
     font-size: 0.88rem;
     font-weight: 750;
     line-height: 1.3;
 }
 
 .dbit-dashboard-page .dbit-action-copy span {
-    color: #777777;
+    color: #77717e;
     font-size: 0.75rem;
     line-height: 1.45;
 }
@@ -5056,7 +5056,7 @@ textarea.dbit-input {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    color: #bf1212;
+    color: #26005c;
     font-size: 0.7rem;
     font-weight: 750;
     letter-spacing: 0.03em;
@@ -5069,28 +5069,28 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-activity-head h2 {
-    color: #252525;
+    color: #241a35;
 }
 
 .dbit-dashboard-page .dbit-stream .wall-entry,
 .dbit-dashboard-page .dbit-stream .panel {
-    border-color: #e2e2e2 !important;
+    border-color: #ded9e5 !important;
     border-radius: 10px !important;
     box-shadow: none !important;
 }
 
 .dbit-dashboard-page .dbit-live-pill {
-    border-color: #cfe6da;
-    background: #f0faf4;
-    color: #1b7f4d;
+    border-color: #c7e3d5;
+    background: #edf7f2;
+    color: #16845b;
 }
 
 .dbit-dashboard-page .dbit-kpi strong {
-    color: #bf1212;
+    color: #26005c;
 }
 
 .dbit-dashboard-page .dbit-kpi {
-    border-color: #e2e2e2;
+    border-color: #ded9e5;
     background: #fafafa;
 }
 
@@ -5105,11 +5105,11 @@ textarea.dbit-input {
     gap: 12px;
     width: min(410px, calc(100vw - 32px));
     padding: 14px 40px 14px 14px;
-    border: 1px solid #e2e2e2;
+    border: 1px solid #ded9e5;
     border-radius: 14px;
     background: #ffffff;
-    color: #252525;
-    box-shadow: 0 16px 40px rgba(37, 37, 37, 0.18);
+    color: #241a35;
+    box-shadow: 0 16px 40px rgba(38, 0, 92, 0.18);
 }
 
 .dbit-feedback-widget[hidden] {
@@ -5124,8 +5124,8 @@ textarea.dbit-input {
     width: 38px;
     height: 38px;
     border-radius: 10px;
-    background: #fcebeb;
-    color: #bf1212;
+    background: #f1edf6;
+    color: #26005c;
     font-size: 16px;
 }
 
@@ -5139,13 +5139,13 @@ textarea.dbit-input {
 }
 
 .dbit-feedback-copy strong {
-    color: #252525;
+    color: #241a35;
     font-size: 0.82rem;
     font-weight: 750;
 }
 
 .dbit-feedback-copy span {
-    color: #777777;
+    color: #77717e;
     font-size: 0.72rem;
 }
 
@@ -5169,15 +5169,15 @@ textarea.dbit-input {
     border: 0;
     border-radius: 50%;
     background: transparent;
-    color: #777777;
+    color: #77717e;
     font-size: 11px;
     cursor: pointer;
 }
 
 .dbit-feedback-close:hover,
 .dbit-feedback-close:focus {
-    background: #f5f5f5;
-    color: #252525;
+    background: #f8f7f5;
+    color: #241a35;
 }
 
 .dbit-dashboard-body .dbit-back-top {
@@ -5389,10 +5389,10 @@ textarea.dbit-input {
     gap: 8px;
     min-height: 42px;
     padding: 7px 10px;
-    border: 1px solid #ecc6c6;
+    border: 1px solid #bcb2ca;
     border-radius: 9px;
-    background: #fdf1f1;
-    color: #8f0d0d !important;
+    background: #f5f1fa;
+    color: #19003d !important;
     font-size: 0.79rem;
     font-weight: 700;
     line-height: 1.2;
@@ -5402,9 +5402,9 @@ textarea.dbit-input {
 
 .dbit-dashboard-page .dbit-quicklinks a:hover,
 .dbit-dashboard-page .dbit-quicklinks a:focus {
-    border-color: #bf1212;
-    background: #fbe3e3;
-    color: #7a0a0a !important;
+    border-color: #26005c;
+    background: #eae2f3;
+    color: #19003d !important;
 }
 
 .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon {
@@ -5415,8 +5415,8 @@ textarea.dbit-input {
     width: 26px;
     height: 26px;
     border-radius: 50%;
-    background: #f9d6d6;
-    color: #bf1212;
+    background: #e4dbee;
+    color: #26005c;
     font-size: 12px;
 }
 
@@ -5487,7 +5487,7 @@ textarea.dbit-input {
     height: 48px !important;
     border: 2px solid #ffffff;
     border-radius: 50%;
-    box-shadow: 0 3px 10px rgba(37, 37, 37, 0.14);
+    box-shadow: 0 3px 10px rgba(38, 0, 92, 0.14);
     object-fit: cover;
 }
 
@@ -5505,7 +5505,7 @@ textarea.dbit-input {
 }
 
 .dbit-dashboard-page .dbit-composer-head h2 {
-    color: #252525;
+    color: #241a35;
     font-size: 1.04rem;
 }
 
@@ -5521,7 +5521,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror.ProseMirror-focused {
 body.dbit-dashboard-body #contentFormBody:not(.contentForm-expanded) #contentForm_message .ProseMirror {
     min-height: 46px !important;
     padding: 11px 14px !important;
-    border-color: #e2e2e2 !important;
+    border-color: #ded9e5 !important;
     border-radius: 12px !important;
 }
 
@@ -5530,7 +5530,7 @@ body.dbit-dashboard-body #contentFormBody.contentForm-expanded #contentForm_mess
 }
 
 body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
-    border-color: #e2e2e2 !important;
+    border-color: #ded9e5 !important;
     border-radius: 10px 10px 0 0 !important;
     background: #fafafa;
 }
@@ -5542,7 +5542,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     gap: 7px;
     margin-top: 10px;
     padding-top: 10px;
-    border-top: 1px solid #f0f0f0;
+    border-top: 1px solid #ece8f2;
 }
 
 .dbit-dashboard-page .dbit-composer-tool {
@@ -5551,7 +5551,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     gap: 6px;
     min-height: 34px;
     padding: 0 11px;
-    border: 1px solid #e2e2e2;
+    border: 1px solid #ded9e5;
     border-radius: 8px;
     background: #ffffff;
     color: #555555;
@@ -5564,15 +5564,15 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 }
 
 .dbit-dashboard-page .dbit-composer-tool i {
-    color: #bf1212;
+    color: #26005c;
     font-size: 13px;
 }
 
 .dbit-dashboard-page .dbit-composer-tool:hover,
 .dbit-dashboard-page .dbit-composer-tool:focus {
-    border-color: #e8b4b4;
-    background: #fdf1f1;
-    color: #9c0e0e;
+    border-color: #c99a3d;
+    background: #f5f1fa;
+    color: #19003d;
 }
 
 .dbit-dashboard-page .dbit-composer-body .contentForm_options {
@@ -5637,36 +5637,36 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
         gap: 7px;
         min-height: 44px;
         padding: 0 16px;
-        border: 1px solid #e8b4b4;
+        border: 1px solid #c99a3d;
         border-radius: 999px;
         background: #ffffff;
-        color: #8f0d0d;
+        color: #19003d;
         font-family: inherit;
         font-size: 0.78rem;
         font-weight: 750;
         line-height: 1;
-        box-shadow: 0 10px 24px rgba(37, 37, 37, 0.16);
+        box-shadow: 0 10px 24px rgba(38, 0, 92, 0.16);
         cursor: pointer;
     }
 
     .dbit-feedback-widget .dbit-feedback-toggle i {
-        color: #bf1212;
+        color: #26005c;
         font-size: 14px;
     }
 
     .dbit-feedback-widget .dbit-feedback-toggle:hover,
     .dbit-feedback-widget .dbit-feedback-toggle:focus {
-        border-color: #bf1212;
-        background: #fdf1f1;
+        border-color: #26005c;
+        background: #f5f1fa;
     }
 
     .dbit-feedback-widget.is-open {
         width: min(390px, calc(100vw - 24px));
         padding: 14px 40px 14px 14px;
-        border: 1px solid #e2e2e2;
+        border: 1px solid #ded9e5;
         border-radius: 14px;
         background: #ffffff;
-        box-shadow: 0 16px 40px rgba(37, 37, 37, 0.18);
+        box-shadow: 0 16px 40px rgba(38, 0, 92, 0.18);
     }
 
     .dbit-feedback-widget.is-open .dbit-feedback-panel {
@@ -5704,9 +5704,9 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     min-height: 36px;
     margin-left: auto;
     padding: 0 18px;
-    border: 1px solid #bf1212;
+    border: 1px solid #26005c;
     border-radius: 8px;
-    background: #bf1212;
+    background: #26005c;
     color: #ffffff;
     font-size: 0.76rem;
     font-weight: 700;
@@ -5714,12 +5714,12 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 
 .dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button:hover,
 .dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button:focus {
-    border-color: #9c0e0e;
-    background: #9c0e0e;
+    border-color: #19003d;
+    background: #19003d;
 }
 
 .dbit-dashboard-page .dbit-composer-body .contentForm_options .nav-pills .nav-link {
-    color: #777777;
+    color: #77717e;
 }
 
 /* Digital Alumni Card banner */
@@ -5775,32 +5775,32 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(1) .dbit-action-icon {
-    background: #fcebeb;
-    color: #bf1212;
+    background: #f1edf6;
+    color: #26005c;
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(2) .dbit-action-icon {
-    background: #e8f5ff;
+    background: #f1edf6;
     color: #1877c9;
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(3) .dbit-action-icon {
-    background: #fff4e0;
+    background: #fbf5e9;
     color: #c27a00;
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(4) .dbit-action-icon {
-    background: #f3eeff;
+    background: #f1edf6;
     color: #6b46c1;
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(5) .dbit-action-icon {
-    background: #ffeff6;
+    background: #f1edf6;
     color: #d63384;
 }
 
 .dbit-dashboard-page .dbit-action-card:nth-child(6) .dbit-action-icon {
-    background: #e6f7f8;
+    background: #edf7f2;
     color: #0f8a8a;
 }
 
@@ -5826,7 +5826,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     margin-top: auto;
     padding: 0 12px;
     border-radius: 8px;
-    background: #bf1212;
+    background: #26005c;
     color: #ffffff;
     font-size: 0.66rem;
     font-weight: 750;
@@ -5838,7 +5838,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
 
 .dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta,
 .dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta {
-    background: #9c0e0e;
+    background: #19003d;
 }
 
 .dbit-dashboard-page .dbit-action-cta i {
@@ -5858,7 +5858,7 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     .dbit-feedback-widget {
         width: min(390px, calc(100vw - 32px));
         border-radius: 12px;
-        box-shadow: 0 14px 36px rgba(37, 37, 37, 0.16);
+        box-shadow: 0 14px 36px rgba(38, 0, 92, 0.16);
     }
 }
 
@@ -6010,5 +6010,1644 @@ body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
     .dbit-dashboard-page .dbit-action-card {
         flex: 0 0 84%;
         min-width: 84%;
+    }
+}
+
+/* ==========================================================================
+   DBIT ALUMNI PORTAL — MODERN CLASSY · SQUARE EDGE DESIGN SYSTEM
+   --------------------------------------------------------------------------
+   Foundation mapping to the existing dashboard markup:
+   .dbit-dashboard      -> .dbit-dashboard-page / .dbit-dashboard-layout
+   .dbit-panel          -> .dbit-card and dashboard section cards
+   .dbit-profile        -> .dbit-profile-card (+ .dbit-profile-cover/body)
+   .dbit-quick-links    -> .dbit-quicklinks-card (+ .dbit-quicklinks)
+   .dbit-composer       -> .dbit-composer-card
+   .dbit-actions-grid   -> .dbit-action-grid
+   .dbit-action-card    -> .dbit-action-card
+   .dbit-activities     -> .dbit-activity-card
+   .dbit-btn-primary    -> .dbit-btn-accent / .dbit-btn-navy
+   .dbit-btn-outline    -> .dbit-btn-outline
+   ========================================================================== */
+
+:root {
+    --dbit-primary: #26005c;
+    --dbit-primary-dark: #19003d;
+    --dbit-gold: #c99a3d;
+    --dbit-gold-dark: #9a6c18;
+    --dbit-background: #f8f7f5;
+    --dbit-surface: #ffffff;
+    --dbit-text: #241a35;
+    --dbit-muted: #77717e;
+    --dbit-border: #ded9e5;
+    --dbit-border-strong: #bcb2ca;
+    --dbit-success: #16845b;
+    --dbit-success-soft: #edf7f2;
+    --dbit-shadow: 0 2px 8px rgba(38, 0, 92, 0.045);
+    --dbit-shadow-hover: 0 5px 16px rgba(38, 0, 92, 0.09);
+    --dbit-shadow-lg: 0 12px 32px rgba(38, 0, 92, 0.14);
+    --dbit-transition: 180ms ease;
+
+    /* Existing token aliases used across the module */
+    --dbit-navy: #26005c;
+    --dbit-navy-2: #19003d;
+    --dbit-navy-dark: #19003d;
+    --dbit-navy-soft: #f1edf6;
+    --dbit-bg: #f8f7f5;
+    --dbit-card: #ffffff;
+    --dbit-accent: #26005c;
+    --dbit-accent-dark: #19003d;
+    --dbit-accent-soft: #f1edf6;
+    --dbit-danger: #c81e1e;
+    --dbit-danger-soft: #fdecec;
+
+    --bs-primary: #26005c;
+    --bs-primary-rgb: 38, 0, 92;
+    --bs-body-bg: #f8f7f5;
+    --bs-body-color: #241a35;
+    --bs-border-color: #ded9e5;
+    --bs-link-color: #26005c;
+    --bs-link-hover-color: #9a6c18;
+}
+
+body.dbit-body,
+body.dbit-dashboard-body {
+    background: var(--dbit-background);
+    color: var(--dbit-text);
+}
+
+/* Strict square edges for portal controls, with user images left as images. */
+.dbit-btn,
+.dbit-icon-btn,
+.dbit-icon-link,
+.dbit-card,
+.dbit-modal,
+.dbit-input,
+.dbit-chip,
+.dbit-count-pill,
+.dbit-pagination a,
+.dbit-alert,
+.dbit-share-btn,
+.dbit-action-cta,
+.dbit-panel,
+.dbit-feedback-widget,
+.dbit-feedback-toggle {
+    border-radius: 0;
+}
+
+.dbit-btn {
+    font-weight: 650;
+    transition: background-color var(--dbit-transition), border-color var(--dbit-transition), color var(--dbit-transition), box-shadow var(--dbit-transition);
+}
+
+.dbit-btn-accent,
+.dbit-btn-navy {
+    border-color: var(--dbit-primary);
+    background: var(--dbit-primary);
+    color: #ffffff !important;
+}
+
+.dbit-btn-accent:hover,
+.dbit-btn-accent:focus,
+.dbit-btn-navy:hover,
+.dbit-btn-navy:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-primary-dark);
+    color: #ffffff !important;
+}
+
+.dbit-btn-outline {
+    border: 1px solid var(--dbit-primary);
+    background: var(--dbit-surface);
+    color: var(--dbit-primary) !important;
+}
+
+.dbit-btn-outline:hover,
+.dbit-btn-outline:focus {
+    border-color: var(--dbit-gold);
+    background: #f1edf6;
+    color: var(--dbit-primary) !important;
+}
+
+.dbit-btn-light {
+    border: 1px solid var(--dbit-border);
+    background: var(--dbit-background);
+    color: var(--dbit-text) !important;
+}
+
+.dbit-btn-light:hover,
+.dbit-btn-light:focus {
+    border-color: var(--dbit-border-strong);
+    background: #ece8f2;
+    color: var(--dbit-primary) !important;
+}
+
+/* Dashboard shell */
+.dbit-dashboard-page {
+    --dbit-primary: #26005c;
+    --dbit-primary-dark: #19003d;
+    --dbit-gold: #c99a3d;
+    --dbit-gold-dark: #9a6c18;
+    --dbit-background: #f8f7f5;
+    --dbit-surface: #ffffff;
+    --dbit-text: #241a35;
+    --dbit-muted: #77717e;
+    --dbit-border: #ded9e5;
+    --dbit-border-strong: #bcb2ca;
+    --dbit-success: #16845b;
+    --dbit-success-soft: #edf7f2;
+    --dbit-navy: #26005c;
+    --dbit-navy-2: #19003d;
+    --dbit-navy-dark: #19003d;
+    --dbit-navy-soft: #f1edf6;
+    --dbit-bg: #f8f7f5;
+    --dbit-card: #ffffff;
+    --dbit-accent: #26005c;
+    --dbit-accent-dark: #19003d;
+    --dbit-accent-soft: #f1edf6;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    color: var(--dbit-text);
+}
+
+body.dbit-dashboard-body .dbit-main {
+    padding: 24px 0 56px;
+}
+
+body.dbit-dashboard-body .alumni-module {
+    max-width: 1600px;
+    padding-right: 24px;
+    padding-left: 24px;
+}
+
+.dbit-dashboard-page .dbit-dashboard-layout {
+    display: grid;
+    grid-template-columns: 310px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-dashboard-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-dashboard-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-card {
+    position: relative;
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow);
+}
+
+.dbit-dashboard-page .dbit-card-head h2 {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 1.05rem;
+    font-weight: 750;
+}
+
+.dbit-dashboard-page .dbit-card-head p,
+.dbit-dashboard-page .dbit-muted {
+    color: var(--dbit-muted) !important;
+}
+
+.dbit-dashboard-page .dbit-eyebrow,
+body.dbit-dashboard-body .dbit-eyebrow {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--dbit-gold-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.dbit-dashboard-page .dbit-link {
+    color: var(--dbit-primary) !important;
+    font-weight: 750;
+}
+
+.dbit-dashboard-page .dbit-link:hover,
+.dbit-dashboard-page .dbit-link:focus {
+    color: var(--dbit-gold-dark) !important;
+}
+
+/* Profile sidebar */
+.dbit-dashboard-page .dbit-profile-card {
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+}
+
+.dbit-dashboard-page .dbit-profile-cover {
+    position: relative;
+    height: auto;
+    min-height: 110px;
+    border-bottom: 3px solid var(--dbit-gold);
+    background: var(--dbit-primary);
+    overflow: hidden;
+}
+
+.dbit-dashboard-page .dbit-profile-cover::after {
+    display: none;
+    content: none;
+}
+
+.dbit-dashboard-page .dbit-profile-cover-mark {
+    right: 18px;
+    bottom: -16px;
+    color: rgba(255, 255, 255, 0.12);
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    line-height: 1;
+}
+
+.dbit-dashboard-page .dbit-profile-body {
+    padding: 0 20px 20px;
+}
+
+.dbit-dashboard-page .dbit-profile-avatar-wrap {
+    margin-top: -44px;
+    margin-bottom: 10px;
+}
+
+.dbit-dashboard-page .dbit-profile-avatar img {
+    width: 88px !important;
+    height: 88px !important;
+    border: 4px solid var(--dbit-surface) !important;
+    border-radius: 0 !important;
+    background: var(--dbit-background);
+    box-shadow: 0 4px 12px rgba(38, 0, 92, 0.15);
+    object-fit: cover;
+}
+
+.dbit-dashboard-page .dbit-profile-name {
+    margin: 0 0 2px;
+    color: var(--dbit-primary);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.dbit-dashboard-page .dbit-profile-handle {
+    margin: 0 0 8px;
+    color: var(--dbit-muted);
+    font-size: 0.76rem;
+}
+
+.dbit-dashboard-page .dbit-profile-role {
+    margin: 0 0 10px;
+    color: #4d445e;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.dbit-dashboard-page .dbit-profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.dbit-dashboard-page .dbit-chip {
+    padding: 4px 8px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-background);
+    color: var(--dbit-text);
+    font-size: 0.64rem;
+    font-weight: 750;
+    letter-spacing: 0.035em;
+    line-height: 1.15;
+    text-transform: uppercase;
+}
+
+.dbit-dashboard-page .dbit-chip-role {
+    border-color: #d7c9e8;
+    background: #f1edf6;
+    color: var(--dbit-primary);
+}
+
+.dbit-dashboard-page .dbit-chip-verified {
+    border-color: #bfe0cf;
+    background: var(--dbit-success-soft);
+    color: var(--dbit-success);
+}
+
+.dbit-dashboard-page .dbit-chip-pending {
+    border-color: #e2cda3;
+    background: #fbf5e9;
+    color: #7a5510;
+}
+
+.dbit-dashboard-page .dbit-chip-danger {
+    border-color: #f0c2bd;
+    background: #fdf1f0;
+    color: #9f1d16;
+}
+
+.dbit-dashboard-page .dbit-profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-dashboard-page .dbit-profile-details li {
+    color: #4d445e;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.dbit-dashboard-page .dbit-profile-details i {
+    color: var(--dbit-gold-dark);
+}
+
+.dbit-dashboard-page .dbit-profile-progress {
+    margin-bottom: 16px;
+    padding: 12px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-background);
+}
+
+.dbit-dashboard-page .dbit-progress-head {
+    color: var(--dbit-muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.dbit-dashboard-page .dbit-progress-head strong {
+    color: var(--dbit-primary);
+    font-weight: 800;
+}
+
+.dbit-dashboard-page .dbit-progress-track {
+    height: 6px;
+    border-radius: 0;
+    background: var(--dbit-border);
+}
+
+.dbit-dashboard-page .dbit-progress-track span {
+    border-radius: 0;
+    background: var(--dbit-primary);
+}
+
+.dbit-dashboard-page .dbit-progress-status {
+    color: var(--dbit-muted);
+    font-size: 0.69rem;
+    font-weight: 600;
+}
+
+.dbit-dashboard-page .dbit-profile-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.dbit-dashboard-page .dbit-profile-actions .dbit-btn {
+    flex: 1 1 0;
+    min-height: 38px;
+    padding: 0 10px;
+    border-radius: 0;
+    font-size: 0.78rem;
+}
+
+.dbit-dashboard-page .dbit-profile-stats {
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-border);
+}
+
+.dbit-dashboard-page .dbit-profile-stats a {
+    background: var(--dbit-surface);
+}
+
+.dbit-dashboard-page .dbit-profile-stats a:hover,
+.dbit-dashboard-page .dbit-profile-stats a:focus {
+    background: var(--dbit-background);
+}
+
+.dbit-dashboard-page .dbit-profile-stats strong {
+    color: var(--dbit-primary);
+    font-weight: 800;
+}
+
+.dbit-dashboard-page .dbit-profile-stats span {
+    color: var(--dbit-muted);
+}
+
+/* Quick Links */
+.dbit-dashboard-page .dbit-quicklinks-card {
+    padding: 20px;
+}
+
+.dbit-dashboard-page .dbit-quicklinks-card .dbit-card-head,
+.dbit-dashboard-page .dbit-invite-card .dbit-card-head {
+    margin-bottom: 8px;
+}
+
+.dbit-dashboard-page .dbit-quicklinks {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dbit-dashboard-page .dbit-quicklinks li {
+    margin: 0;
+    padding: 0;
+}
+
+.dbit-dashboard-page .dbit-quicklinks a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 0;
+    padding: 13px 4px;
+    border: 0;
+    border-bottom: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: transparent;
+    color: var(--dbit-text) !important;
+    font-size: 0.84rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-decoration: none;
+    transition: color var(--dbit-transition), padding-left var(--dbit-transition), background-color var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-quicklinks li:last-child a {
+    border-bottom: 0;
+}
+
+.dbit-dashboard-page .dbit-quicklinks a:hover,
+.dbit-dashboard-page .dbit-quicklinks a:focus {
+    padding-left: 8px;
+    border-color: var(--dbit-border);
+    background: transparent;
+    color: var(--dbit-primary) !important;
+}
+
+.dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 0;
+    background: #f1edf6;
+    color: var(--dbit-primary);
+    font-size: 13px;
+    transition: background-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-quicklinks a:hover .dbit-quicklink-icon,
+.dbit-dashboard-page .dbit-quicklinks a:focus .dbit-quicklink-icon {
+    background: var(--dbit-primary);
+    color: #ffffff;
+}
+
+.dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-copy {
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-copy strong {
+    color: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-arrow {
+    display: none;
+}
+
+/* Invite / share card */
+.dbit-dashboard-page .dbit-invite-card {
+    padding: 20px;
+}
+
+.dbit-dashboard-page .dbit-invite-card .dbit-card-head h2 {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.dbit-dashboard-page .dbit-invite-card > p {
+    margin: 0 0 14px;
+    color: var(--dbit-muted);
+    font-size: 0.8rem;
+    line-height: 1.55;
+}
+
+.dbit-dashboard-page .dbit-share-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(36px, 1fr));
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.dbit-dashboard-page .dbit-share-btn {
+    width: 100%;
+    min-width: 0;
+    height: 40px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    color: var(--dbit-muted) !important;
+    font-size: 15px;
+    transition: border-color var(--dbit-transition), background-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-share-btn:hover,
+.dbit-dashboard-page .dbit-share-btn:focus,
+.dbit-dashboard-page .dbit-share-facebook:hover,
+.dbit-dashboard-page .dbit-share-facebook:focus,
+.dbit-dashboard-page .dbit-share-whatsapp:hover,
+.dbit-dashboard-page .dbit-share-whatsapp:focus,
+.dbit-dashboard-page .dbit-share-linkedin:hover,
+.dbit-dashboard-page .dbit-share-linkedin:focus,
+.dbit-dashboard-page .dbit-share-x:hover,
+.dbit-dashboard-page .dbit-share-x:focus,
+.dbit-dashboard-page .dbit-share-telegram:hover,
+.dbit-dashboard-page .dbit-share-telegram:focus,
+.dbit-dashboard-page .dbit-share-instagram:hover,
+.dbit-dashboard-page .dbit-share-instagram:focus {
+    border-color: var(--dbit-gold);
+    background: #fbf5e9;
+    color: var(--dbit-primary) !important;
+}
+
+.dbit-dashboard-page .dbit-share-copy-btn {
+    width: 100%;
+    min-height: 40px;
+    border-radius: 0;
+}
+
+/* Community Composer */
+.dbit-dashboard-page .dbit-composer-card {
+    padding: 24px;
+    border: 1px solid var(--dbit-gold);
+    border-radius: 0;
+    background: #fffefa;
+    box-shadow: var(--dbit-shadow);
+}
+
+.dbit-dashboard-page .dbit-composer-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.dbit-dashboard-page .dbit-composer-avatar img {
+    display: block;
+    width: 48px !important;
+    height: 48px !important;
+    border: 2px solid var(--dbit-surface);
+    border-radius: 0;
+    box-shadow: 0 2px 8px rgba(38, 0, 92, 0.12);
+    object-fit: cover;
+}
+
+.dbit-dashboard-page .dbit-composer-main {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-composer-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.dbit-dashboard-page .dbit-composer-head h2 {
+    margin: 0 0 4px;
+    color: var(--dbit-primary);
+    font-size: clamp(20px, 1.8vw, 26px);
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.dbit-dashboard-page .dbit-composer-head p {
+    margin: 0;
+    color: var(--dbit-muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.dbit-dashboard-page .dbit-composer-body .wall-entry,
+.dbit-dashboard-page .dbit-composer-body .panel,
+.dbit-dashboard-page .dbit-composer-body .contentForm {
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror,
+body.dbit-dashboard-body #contentFormBody .ProseMirror.ProseMirror-focused,
+body.dbit-dashboard-body #contentFormBody .ProsemirrorEditor.plainMenu .ProseMirror,
+body.dbit-dashboard-body #contentFormBody .contentForm-input {
+    min-height: 84px;
+    border: 1px solid var(--dbit-border-strong) !important;
+    border-radius: 0 !important;
+    background: var(--dbit-surface);
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+body.dbit-dashboard-body #contentFormBody:not(.contentForm-expanded) #contentForm_message .ProseMirror {
+    min-height: 48px !important;
+    padding: 12px 16px !important;
+    border-color: var(--dbit-border-strong) !important;
+    border-radius: 0 !important;
+}
+
+body.dbit-dashboard-body #contentFormBody.contentForm-expanded #contentForm_message .ProseMirror {
+    border-radius: 0 !important;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror:focus,
+body.dbit-dashboard-body #contentFormBody .ProseMirror:focus-visible,
+body.dbit-dashboard-body #contentFormBody .ProseMirror.ProseMirror-focused,
+body.dbit-dashboard-body #contentFormBody .ProsemirrorEditor.plainMenu .ProseMirror:focus,
+body.dbit-dashboard-body #contentFormBody .ProsemirrorEditor.plainMenu .ProseMirror.ProseMirror-focused,
+body.dbit-dashboard-body #contentFormBody .contentForm-input:focus {
+    border-color: var(--dbit-gold) !important;
+    box-shadow: 0 0 0 2px rgba(201, 154, 61, 0.12) !important;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
+    border-color: var(--dbit-border) !important;
+    border-radius: 0 !important;
+    background: var(--dbit-background);
+}
+
+.dbit-dashboard-page .dbit-composer-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--dbit-border);
+}
+
+.dbit-dashboard-page .dbit-composer-tool {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 36px;
+    padding: 0 12px;
+    border: 1px solid var(--dbit-border-strong);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    color: var(--dbit-text);
+    font-family: inherit;
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color var(--dbit-transition), border-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-composer-tool i {
+    color: var(--dbit-gold-dark);
+    font-size: 13px;
+}
+
+.dbit-dashboard-page .dbit-composer-tool:hover,
+.dbit-dashboard-page .dbit-composer-tool:focus {
+    border-color: var(--dbit-gold);
+    background: #fbf5e9;
+    color: var(--dbit-primary);
+}
+
+.dbit-dashboard-page .dbit-composer-body .contentForm_options {
+    margin-top: 12px;
+}
+
+.dbit-dashboard-page .dbit-composer-body .contentForm_options .btn_container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button {
+    order: 2;
+    min-height: 38px;
+    margin-left: auto;
+    padding: 0 18px;
+    border: 1px solid var(--dbit-primary);
+    border-radius: 0;
+    background: var(--dbit-primary);
+    color: #ffffff;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button:hover,
+.dbit-dashboard-page .dbit-composer-body .contentForm_options #post_submit_button:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-primary-dark);
+}
+
+.dbit-dashboard-page .dbit-composer-body .contentForm_options .nav-pills .nav-link {
+    border-radius: 0;
+    color: var(--dbit-muted);
+}
+
+/* Digital Alumni Card banner */
+.dbit-dashboard-page .dbit-digital-id-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px;
+    border: 1px solid var(--dbit-primary);
+    border-bottom: 3px solid var(--dbit-gold);
+    border-radius: 0;
+    background: var(--dbit-primary);
+    color: #ffffff;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.dbit-dashboard-page .dbit-digital-id-banner::before,
+.dbit-dashboard-page .dbit-digital-id-banner::after {
+    display: none;
+    content: none;
+}
+
+.dbit-dashboard-page .dbit-digital-id-icon {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgba(201, 154, 61, 0.65);
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--dbit-gold);
+    font-size: 22px;
+}
+
+.dbit-dashboard-page .dbit-digital-id-copy {
+    position: relative;
+    z-index: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-digital-id-copy .dbit-eyebrow {
+    margin-bottom: 3px;
+    color: var(--dbit-gold);
+}
+
+.dbit-dashboard-page .dbit-digital-id-copy h2 {
+    margin: 0 0 4px;
+    color: #ffffff !important;
+    font-size: clamp(19px, 1.6vw, 24px);
+    font-weight: 750;
+    line-height: 1.25;
+}
+
+.dbit-dashboard-page .dbit-digital-id-copy p {
+    max-width: 600px;
+    margin: 0 0 10px;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: 0.84rem;
+    line-height: 1.5;
+}
+
+.dbit-dashboard-page .dbit-digital-id-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.dbit-dashboard-page .dbit-digital-id-banner .dbit-chip {
+    border-color: rgba(255, 255, 255, 0.25);
+    border-radius: 0;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+.dbit-dashboard-page .dbit-digital-id-banner .dbit-chip-verified {
+    border-color: transparent;
+    background: var(--dbit-gold);
+    color: var(--dbit-text);
+}
+
+.dbit-dashboard-page .dbit-id-banner-btn {
+    position: relative;
+    z-index: 1;
+    flex: 0 0 auto;
+    min-height: 42px;
+    padding: 0 18px;
+    border: 1px solid var(--dbit-gold) !important;
+    border-radius: 0;
+    background: var(--dbit-gold) !important;
+    color: var(--dbit-text) !important;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    box-shadow: none;
+}
+
+.dbit-dashboard-page .dbit-id-banner-btn:hover,
+.dbit-dashboard-page .dbit-id-banner-btn:focus {
+    border-color: #ffffff !important;
+    background: #ffffff !important;
+    color: var(--dbit-primary) !important;
+}
+
+/* Quick Actions */
+.dbit-dashboard-page .dbit-quick-actions-section {
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--dbit-gold);
+}
+
+.dbit-dashboard-page .dbit-section-head h2 {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.dbit-dashboard-page .dbit-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 0;
+}
+
+.dbit-dashboard-page .dbit-action-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: 16px;
+    row-gap: 10px;
+    align-items: start;
+    min-width: 0;
+    min-height: 145px;
+    padding: 20px;
+    border: 1px solid var(--dbit-border-strong);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    color: var(--dbit-text);
+    font-family: inherit;
+    text-align: left;
+    text-decoration: none !important;
+    box-shadow: var(--dbit-shadow);
+    cursor: pointer;
+    transition: transform var(--dbit-transition), border-color var(--dbit-transition), box-shadow var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-action-card:hover,
+.dbit-dashboard-page .dbit-action-card:focus {
+    transform: translateY(-2px);
+    border-color: var(--dbit-gold);
+    background: var(--dbit-surface);
+    color: var(--dbit-text);
+    box-shadow: var(--dbit-shadow-hover);
+}
+
+.dbit-dashboard-page .dbit-action-card:nth-child(n) .dbit-action-icon {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 0;
+    background: var(--dbit-primary);
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.dbit-dashboard-page .dbit-action-copy {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-action-copy strong {
+    color: var(--dbit-primary);
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.dbit-dashboard-page .dbit-action-copy span {
+    color: var(--dbit-muted);
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.dbit-dashboard-page .dbit-action-cta {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: end;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 0;
+    margin-top: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--dbit-primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: color var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta,
+.dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta {
+    background: transparent;
+    color: var(--dbit-gold-dark);
+}
+
+.dbit-dashboard-page .dbit-action-cta i {
+    font-size: 10px;
+    transition: transform var(--dbit-transition);
+}
+
+.dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta i,
+.dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta i {
+    transform: translateX(3px);
+}
+
+/* Community Activities */
+.dbit-dashboard-page .dbit-activity-card {
+    padding: 22px;
+    border-radius: 0;
+}
+
+.dbit-dashboard-page .dbit-activity-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--dbit-gold);
+}
+
+.dbit-dashboard-page .dbit-activity-head h2 {
+    margin: 0 0 4px;
+    color: var(--dbit-primary);
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.dbit-dashboard-page .dbit-activity-head p {
+    margin: 0;
+    color: var(--dbit-muted);
+    font-size: 0.82rem;
+    line-height: 1.5;
+}
+
+.dbit-dashboard-page .dbit-activity-tools {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.dbit-dashboard-page .dbit-live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 8px;
+    border: 1px solid #c7e3d5;
+    border-radius: 0;
+    background: var(--dbit-success-soft);
+    color: var(--dbit-success);
+    font-size: 0.66rem;
+    font-weight: 750;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.dbit-dashboard-page .dbit-live-pill > span {
+    width: 6px;
+    height: 6px;
+    border-radius: 0;
+    background: var(--dbit-success);
+}
+
+.dbit-dashboard-page .dbit-stream-wrap {
+    min-width: 0;
+}
+
+.dbit-dashboard-page .dbit-stream .wall-entry,
+.dbit-dashboard-page .dbit-stream .panel {
+    border: 1px solid var(--dbit-border) !important;
+    border-radius: 0 !important;
+    background: var(--dbit-surface);
+    box-shadow: none !important;
+}
+
+.dbit-dashboard-page .dbit-stream .placeholder-empty-stream {
+    margin: 0;
+    padding: 26px 18px;
+    border: 1px dashed var(--dbit-border-strong);
+    border-radius: 0;
+    background: var(--dbit-background);
+    color: var(--dbit-muted);
+    text-align: center;
+}
+
+.dbit-dashboard-page .dbit-stream .btn,
+.dbit-dashboard-page .dbit-stream .form-control,
+.dbit-dashboard-page .dbit-stream .dropdown-menu,
+.dbit-dashboard-page .dbit-stream .label,
+.dbit-dashboard-page .dbit-stream .badge {
+    border-radius: 0;
+}
+
+/* Admin snapshot and club roles */
+.dbit-dashboard-page .dbit-admin-snapshot .dbit-kpi-grid {
+    gap: 12px;
+}
+
+.dbit-dashboard-page .dbit-kpi {
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-background);
+}
+
+.dbit-dashboard-page .dbit-kpi strong {
+    color: var(--dbit-primary);
+    font-weight: 750;
+}
+
+.dbit-dashboard-page .dbit-kpi span {
+    color: var(--dbit-muted);
+}
+
+.dbit-dashboard-page .dbit-core-admin {
+    border-top-color: var(--dbit-border);
+}
+
+.dbit-dashboard-page .dbit-core-admin > span {
+    color: var(--dbit-muted);
+}
+
+.dbit-dashboard-page .dbit-role-list li {
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-background);
+}
+
+.dbit-dashboard-page .dbit-role-list li > i {
+    border-radius: 0;
+    background: #f1edf6;
+    color: var(--dbit-primary);
+}
+
+.dbit-dashboard-page .dbit-role-list strong {
+    color: var(--dbit-text);
+    overflow-wrap: anywhere;
+}
+
+.dbit-dashboard-page .dbit-role-list small {
+    color: var(--dbit-muted);
+}
+
+/* Quick action modal + dashboard forms (modal lives outside .dbit-dashboard-page) */
+body.dbit-dashboard-body .dbit-modal {
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow-lg);
+    overflow: hidden;
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-header {
+    align-items: flex-start;
+    padding: 20px 22px 14px;
+    border-bottom: 1px solid var(--dbit-border);
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-title {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 1.25rem;
+    font-weight: 750;
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-body {
+    padding: 20px 22px;
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-footer {
+    gap: 8px;
+    padding: 14px 22px 18px;
+    border-top: 1px solid var(--dbit-border);
+    background: var(--dbit-background);
+}
+
+body.dbit-dashboard-body .dbit-modal .btn-close {
+    border-radius: 0;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-input {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 12px;
+    border: 1px solid var(--dbit-border-strong);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    color: var(--dbit-text);
+    font-family: inherit;
+    font-size: 0.86rem;
+    line-height: 1.4;
+}
+
+body.dbit-dashboard-body .dbit-modal textarea.dbit-input {
+    min-height: 108px;
+    resize: vertical;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-input:focus {
+    border-color: var(--dbit-gold);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(201, 154, 61, 0.12);
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-field label:not(.dbit-check) {
+    color: var(--dbit-text);
+    font-size: 0.78rem;
+    font-weight: 650;
+}
+
+/* Floating feedback widget */
+body.dbit-dashboard-body .dbit-feedback-widget {
+    border: 1px solid var(--dbit-border);
+    border-radius: 0;
+    background: var(--dbit-surface);
+    color: var(--dbit-text);
+    box-shadow: var(--dbit-shadow-lg);
+}
+
+body.dbit-dashboard-body .dbit-feedback-icon {
+    border-radius: 0;
+    background: #f1edf6;
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body .dbit-feedback-copy strong {
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body .dbit-feedback-copy span {
+    color: var(--dbit-muted);
+}
+
+body.dbit-dashboard-body .dbit-feedback-close {
+    border-radius: 0;
+    color: var(--dbit-muted);
+}
+
+body.dbit-dashboard-body .dbit-feedback-close:hover,
+body.dbit-dashboard-body .dbit-feedback-close:focus {
+    background: var(--dbit-background);
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-btn {
+    border-radius: 0;
+}
+
+/* Tablet / compact desktop */
+@media (max-width: 1199.98px) {
+    body.dbit-dashboard-body .alumni-module {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .dbit-dashboard-page .dbit-dashboard-layout {
+        grid-template-columns: 280px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .dbit-dashboard-page .dbit-dashboard-side,
+    .dbit-dashboard-page .dbit-dashboard-main {
+        gap: 18px;
+    }
+
+    .dbit-dashboard-page .dbit-profile-cover {
+        min-height: 100px;
+    }
+
+    .dbit-dashboard-page .dbit-profile-avatar-wrap {
+        margin-top: -40px;
+    }
+
+    .dbit-dashboard-page .dbit-profile-avatar img {
+        width: 80px !important;
+        height: 80px !important;
+    }
+
+    .dbit-dashboard-page .dbit-action-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+}
+
+/* Tablet layout from the supplied foundation: 240px sidebar + 2-column actions */
+@media (max-width: 992px) {
+    .dbit-dashboard-page .dbit-dashboard-layout {
+        grid-template-columns: 240px minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-dashboard-side,
+    .dbit-dashboard-page .dbit-dashboard-main {
+        gap: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-composer-card,
+    .dbit-dashboard-page .dbit-activity-card {
+        padding: 20px;
+    }
+
+    .dbit-dashboard-page .dbit-action-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .dbit-dashboard-page .dbit-action-card {
+        min-height: 136px;
+        padding: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-digital-id-banner {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .dbit-dashboard-page .dbit-id-banner-btn {
+        margin-left: 66px;
+    }
+}
+
+/* Mobile: single column grid, stacked sidebar and main */
+@media (max-width: 767.98px) {
+    body.dbit-dashboard-body .alumni-module {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-main {
+        padding: 12px 0 34px;
+    }
+
+    .dbit-dashboard-page .dbit-dashboard-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        padding: 0;
+    }
+
+    .dbit-dashboard-page .dbit-dashboard-side,
+    .dbit-dashboard-page .dbit-dashboard-main {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-profile-body {
+        padding: 0 16px 16px;
+    }
+
+    .dbit-dashboard-page .dbit-quicklinks-card,
+    .dbit-dashboard-page .dbit-invite-card {
+        padding: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-quicklinks a {
+        padding: 12px 4px;
+        font-size: 0.82rem;
+    }
+
+    .dbit-dashboard-page .dbit-composer-card,
+    .dbit-dashboard-page .dbit-activity-card {
+        padding: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-composer-layout {
+        gap: 12px;
+    }
+
+    .dbit-dashboard-page .dbit-composer-avatar img {
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .dbit-dashboard-page .dbit-composer-head h2 {
+        font-size: 21px;
+    }
+
+    .dbit-dashboard-page .dbit-composer-toolbar {
+        gap: 6px;
+    }
+
+    .dbit-dashboard-page .dbit-composer-tool {
+        flex: 1 1 calc(50% - 3px);
+        justify-content: center;
+        padding: 0 10px;
+    }
+
+    .dbit-dashboard-page .dbit-digital-id-banner {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-digital-id-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 19px;
+    }
+
+    .dbit-dashboard-page .dbit-id-banner-btn {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .dbit-dashboard-page .dbit-action-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        width: auto;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+        scroll-snap-type: none;
+    }
+
+    .dbit-dashboard-page .dbit-action-card {
+        flex: none;
+        grid-template-columns: 44px minmax(0, 1fr);
+        column-gap: 14px;
+        min-width: 0;
+        min-height: 120px;
+        padding: 16px;
+    }
+
+    .dbit-dashboard-page .dbit-action-card:hover,
+    .dbit-dashboard-page .dbit-action-card:focus {
+        transform: none;
+    }
+
+    .dbit-dashboard-page .dbit-action-card:nth-child(n) .dbit-action-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        font-size: 18px;
+    }
+
+    .dbit-dashboard-page .dbit-section-head h2,
+    .dbit-dashboard-page .dbit-activity-head h2 {
+        font-size: 21px;
+    }
+
+    .dbit-dashboard-page .dbit-share-row {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .dbit-dashboard-page .dbit-share-btn {
+        height: 38px;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget {
+        right: 14px;
+        bottom: 14px;
+        display: block;
+        width: auto;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-panel {
+        display: none;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 44px;
+        padding: 0 16px;
+        border: 1px solid var(--dbit-primary);
+        border-radius: 0;
+        background: var(--dbit-primary);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 0.78rem;
+        font-weight: 750;
+        line-height: 1;
+        box-shadow: var(--dbit-shadow-hover);
+        cursor: pointer;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle i {
+        color: var(--dbit-gold);
+        font-size: 14px;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle:hover,
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle:focus {
+        border-color: var(--dbit-gold);
+        background: var(--dbit-primary-dark);
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open {
+        width: min(390px, calc(100vw - 24px));
+        padding: 14px 40px 14px 14px;
+        border: 1px solid var(--dbit-border);
+        border-radius: 0;
+        background: var(--dbit-surface);
+        box-shadow: var(--dbit-shadow-lg);
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-panel {
+        display: flex;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-toggle {
+        display: none;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-btn {
+        margin-left: 0;
+    }
+}
+
+/* Keep tablet/collapsed feedback toggle for 768–1199 viewports too */
+@media (min-width: 768px) and (max-width: 1199.98px) {
+    body.dbit-dashboard-body .dbit-feedback-widget {
+        right: 14px;
+        bottom: 14px;
+        display: block;
+        width: auto;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-panel {
+        display: none;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        min-height: 44px;
+        padding: 0 16px;
+        border: 1px solid var(--dbit-primary);
+        border-radius: 0;
+        background: var(--dbit-primary);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 0.78rem;
+        font-weight: 750;
+        line-height: 1;
+        box-shadow: var(--dbit-shadow-hover);
+        cursor: pointer;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle i {
+        color: var(--dbit-gold);
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open {
+        width: min(390px, calc(100vw - 24px));
+        padding: 14px 40px 14px 14px;
+        border: 1px solid var(--dbit-border);
+        border-radius: 0;
+        background: var(--dbit-surface);
+        box-shadow: var(--dbit-shadow-lg);
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-panel {
+        display: flex;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-toggle {
+        display: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open {
+        right: 12px;
+        bottom: 12px;
+        width: calc(100vw - 24px);
+        padding: 12px 38px 12px 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-panel {
+        flex-wrap: wrap;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-btn {
+        margin-left: 50px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .dbit-dashboard-page .dbit-action-card,
+    .dbit-dashboard-page .dbit-quicklinks a,
+    .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon,
+    .dbit-dashboard-page .dbit-action-cta,
+    .dbit-dashboard-page .dbit-action-cta i,
+    .dbit-dashboard-page .dbit-share-btn,
+    .dbit-dashboard-page .dbit-composer-tool,
+    .dbit-btn,
+    .dbit-feedback-widget,
+    .dbit-feedback-widget * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .dbit-dashboard-page .dbit-action-card:hover,
+    .dbit-dashboard-page .dbit-action-card:focus {
+        transform: none;
+    }
+
+    .dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta i,
+    .dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta i {
+        transform: none;
     }
 }

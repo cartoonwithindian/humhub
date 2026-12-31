@@ -15,8 +15,8 @@ use humhub\widgets\SiteLogo;
 
 $mark = <<<'SVG'
 <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" focusable="false">
-    <rect width="48" height="48" rx="10" fill="#07294d"/>
-    <path d="M9 18.4 24 11l15 7.4L24 25.8 9 18.4Z" fill="#bf1212"/>
+    <rect width="48" height="48" rx="0" fill="#26005c"/>
+    <path d="M9 18.4 24 11l15 7.4L24 25.8 9 18.4Z" fill="#c99a3d"/>
     <path d="M35.2 19.4v8.2" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
     <circle cx="35.2" cy="29.4" r="2" fill="#ffffff"/>
     <path d="M14.5 28.4c3 2.9 6.2 4.4 9.5 4.4s6.5-1.5 9.5-4.4" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>

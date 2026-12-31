@@ -1,45 +1,47 @@
 /**
  * DBIT Alumni Portal child theme variables.
- * Palette: Primary red #BF1212, Secondary navy #07294D, White,
- * Background #F5F5F5, Text #252525, Secondary text #777, Border #E2E2E2.
+ * Modern Classy — Square Edge design system.
+ * Palette: Deep purple #26005C, dark purple #19003D, subtle gold #C99A3D,
+ * ivory #F8F7F5, surface #FFFFFF, text #241A35, muted #77717E,
+ * borders #DED9E5 / #BCB2CA, success #16845B.
  */
 
 $baseTheme: "HumHub";
 
 // Brand palette
-$primary: #bf1212;
-$secondary: #07294d;
-$accent: #bf1212;
-$link-color: #07294d;
-$link-hover-color: #bf1212;
+$primary: #26005c;
+$secondary: #19003d;
+$accent: #c99a3d;
+$link-color: #26005c;
+$link-hover-color: #9a6c18;
 
 // Surfaces and text
-$body-bg: #f5f5f5;
-$body-color: #252525;
-$text-color-main: #252525;
-$text-color-default: #252525;
-$text-color-secondary: #777777;
-$text-color-highlight: #07294d;
-$text-color-soft: #777777;
+$body-bg: #f8f7f5;
+$body-color: #241a35;
+$text-color-main: #241a35;
+$text-color-default: #241a35;
+$text-color-secondary: #77717e;
+$text-color-highlight: #26005c;
+$text-color-soft: #77717e;
 
 $background-color-main: #ffffff;
-$background-color-secondary: #f5f5f5;
-$background-color-page: #f5f5f5;
-$background3: #e2e2e2;
-$background4: #cccccc;
+$background-color-secondary: #f8f7f5;
+$background-color-page: #f8f7f5;
+$background3: #ded9e5;
+$background4: #bcb2ca;
 
 // Typography
 $font-family-base: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
 $font-family-sans-serif: $font-family-base;
 
-// Shape
-$border-radius: 0.625rem;
-$border-radius-sm: 0.45rem;
-$border-radius-lg: 0.85rem;
-$border-radius-xl: 1.1rem;
-$btn-border-radius: 0.5rem;
-$btn-border-radius-sm: 0.42rem;
-$btn-border-radius-lg: 0.6rem;
+// Shape — strict square edges
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$border-radius-xl: 0;
+$btn-border-radius: 0;
+$btn-border-radius-sm: 0;
+$btn-border-radius-lg: 0;
 $btn-font-weight: 600;
 
 // Layout
