@@ -73,7 +73,7 @@ $this->pageTitle = Yii::t('UserModule.auth', 'Sign In');
 
                     <?php if ($signUpAllowed): ?>
                         <?= Button::light(Yii::t('UserModule.auth', 'Sign Up'))
-                            ->link(Url::to(['/user/auth/register']))
+                            ->link(Url::to(['/alumni/registration/index']))
                             ->cssClass('w-100 mt-2')
                             ->id('register-button')
                             ->pjax(false) ?>

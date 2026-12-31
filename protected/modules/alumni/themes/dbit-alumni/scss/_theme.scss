@@ -1342,7 +1342,8 @@ body.dbit-login-body {
 }
 
 .dbit-auth-panel {
-    #account-login-form {
+    #account-login-form,
+    #account-signup-form {
         .form-group {
             margin-bottom: 16px;
         }
@@ -1368,6 +1369,25 @@ body.dbit-login-body {
             height: 44px;
             border-radius: 0;
             font-weight: 700;
+        }
+    }
+
+    #account-signup-form {
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .help-block,
+        .invalid-feedback {
+            margin: 4px 0 0;
+            color: #b91c1c;
+            font-size: 0.74rem;
+        }
+
+        label {
+            margin-bottom: 4px;
+            font-size: 0.78rem;
+            font-weight: 600;
         }
     }
 

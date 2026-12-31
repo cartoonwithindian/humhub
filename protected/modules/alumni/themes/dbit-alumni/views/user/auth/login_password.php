@@ -105,7 +105,7 @@ $this->pageTitle = Yii::t('UserModule.auth', 'Sign In');
                     <div class="text-center mt-2">
                         <small>
                             <?= Yii::t('UserModule.auth', "Don't have an account?") ?>
-                            <?= Link::to(Yii::t('UserModule.auth', 'Sign Up'), ['/user/auth/register'])
+                            <?= Link::to(Yii::t('UserModule.auth', 'Sign Up'), ['/alumni/registration/index'])
                                 ->id('register-link')
                                 ->cssClass('link-accent')
                                 ->pjax(false) ?>
