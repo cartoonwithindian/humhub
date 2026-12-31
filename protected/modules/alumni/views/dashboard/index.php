@@ -69,18 +69,18 @@ $shareEmail = 'mailto:?subject=' . rawurlencode('Join the DBIT Alumni Portal')
     . '&body=' . rawurlencode($shareText . "\n\n" . $inviteUrl);
 
 $quickLinks = [
-    ['label' => 'Post', 'desc' => 'Share news with the community', 'icon' => 'fa-pencil-square-o', 'url' => '#dbit-community-composer', 'attr' => 'data-dbit-focus-composer'],
-    ['label' => 'Business Connect', 'desc' => 'Discover alumni ventures', 'icon' => 'fa-briefcase', 'url' => Url::to(['/alumni/business-connect'])],
-    ['label' => 'Mentorship', 'desc' => 'Guide or seek guidance', 'icon' => 'fa-handshake-o', 'url' => Url::to(['/alumni/mentorship'])],
-    ['label' => 'Events', 'desc' => 'Reunions and campus meets', 'icon' => 'fa-calendar', 'url' => Url::to(['/alumni/events'])],
-    ['label' => 'Jobs & Internships', 'desc' => 'Opportunities from alumni', 'icon' => 'fa-briefcase', 'url' => Url::to(['/alumni/jobs'])],
-    ['label' => 'Fund Raising', 'desc' => 'Give back to DBIT', 'icon' => 'fa-heart', 'url' => Url::to(['/alumni/contribute'])],
+    ['label' => 'Post', 'icon' => 'fa-pencil-square-o', 'url' => '#dbit-community-composer', 'attr' => 'data-dbit-focus-composer'],
+    ['label' => 'Business Connect', 'icon' => 'fa-briefcase', 'url' => Url::to(['/alumni/business-connect'])],
+    ['label' => 'Mentorship', 'icon' => 'fa-handshake-o', 'url' => Url::to(['/alumni/mentorship'])],
+    ['label' => 'Events', 'icon' => 'fa-calendar', 'url' => Url::to(['/alumni/events'])],
+    ['label' => 'Jobs & Internships', 'icon' => 'fa-briefcase', 'url' => Url::to(['/alumni/jobs'])],
+    ['label' => 'Fund Raising', 'icon' => 'fa-heart', 'url' => Url::to(['/alumni/contribute'])],
 ];
 
 $quickActions = [
     [
         'label' => 'Are you hiring?',
-        'desc' => 'Post a job and reach talented DBIT alumni.',
+        'desc' => 'Post a job.',
         'icon' => 'fa-briefcase',
         'cta' => 'Post a job',
         'modal' => [
@@ -96,14 +96,14 @@ $quickActions = [
     ],
     [
         'label' => 'Interested in mentorship?',
-        'desc' => 'Connect with mentors or guide the next generation.',
+        'desc' => 'Learn from others or guide someone forward.',
         'icon' => 'fa-handshake-o',
         'cta' => 'See mentors',
         'url' => Url::to(['/alumni/mentorship']),
     ],
     [
         'label' => 'Get your story published!',
-        'desc' => 'Inspire the community with your DBIT journey.',
+        'desc' => 'Share it on the Post.',
         'icon' => 'fa-newspaper-o',
         'cta' => 'Post now',
         'modal' => [
@@ -118,24 +118,24 @@ $quickActions = [
         ],
     ],
     [
-        'label' => 'Memories',
-        'desc' => 'Relive and share your favourite campus moments.',
+        'label' => 'Memories fade...',
+        'desc' => 'Help us keep them alive.',
         'icon' => 'fa-camera-retro',
         'cta' => 'Share photos',
         'url' => Url::to(['/alumni/memories']),
     ],
     [
         'label' => 'Birthdays',
-        'desc' => 'Celebrate batchmates marking their special day.',
+        'desc' => 'Show upcoming alumni birthdays.',
         'icon' => 'fa-birthday-cake',
         'cta' => 'Send wishes',
         'url' => Url::to(['/alumni/birthdays']),
     ],
     [
         'label' => 'Seeking networking opportunities?',
-        'desc' => 'Discover and connect with alumni across batches.',
+        'desc' => 'Find and connect with alumni.',
         'icon' => 'fa-users',
-        'cta' => 'Explore alumni connections',
+        'cta' => 'Check out',
         'url' => Url::to(['/alumni/directory/index']),
     ],
 ];
@@ -233,7 +233,7 @@ $kpiLabels = [
 
             <section class="dbit-card dbit-quicklinks-card">
                 <div class="dbit-card-head">
-                    <h2>Quick Links</h2>
+                    <h2>Quick links</h2>
                 </div>
                 <ul class="dbit-quicklinks">
                     <?php foreach ($quickLinks as $link): ?>
@@ -242,9 +242,7 @@ $kpiLabels = [
                                 <span class="dbit-quicklink-icon"><i class="fa <?= Html::encode($link['icon']) ?>" aria-hidden="true"></i></span>
                                 <span class="dbit-quicklink-copy">
                                     <strong><?= Html::encode($link['label']) ?></strong>
-                                    <small><?= Html::encode($link['desc']) ?></small>
                                 </span>
-                                <i class="fa fa-angle-right dbit-quicklink-arrow" aria-hidden="true"></i>
                             </a>
                         </li>
                     <?php endforeach; ?>
@@ -253,7 +251,7 @@ $kpiLabels = [
 
             <section class="dbit-card dbit-invite-card">
                 <div class="dbit-card-head">
-                    <h2>Invite your connections</h2>
+                    <h2>Invite your connections to join the community</h2>
                 </div>
                 <p class="dbit-muted">Share your invitation link and grow the DBIT alumni network.</p>
                 <div class="dbit-share-row">
@@ -272,16 +270,43 @@ $kpiLabels = [
 
         <div class="dbit-dashboard-main">
             <section class="dbit-card dbit-composer-card" id="dbit-community-composer" aria-labelledby="dbit-composer-heading">
-                <div class="dbit-card-head dbit-composer-head">
-                    <div>
-                        <span class="dbit-eyebrow">Welcome back, <?= Html::encode($firstName) ?></span>
-                        <h2 id="dbit-composer-heading">Community Composer</h2>
-                        <p class="dbit-muted mb-0">Share text, photos, videos or files with the DBIT community.</p>
+                <div class="dbit-composer-layout">
+                    <div class="dbit-composer-avatar">
+                        <?= UserImage::widget([
+                            'user' => $user,
+                            'width' => 52,
+                            'link' => false,
+                            'hideOnlineStatus' => true,
+                            'htmlOptions' => ['class' => 'dbit-composer-avatar-image'],
+                            'imageOptions' => ['alt' => $displayName],
+                        ]) ?>
                     </div>
-                    <span class="dbit-live-pill"><span></span> Live community</span>
-                </div>
-                <div class="dbit-composer-body">
-                    <?= PostForm::widget(['contentContainer' => $user]) ?>
+                    <div class="dbit-composer-main">
+                        <div class="dbit-composer-head">
+                            <div>
+                                <span class="dbit-eyebrow">Welcome back, <?= Html::encode($firstName) ?></span>
+                                <h2 id="dbit-composer-heading">Community Composer</h2>
+                                <p class="dbit-muted mb-0">Share text, photos, videos or files with the DBIT community.</p>
+                            </div>
+                        </div>
+                        <div class="dbit-composer-body">
+                            <?= PostForm::widget(['contentContainer' => $user]) ?>
+                        </div>
+                        <div class="dbit-composer-toolbar" role="group" aria-label="Post actions">
+                            <button type="button" class="dbit-composer-tool" data-dbit-composer-action="image">
+                                <i class="fa fa-camera" aria-hidden="true"></i><span>Photo</span>
+                            </button>
+                            <button type="button" class="dbit-composer-tool" data-dbit-composer-action="video">
+                                <i class="fa fa-video-camera" aria-hidden="true"></i><span>Video</span>
+                            </button>
+                            <button type="button" class="dbit-composer-tool" data-dbit-composer-action="file">
+                                <i class="fa fa-paperclip" aria-hidden="true"></i><span>File</span>
+                            </button>
+                            <button type="button" class="dbit-composer-tool" data-dbit-composer-action="more">
+                                <i class="fa fa-ellipsis-h" aria-hidden="true"></i><span>More options</span>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -290,7 +315,7 @@ $kpiLabels = [
                 <div class="dbit-digital-id-copy">
                     <span class="dbit-eyebrow">Your alumni identity</span>
                     <h2 id="dbit-digital-id-heading">Digital Alumni Card</h2>
-                    <p>View and download your official DBIT alumni identity card for campus events, chapters and alumni meets.</p>
+                    <p>Introducing DBIT Alumni Card. Claim your I-Card if not done yet.</p>
                     <div class="dbit-digital-id-meta">
                         <?php if ($isVerified): ?>
                             <span class="dbit-chip dbit-chip-verified"><i class="fa fa-check-circle" aria-hidden="true"></i> Verified Alumni</span>
@@ -302,7 +327,7 @@ $kpiLabels = [
                         <?php endif; ?>
                     </div>
                 </div>
-                <?= Html::a('<i class="fa fa-id-card-o" aria-hidden="true"></i> Get I-Card', ['/alumni/digital-id'], ['class' => 'dbit-btn dbit-id-banner-btn']) ?>
+                <?= Html::a('<i class="fa fa-id-card-o" aria-hidden="true"></i> GET I-CARD', ['/alumni/digital-id'], ['class' => 'dbit-btn dbit-id-banner-btn']) ?>
             </section>
 
             <section class="dbit-quick-actions-section" aria-labelledby="dbit-quick-actions-heading">

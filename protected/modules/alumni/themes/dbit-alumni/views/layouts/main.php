@@ -21,6 +21,16 @@ $route = str_starts_with($route, 'alumni/portal/')
     : $route;
 $isLoggedIn = !Yii::$app->user->isGuest;
 $unreadMessages = $isLoggedIn ? Message::unreadCount((int) Yii::$app->user->id) : 0;
+$canCreateSpace = $isLoggedIn && (
+    Yii::$app->user->permissionmanager->can(new \humhub\modules\space\permissions\CreatePublicSpace())
+    || Yii::$app->user->permissionmanager->can(new \humhub\modules\space\permissions\CreatePrivateSpace())
+);
+$spaceNavItems = [
+    ['Spaces Directory', ['/space/spaces'], 'fa-dot-circle-o', 'space/spaces'],
+];
+if ($canCreateSpace) {
+    $spaceNavItems[] = ['Create a Space', ['/space/create/create'], 'fa-plus-circle', 'space/create/create'];
+}
 
 $navGroups = [
     [
@@ -116,6 +126,11 @@ $navGroups = [
             ['Reach Out To Us', ['/alumni/contact'], 'fa-paper-plane', 'alumni/contact'],
             ['About DBIT Alumni Portal', ['/alumni/about'], 'fa-info-circle', 'alumni/about'],
         ],
+    ],
+    [
+        'id' => 'spaces',
+        'label' => 'SPACES',
+        'items' => $spaceNavItems,
     ],
 ];
 
@@ -342,17 +357,22 @@ if ($route === 'alumni/dashboard/index') {
 
         <?php if ($isLoggedIn && $route === 'alumni/dashboard/index'): ?>
             <aside class="dbit-feedback-widget" data-dbit-feedback-widget aria-label="Portal feedback">
-                <button type="button" class="dbit-feedback-close" data-dbit-feedback-close aria-label="Close feedback invitation">
-                    <i class="fa fa-times" aria-hidden="true"></i>
+                <button type="button" class="dbit-feedback-toggle" data-dbit-feedback-toggle aria-expanded="false" aria-controls="dbitFeedbackPanel">
+                    <i class="fa fa-comment-o" aria-hidden="true"></i><span>Feedback</span>
                 </button>
-                <span class="dbit-feedback-icon" aria-hidden="true"><i class="fa fa-comment-o"></i></span>
-                <div class="dbit-feedback-copy">
-                    <strong>We'd love your feedback</strong>
-                    <span>Help us improve the DBIT Alumni Portal.</span>
+                <div class="dbit-feedback-panel" id="dbitFeedbackPanel">
+                    <button type="button" class="dbit-feedback-close" data-dbit-feedback-close aria-label="Close feedback invitation">
+                        <i class="fa fa-times" aria-hidden="true"></i>
+                    </button>
+                    <span class="dbit-feedback-icon" aria-hidden="true"><i class="fa fa-comment-o"></i></span>
+                    <div class="dbit-feedback-copy">
+                        <strong>We'd love your feedback</strong>
+                        <span>Help us improve the DBIT Alumni Portal.</span>
+                    </div>
+                    <a class="dbit-btn dbit-btn-accent dbit-btn-sm" href="<?= Html::encode(Url::to(['/alumni/contact'])) ?>">
+                        Continue <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                    </a>
                 </div>
-                <a class="dbit-btn dbit-btn-accent dbit-btn-sm" href="<?= Html::encode(Url::to(['/alumni/contact'])) ?>">
-                    Continue <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                </a>
             </aside>
         <?php endif; ?>
 

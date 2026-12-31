@@ -337,6 +337,74 @@
         });
     }
 
+    function initComposerToolbar() {
+        var body = document.getElementById('contentFormBody');
+        if (!body) {
+            return;
+        }
+
+        var editor = body.querySelector('.ProseMirror');
+
+        var expandComposer = function () {
+            var options = body.querySelector('.contentForm_options');
+            if (editor && document.activeElement !== editor) {
+                editor.focus();
+            }
+            body.classList.add('contentForm-expanded');
+            if (options) {
+                options.classList.remove('d-none');
+            }
+        };
+
+        document.querySelectorAll('[data-dbit-composer-action]').forEach(function (button) {
+            button.addEventListener('click', function (event) {
+                event.preventDefault();
+                var action = button.getAttribute('data-dbit-composer-action');
+                expandComposer();
+
+                if (action === 'more') {
+                    window.setTimeout(function () {
+                        var toggle = body.querySelector('.contentForm_options .nav-pills .dropdown-toggle');
+                        if (!toggle) {
+                            return;
+                        }
+                        if (window.bootstrap && window.bootstrap.Dropdown) {
+                            window.bootstrap.Dropdown.getOrCreateInstance(toggle).show();
+                        } else {
+                            toggle.click();
+                        }
+                    }, 120);
+                    return;
+                }
+
+                if (action === 'file') {
+                    var fileInput = document.getElementById('contentFormFiles');
+                    if (fileInput) {
+                        fileInput.click();
+                    }
+                    return;
+                }
+
+                var type = action === 'image' ? 'image/*' : 'video/*';
+                var uploadItem = null;
+                body.querySelectorAll('[data-action-click="file.uploadByType"]').forEach(function (item) {
+                    var params = item.getAttribute('data-action-params') || '';
+                    if (params.indexOf(type.replace('/*', '')) !== -1) {
+                        uploadItem = item;
+                    }
+                });
+                if (uploadItem) {
+                    uploadItem.click();
+                } else {
+                    var fallbackInput = document.getElementById('contentFormFiles');
+                    if (fallbackInput) {
+                        fallbackInput.click();
+                    }
+                }
+            });
+        });
+    }
+
     function initFeedbackWidget() {
         var widget = document.querySelector('[data-dbit-feedback-widget]');
         if (!widget) {
@@ -351,10 +419,26 @@
             // Storage can be unavailable in private browsing contexts.
         }
         var close = widget.querySelector('[data-dbit-feedback-close]');
+        var toggle = widget.querySelector('[data-dbit-feedback-toggle]');
+        if (toggle) {
+            toggle.addEventListener('click', function (event) {
+                event.preventDefault();
+                widget.classList.add('is-open');
+                toggle.setAttribute('aria-expanded', 'true');
+                var continueLink = widget.querySelector('.dbit-feedback-panel .dbit-btn');
+                if (continueLink) {
+                    continueLink.focus();
+                }
+            });
+        }
         if (close) {
             close.addEventListener('click', function (event) {
                 event.preventDefault();
                 widget.hidden = true;
+                widget.classList.remove('is-open');
+                if (toggle) {
+                    toggle.setAttribute('aria-expanded', 'false');
+                }
                 try {
                     window.localStorage.setItem(storageKey, '1');
                 } catch (err) {
@@ -362,6 +446,15 @@
                 }
             });
         }
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && widget.classList.contains('is-open')) {
+                widget.classList.remove('is-open');
+                if (toggle) {
+                    toggle.setAttribute('aria-expanded', 'false');
+                    toggle.focus();
+                }
+            }
+        });
     }
 
     function init() {
@@ -376,6 +469,7 @@
         initChatScroll();
         initBackToTop();
         initPrint();
+        initComposerToolbar();
         initFeedbackWidget();
     }
 
