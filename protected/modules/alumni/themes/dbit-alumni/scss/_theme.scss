@@ -2,6 +2,8 @@
 // Loaded after the HumHub core theme so these rules define the branded header,
 // red primary navigation, secondary navy accents, mobile drawer, footer and authentication screens.
 
+$dbit-header-message-icon: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%20512%20512%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22none%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%20preserveAspectRatio%3D%22xMidYMid%20meet%22%3E%3Cpath%20d%3D%22M172%20132V96C172%2076%20185%2066%20203%2066H457C477%2066%20488%2080%20488%2098V348C488%20368%20475%20381%20457%20381H422%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M172%20132H391C411%20132%20422%20145%20422%20164V414C422%20434%20410%20446%20391%20446H24%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M24%20446C71%20446%20106%20410%20106%20363V164C106%20145%20119%20132%20138%20132H172%22%20stroke%3D%22%23000%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E");
+
 :root {
     --dbit-navy: #07294d;
     --dbit-navy-2: #0b355f;
@@ -259,6 +261,7 @@ a:focus {
         }
 
         #icon-messages {
+            --dbit-header-msg-logo-size: 18px;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -271,19 +274,24 @@ a:focus {
             color: var(--dbit-accent) !important;
             text-decoration: none;
 
-            .dbit-header-msg-logo {
+            i {
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
-                width: 18px;
-                height: 18px;
+                width: var(--dbit-header-msg-logo-size);
+                height: var(--dbit-header-msg-logo-size);
                 color: var(--dbit-accent);
-            }
+                font-size: 0;
 
-            .dbit-header-msg-logo svg {
-                display: block;
-                width: 100%;
-                height: 100%;
+                &::before {
+                    display: block;
+                    width: 100%;
+                    height: 100%;
+                    background-color: currentColor;
+                    content: "";
+                    -webkit-mask: $dbit-header-message-icon no-repeat center / contain;
+                    mask: $dbit-header-message-icon no-repeat center / contain;
+                }
             }
 
             &:hover,
@@ -1418,6 +1426,12 @@ body.dbit-login-body {
 
         .dbit-header-tagline span {
             font-size: 0.84rem;
+        }
+
+        .notifications #icon-messages {
+            --dbit-header-msg-logo-size: 17px;
+            width: 38px;
+            height: 38px;
         }
     }
 

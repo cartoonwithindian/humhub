@@ -20,7 +20,6 @@ class NotificationArea extends BaseNotificationArea
 
         foreach ($this->widgets as &$widget) {
             if (($widget[0] ?? null) === NotificationInbox::class) {
-                $widget[0] = MessagesInbox::class;
                 $widget[2]['sortOrder'] = 5;
             }
         }
