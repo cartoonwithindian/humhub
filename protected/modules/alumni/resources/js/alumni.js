@@ -153,7 +153,7 @@
                     return;
                 }
                 var done = function () {
-                    showToast('Invite link copied to clipboard.');
+                    showToast(button.getAttribute('data-dbit-copy-message') || 'Invite link copied to clipboard.');
                     var label = button.querySelector('span');
                     var original = label ? label.textContent : '';
                     if (button.classList.contains('dbit-share-btn')) {
@@ -337,6 +337,33 @@
         });
     }
 
+    function initFeedbackWidget() {
+        var widget = document.querySelector('[data-dbit-feedback-widget]');
+        if (!widget) {
+            return;
+        }
+        var storageKey = 'dbitFeedbackDismissed';
+        try {
+            if (window.localStorage.getItem(storageKey) === '1') {
+                widget.hidden = true;
+            }
+        } catch (err) {
+            // Storage can be unavailable in private browsing contexts.
+        }
+        var close = widget.querySelector('[data-dbit-feedback-close]');
+        if (close) {
+            close.addEventListener('click', function (event) {
+                event.preventDefault();
+                widget.hidden = true;
+                try {
+                    window.localStorage.setItem(storageKey, '1');
+                } catch (err) {
+                    // Ignore storage failures; the widget still hides for this page view.
+                }
+            });
+        }
+    }
+
     function init() {
         initPrimaryNav();
         initMobileMenu();
@@ -349,6 +376,7 @@
         initChatScroll();
         initBackToTop();
         initPrint();
+        initFeedbackWidget();
     }
 
     if (document.readyState === 'loading') {

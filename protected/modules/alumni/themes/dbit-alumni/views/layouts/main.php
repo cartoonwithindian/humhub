@@ -134,6 +134,11 @@ $isItemActive = static function (array $item) use ($route): bool {
 };
 
 $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
+$bodyClasses = DeviceDetectorHelper::getBodyClasses();
+$bodyClasses[] = 'dbit-body';
+if ($route === 'alumni/dashboard/index') {
+    $bodyClasses[] = 'dbit-dashboard-body';
+}
 ?>
 <?php $this->beginPage() ?>
 <!DOCTYPE html>
@@ -142,12 +147,12 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
         <title><?= Html::encode($this->pageTitle) ?></title>
         <meta charset="<?= Yii::$app->charset ?>">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="theme-color" content="#0B2468">
+        <meta name="theme-color" content="#E94B0B">
         <?php $this->head() ?>
         <?= $this->render('head') ?>
     </head>
 
-    <?= Html::beginTag('body', ['class' => array_merge(DeviceDetectorHelper::getBodyClasses(), ['dbit-body'])]) ?>
+    <?= Html::beginTag('body', ['class' => $bodyClasses]) ?>
         <?php $this->beginBody() ?>
 
         <a class="dbit-skip-link" href="#main-content">Skip to main content</a>
@@ -165,7 +170,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                 </div>
 
                 <div class="dbit-header-tagline">
-                    <span>Delhi Institute of Technology</span>
+                    <span>Don Bosco Institute of Technology</span>
                     <small>Alumni Network</small>
                 </div>
 
@@ -248,7 +253,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                 <?php if (!$isLoggedIn): ?>
                     <a class="dbit-btn dbit-btn-accent dbit-btn-block" href="<?= Html::encode(Url::to(['/user/auth/login'])) ?>"><i class="fa fa-sign-in" aria-hidden="true"></i> Sign In</a>
                 <?php else: ?>
-                    <a class="dbit-btn dbit-btn-navy dbit-btn-block" href="<?= Html::encode(Url::to(['/alumni/dashboard/index'])) ?>"><i class="fa fa-th-large" aria-hidden="true"></i> My Dashboard</a>
+                    <a class="dbit-btn dbit-btn-accent dbit-btn-block" href="<?= Html::encode(Url::to(['/alumni/dashboard/index'])) ?>"><i class="fa fa-th-large" aria-hidden="true"></i> My Dashboard</a>
                 <?php endif; ?>
                 <form class="dbit-mobile-search" method="get" action="<?= Html::encode(Url::to(['/alumni/directory/index'])) ?>" role="search">
                     <input type="hidden" name="r" value="alumni/directory/index">
@@ -287,7 +292,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                             <span>DBIT</span>
                             <small>Alumni Portal</small>
                         </a>
-                        <p>Delhi Institute of Technology's official alumni community — connecting graduates, students and faculty for life.</p>
+                        <p>Don Bosco Institute of Technology's official alumni community — connecting graduates, students and faculty for life.</p>
                     </div>
                     <div class="dbit-footer-col">
                         <h2>Explore</h2>
@@ -323,7 +328,7 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
                     </div>
                 </div>
                 <div class="dbit-footer-bottom">
-                    <span>&copy; <?= date('Y') ?> DBIT Alumni Portal. Delhi Institute of Technology.</span>
+                    <span>&copy; <?= date('Y') ?> DBIT Alumni Portal. Don Bosco Institute of Technology.</span>
                     <span>Built for the DBIT alumni community.</span>
                 </div>
             </div>
@@ -334,6 +339,22 @@ $searchUrl = Url::to(['/alumni/directory/index']) . '#directory-search';
         </button>
 
         <div class="dbit-toast" id="dbitToast" role="status" aria-live="polite" hidden></div>
+
+        <?php if ($isLoggedIn && $route === 'alumni/dashboard/index'): ?>
+            <aside class="dbit-feedback-widget" data-dbit-feedback-widget aria-label="Portal feedback">
+                <button type="button" class="dbit-feedback-close" data-dbit-feedback-close aria-label="Close feedback invitation">
+                    <i class="fa fa-times" aria-hidden="true"></i>
+                </button>
+                <span class="dbit-feedback-icon" aria-hidden="true"><i class="fa fa-comment-o"></i></span>
+                <div class="dbit-feedback-copy">
+                    <strong>We'd love your feedback</strong>
+                    <span>Help us improve the DBIT Alumni Portal.</span>
+                </div>
+                <a class="dbit-btn dbit-btn-accent dbit-btn-sm" href="<?= Html::encode(Url::to(['/alumni/contact'])) ?>">
+                    Continue <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </aside>
+        <?php endif; ?>
 
         <?php $this->endBody() ?>
     <?= Html::endTag('body') ?>

@@ -38,7 +38,7 @@ $idNumber = 'DBIT-' . str_pad((string) (int) $user->id, 6, '0', STR_PAD_LEFT);
                 <span class="dbit-id-logo"><i class="fa fa-graduation-cap" aria-hidden="true"></i></span>
                 <div>
                     <strong>DBIT</strong>
-                    <span>Delhi Institute of Technology</span>
+                    <span>Don Bosco Institute of Technology</span>
                 </div>
                 <em>Alumni Digital ID</em>
             </div>

@@ -49,7 +49,7 @@ $helpTopics = [
             </nav>
             <span class="dbit-eyebrow">DBIT Alumni Portal</span>
             <h1><?= Html::encode($pageTitle) ?></h1>
-            <p>Delhi Institute of Technology — connecting alumni, students, faculty and friends for life.</p>
+            <p>Don Bosco Institute of Technology — connecting alumni, students, faculty and friends for life.</p>
         </div>
     </header>
 
@@ -74,7 +74,7 @@ $helpTopics = [
                 <section class="dbit-card dbit-prose">
                     <span class="dbit-eyebrow">Our purpose</span>
                     <h2>A lifelong home for the DBIT community</h2>
-                    <p>The DBIT Alumni Portal brings together graduates, students, faculty and friends of Delhi Institute of Technology on one trusted platform. It is designed to help you reconnect with batchmates, grow your professional network, mentor the next generation and stay close to campus life.</p>
+                    <p>The DBIT Alumni Portal brings together graduates, students, faculty and friends of Don Bosco Institute of Technology on one trusted platform. It is designed to help you reconnect with batchmates, grow your professional network, mentor the next generation and stay close to campus life.</p>
                     <div class="dbit-feature-grid">
                         <div><i class="fa fa-users" aria-hidden="true"></i><h3>Reconnect</h3><p>Find batchmates by year, course, city, chapter and workplace.</p></div>
                         <div><i class="fa fa-handshake-o" aria-hidden="true"></i><h3>Collaborate</h3><p>Exchange opportunities, mentorship, ideas and business connections.</p></div>
@@ -127,8 +127,8 @@ $helpTopics = [
             <?php elseif ($slug === 'college'): ?>
                 <section class="dbit-card dbit-prose">
                     <span class="dbit-eyebrow">Our institution</span>
-                    <h2>Delhi Institute of Technology</h2>
-                    <p>Delhi Institute of Technology (DBIT) is committed to nurturing technically strong, socially responsible and industry-ready professionals. The alumni community carries that mission forward through mentorship, innovation and service.</p>
+                    <h2>Don Bosco Institute of Technology</h2>
+                    <p>Don Bosco Institute of Technology (DBIT) is committed to nurturing technically strong, socially responsible and industry-ready professionals. The alumni community carries that mission forward through mentorship, innovation and service.</p>
                     <h3>Legacy of excellence</h3>
                     <p>From classrooms and laboratories to startups, boardrooms, public service and research, DBIT graduates continue to make a meaningful impact across sectors and geographies.</p>
                     <div class="dbit-quote-card">
@@ -143,7 +143,7 @@ $helpTopics = [
                     <p>Dear alumni, students and friends,</p>
                     <p>It gives me immense pride to see the DBIT family grow across the world. Your achievements reflect the values and foundation you received on campus, and your willingness to give back strengthens the institution for generations to come.</p>
                     <p>This portal is a shared space to reconnect, exchange ideas and create opportunities for one another. I invite every member of our community to join, participate and contribute.</p>
-                    <p class="dbit-signoff">Warm regards,<br><strong>Chairman</strong><br>Delhi Institute of Technology</p>
+                    <p class="dbit-signoff">Warm regards,<br><strong>Chairman</strong><br>Don Bosco Institute of Technology</p>
                 </section>
             <?php elseif ($slug === 'principal'): ?>
                 <section class="dbit-card dbit-prose">
@@ -152,7 +152,7 @@ $helpTopics = [
                     <p>Dear alumni,</p>
                     <p>Our alumni are our proudest ambassadors. The curiosity and commitment you demonstrated at DBIT continue to shape your careers and communities. I encourage you to share your experiences with students and fellow graduates through mentorship, talks and internships.</p>
                     <p>We look forward to welcoming you back to campus and working together through the DBIT Alumni Portal.</p>
-                    <p class="dbit-signoff">With best wishes,<br><strong>Principal</strong><br>Delhi Institute of Technology</p>
+                    <p class="dbit-signoff">With best wishes,<br><strong>Principal</strong><br>Don Bosco Institute of Technology</p>
                 </section>
             <?php elseif ($slug === 'help'): ?>
                 <section class="dbit-card dbit-prose">
@@ -197,7 +197,7 @@ $helpTopics = [
                                 <strong>Use the contact form after signing in</strong>
                             <?php endif; ?>
                         </div>
-                        <div><i class="fa fa-university" aria-hidden="true"></i><span>Institution</span><strong>Delhi Institute of Technology</strong></div>
+                        <div><i class="fa fa-university" aria-hidden="true"></i><span>Institution</span><strong>Don Bosco Institute of Technology</strong></div>
                     </div>
                     <?php if (!$isGuest && !empty($contactEmail)): ?>
                         <a class="dbit-btn dbit-btn-accent" href="mailto:<?= Html::encode($contactEmail) ?>?subject=<?= rawurlencode('DBIT Alumni Portal Enquiry') ?>"><i class="fa fa-paper-plane" aria-hidden="true"></i> Email the Portal Team</a>
