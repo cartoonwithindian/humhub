@@ -1,0 +1,2481 @@
+/* ==========================================================================
+   DBIT Alumni Portal — Dashboard experience
+   Deep purple #3A0066 · Violet #6A1B9A · Warm ivory #FFF8EB · Gold #D4A017
+   Loaded after alumni.css so the refreshed visual language can override the
+   legacy dashboard rules without touching unrelated portal screens.
+   ========================================================================== */
+
+@font-face {
+    font-family: "Merriweather";
+    src: url("../fonts/merriweather-normal-var.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 300 900;
+    font-stretch: 100%;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/inter-normal-var.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+:root {
+    --dbit-primary: #3a0066;
+    --dbit-primary-dark: #280046;
+    --dbit-primary-deeper: #1f0036;
+    --dbit-violet: #6a1b9a;
+    --dbit-violet-soft: #f4ecfa;
+    --dbit-gold: #d4a017;
+    --dbit-gold-dark: #946b08;
+    --dbit-gold-soft: #fbf1d7;
+    --dbit-background: #fff8eb;
+    --dbit-surface: #fffdf9;
+    --dbit-surface-soft: #fffaf2;
+    --dbit-text: #2a1733;
+    --dbit-muted: #71657a;
+    --dbit-border: #ecdfc9;
+    --dbit-border-strong: #d9c8ad;
+    --dbit-success: #1e8e5a;
+    --dbit-success-soft: #eaf6ef;
+    --dbit-shadow-sm: 0 1px 3px rgba(58, 0, 102, 0.05);
+    --dbit-shadow: 0 4px 14px rgba(58, 0, 102, 0.06);
+    --dbit-shadow-hover: 0 12px 26px rgba(58, 0, 102, 0.11);
+    --dbit-shadow-lg: 0 18px 44px rgba(38, 0, 74, 0.18);
+    --dbit-transition: 180ms ease;
+    --dbit-radius-sm: 10px;
+    --dbit-radius: 14px;
+    --dbit-radius-lg: 20px;
+    --dbit-font-heading: "Merriweather", Georgia, "Times New Roman", serif;
+    --dbit-font-body: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --dbit-container: 1320px;
+}
+
+html body.dbit-body,
+html body.dbit-dashboard-body,
+body.dbit-dashboard-body .dbit-dashboard-page {
+    --dbit-primary: #3a0066;
+    --dbit-primary-dark: #280046;
+    --dbit-primary-deeper: #1f0036;
+    --dbit-violet: #6a1b9a;
+    --dbit-violet-soft: #f4ecfa;
+    --dbit-gold: #d4a017;
+    --dbit-gold-dark: #946b08;
+    --dbit-gold-soft: #fbf1d7;
+    --dbit-background: #fff8eb;
+    --dbit-surface: #fffdf9;
+    --dbit-surface-soft: #fffaf2;
+    --dbit-text: #2a1733;
+    --dbit-muted: #71657a;
+    --dbit-border: #ecdfc9;
+    --dbit-border-strong: #d9c8ad;
+    --dbit-success: #1e8e5a;
+    --dbit-success-soft: #eaf6ef;
+    --dbit-navy: var(--dbit-primary);
+    --dbit-navy-2: var(--dbit-primary-dark);
+    --dbit-navy-dark: var(--dbit-primary-dark);
+    --dbit-navy-soft: var(--dbit-violet-soft);
+    --dbit-bg: var(--dbit-background);
+    --dbit-card: var(--dbit-surface);
+    --dbit-accent: var(--dbit-primary);
+    --dbit-accent-dark: var(--dbit-primary-dark);
+    --dbit-accent-soft: var(--dbit-violet-soft);
+}
+
+/* --------------------------------------------------------------------------
+   Shell
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body {
+    background: var(--dbit-background);
+    color: var(--dbit-text);
+    font-family: var(--dbit-font-body);
+}
+
+body.dbit-dashboard-body .dbit-main {
+    padding: 28px 0 64px;
+}
+
+body.dbit-dashboard-body .alumni-module {
+    width: 100%;
+    max-width: 1320px;
+    padding-right: 24px;
+    padding-left: 24px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    color: var(--dbit-text);
+    font-family: var(--dbit-font-body);
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page h1,
+body.dbit-dashboard-body .dbit-dashboard-page h2,
+body.dbit-dashboard-body .dbit-dashboard-page h3,
+body.dbit-dashboard-body .dbit-modal h2,
+body.dbit-dashboard-body .dbit-modal .modal-title {
+    font-family: var(--dbit-font-heading);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page button,
+body.dbit-dashboard-body .dbit-dashboard-page input,
+body.dbit-dashboard-body .dbit-dashboard-page select,
+body.dbit-dashboard-body .dbit-dashboard-page textarea,
+body.dbit-dashboard-body .dbit-modal button,
+body.dbit-dashboard-body .dbit-modal input,
+body.dbit-dashboard-body .dbit-modal textarea {
+    font-family: var(--dbit-font-body);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page a:focus-visible,
+body.dbit-dashboard-body .dbit-dashboard-page button:focus-visible,
+body.dbit-dashboard-body .dbit-modal a:focus-visible,
+body.dbit-dashboard-body .dbit-modal button:focus-visible {
+    outline: 2px solid var(--dbit-gold);
+    outline-offset: 2px;
+}
+
+body.dbit-dashboard-body .dbit-eyebrow,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--dbit-gold-dark);
+    font-family: var(--dbit-font-body);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-link {
+    color: var(--dbit-primary) !important;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-link i {
+    margin-left: 4px;
+    font-size: 0.7rem;
+    transition: transform var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-link:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-link:focus {
+    color: var(--dbit-gold-dark) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-link:hover i {
+    transform: translateX(3px);
+}
+
+/* Shared buttons */
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn,
+body.dbit-dashboard-body .dbit-modal .dbit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 17px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-family: var(--dbit-font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 0.005em;
+    text-align: center;
+    text-decoration: none !important;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color var(--dbit-transition), border-color var(--dbit-transition), color var(--dbit-transition), box-shadow var(--dbit-transition), transform var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn i,
+body.dbit-dashboard-body .dbit-modal .dbit-btn i {
+    font-size: 0.82em;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-accent,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-navy,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-accent {
+    border-color: var(--dbit-primary);
+    background: var(--dbit-primary);
+    color: #ffffff !important;
+    box-shadow: 0 6px 14px rgba(58, 0, 102, 0.16);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-accent:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-accent:focus,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-navy:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-navy:focus,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-accent:hover,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-accent:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-primary-dark);
+    color: #ffffff !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-outline,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-outline {
+    border-color: var(--dbit-primary);
+    background: var(--dbit-surface);
+    color: var(--dbit-primary) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-outline:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-outline:focus,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-outline:hover,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-outline:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-light,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-light {
+    border-color: var(--dbit-border-strong);
+    background: var(--dbit-background);
+    color: var(--dbit-text) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-light:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-light:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-gold-soft);
+    color: var(--dbit-primary) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-gold {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-gold);
+    color: #2a1733 !important;
+    box-shadow: 0 8px 18px rgba(163, 113, 7, 0.28);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-gold:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-gold:focus {
+    border-color: #f0c65a;
+    background: #e2ad27;
+    color: #1f0036 !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-ghost-light {
+    border-color: rgba(255, 248, 235, 0.42);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff8eb !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-ghost-light:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-ghost-light:focus {
+    border-color: var(--dbit-gold);
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn-sm,
+body.dbit-dashboard-body .dbit-modal .dbit-btn-sm {
+    min-height: 34px;
+    padding: 0 13px;
+    border-radius: 8px;
+    font-size: 0.74rem;
+}
+
+/* --------------------------------------------------------------------------
+   Dashboard layout
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-layout {
+    display: grid;
+    grid-template-columns: 304px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-main {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-card {
+    position: relative;
+    border: 1px solid var(--dbit-border);
+    border-radius: 16px;
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-card-head h2 {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-card-head p,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-muted {
+    color: var(--dbit-muted) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Profile sidebar
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-card {
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border);
+    border-radius: 16px;
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-cover {
+    position: relative;
+    height: 118px;
+    min-height: 118px;
+    overflow: hidden;
+    border-bottom: 3px solid var(--dbit-gold);
+    background-color: var(--dbit-primary);
+    background-image:
+        linear-gradient(180deg, rgba(31, 0, 54, 0.02) 0%, rgba(31, 0, 54, 0.42) 100%),
+        url("../img/dbit/campus-cover.png");
+    background-repeat: no-repeat;
+    background-position: center 42%;
+    background-size: cover;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-cover::after {
+    display: none;
+    content: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-cover-mark {
+    display: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-body {
+    padding: 0 20px 20px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-avatar-wrap {
+    position: relative;
+    z-index: 1;
+    margin-top: -46px;
+    margin-bottom: 10px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-avatar img {
+    display: block;
+    width: 92px !important;
+    height: 92px !important;
+    border: 4px solid #ffffff !important;
+    border-radius: 50% !important;
+    background: var(--dbit-violet-soft);
+    box-shadow: 0 10px 24px rgba(58, 0, 102, 0.24);
+    object-fit: cover;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-name {
+    margin: 0 0 2px;
+    color: var(--dbit-primary);
+    font-family: var(--dbit-font-heading);
+    font-size: 1.34rem;
+    font-weight: 800;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-handle {
+    margin: 0 0 8px;
+    color: var(--dbit-muted);
+    font-size: 0.76rem;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-role {
+    margin: 0 0 11px;
+    color: #584a66;
+    font-size: 0.81rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 9px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 999px;
+    background: var(--dbit-background);
+    color: var(--dbit-text);
+    font-size: 0.61rem;
+    font-weight: 700;
+    letter-spacing: 0.055em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-chip-role {
+    border-color: #e3d2f0;
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-chip-verified {
+    border-color: #c3e3d2;
+    background: var(--dbit-success-soft);
+    color: var(--dbit-success);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-chip-pending {
+    border-color: #ecd6a8;
+    background: var(--dbit-gold-soft);
+    color: #7a5510;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-chip-danger {
+    border-color: #f0c2bd;
+    background: #fdf1f0;
+    color: #9f1d16;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0 0 15px;
+    padding: 0;
+    list-style: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-details li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #584a66;
+    font-size: 0.79rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-details i {
+    flex: 0 0 15px;
+    margin-top: 2px;
+    color: var(--dbit-gold-dark);
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-progress {
+    margin-bottom: 15px;
+    padding: 12px 13px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 12px;
+    background: #fdf8ef;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-progress-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    color: var(--dbit-primary);
+    font-size: 0.71rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-progress-head strong {
+    color: var(--dbit-primary);
+    font-size: 0.76rem;
+    font-weight: 800;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-progress-track {
+    height: 7px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #eadfcd;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-progress-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--dbit-primary) 0%, var(--dbit-violet) 72%, var(--dbit-gold) 100%);
+    transition: width 400ms ease;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-progress-status {
+    margin: 6px 0 0;
+    color: var(--dbit-muted);
+    font-size: 0.67rem;
+    font-weight: 600;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions .dbit-btn {
+    flex: 1 1 0;
+    min-height: 38px;
+    padding: 0 10px;
+    border-radius: 10px;
+    font-size: 0.76rem;
+    box-shadow: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions .dbit-btn-accent {
+    box-shadow: 0 6px 14px rgba(58, 0, 102, 0.16);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border);
+    border-radius: 12px;
+    background: var(--dbit-border);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 10px 4px;
+    background: var(--dbit-surface);
+    color: var(--dbit-muted) !important;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats a:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats a:focus {
+    background: var(--dbit-violet-soft);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats strong {
+    color: var(--dbit-primary);
+    font-size: 1.05rem;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats span {
+    color: var(--dbit-muted);
+    font-size: 0.64rem;
+    font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   Quick links
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks-card {
+    padding: 18px 16px 12px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks-card .dbit-card-head {
+    margin-bottom: 8px;
+    padding: 0 4px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks li {
+    margin: 0;
+    padding: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr) 16px;
+    align-items: center;
+    column-gap: 12px;
+    min-height: 0;
+    padding: 10px 8px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--dbit-text) !important;
+    font-family: var(--dbit-font-body);
+    font-size: 0.84rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-decoration: none !important;
+    transition: background-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:focus {
+    padding-left: 8px;
+    border-color: transparent;
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary);
+    font-size: 14px;
+    transition: background-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:hover .dbit-quicklink-icon,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:focus .dbit-quicklink-icon {
+    background: var(--dbit-primary);
+    color: #ffffff;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-copy strong {
+    color: inherit;
+    font-size: 0.83rem;
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-desc {
+    color: var(--dbit-muted);
+    font-size: 0.71rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: end;
+    color: #b6a28a;
+    font-size: 17px;
+    transition: transform var(--dbit-transition), color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:hover .dbit-quicklink-arrow,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:focus .dbit-quicklink-arrow {
+    color: var(--dbit-primary);
+    transform: translateX(2px);
+}
+
+/* --------------------------------------------------------------------------
+   Invite card
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-invite-card {
+    padding: 18px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-invite-card .dbit-card-head {
+    margin-bottom: 8px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-invite-card .dbit-card-head h2 {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-invite-card > p {
+    margin: 0 0 13px;
+    color: var(--dbit-muted);
+    font-size: 0.78rem;
+    line-height: 1.55;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-row {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 11px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-btn {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 10px;
+    background: var(--dbit-surface);
+    color: var(--dbit-muted) !important;
+    font-size: 14px;
+    transition: border-color var(--dbit-transition), background-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-btn:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-btn:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-gold-soft);
+    color: var(--dbit-primary) !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-copy-btn {
+    width: 100%;
+    min-height: 38px;
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   Welcome banner
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 30px 32px;
+    overflow: hidden;
+    border: 1px solid rgba(212, 160, 23, 0.38);
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 88% 10%, rgba(212, 160, 23, 0.24), transparent 42%),
+        radial-gradient(circle at 8% 100%, rgba(106, 27, 154, 0.55), transparent 52%),
+        linear-gradient(120deg, #25003f 0%, #3a0066 48%, #5a148c 100%);
+    color: #fff8eb;
+    box-shadow: 0 18px 40px rgba(31, 0, 54, 0.22);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner::before {
+    content: "";
+    position: absolute;
+    right: -72px;
+    bottom: -128px;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+    box-shadow: 0 0 0 34px rgba(255, 255, 255, 0.03);
+    pointer-events: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-copy {
+    position: relative;
+    z-index: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 600px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #f2c65c;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 1px;
+    background: currentColor;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner h1 {
+    margin: 11px 0 9px;
+    color: #ffffff;
+    font-family: var(--dbit-font-heading);
+    font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner p {
+    max-width: 52ch;
+    margin: 0;
+    color: rgba(255, 248, 235, 0.84);
+    font-size: 0.86rem;
+    line-height: 1.62;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-actions .dbit-btn {
+    min-height: 42px;
+    padding: 0 18px;
+    border-radius: 10px;
+    font-size: 0.81rem;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art {
+    position: relative;
+    z-index: 1;
+    flex: 0 0 auto;
+    width: 260px;
+    max-width: 36%;
+    padding: 7px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 16px 32px rgba(15, 0, 30, 0.3);
+    transform: rotate(1.4deg);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    border: 2px solid rgba(255, 248, 235, 0.85);
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* --------------------------------------------------------------------------
+   Community composer
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-card {
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border);
+    border-radius: 16px;
+    background: var(--dbit-surface);
+    box-shadow: var(--dbit-shadow);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-layout {
+    display: grid;
+    grid-template-columns: 186px minmax(0, 1fr);
+    align-items: stretch;
+    gap: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 16px;
+    overflow: hidden;
+    border-right: 1px solid var(--dbit-border);
+    background:
+        radial-gradient(circle at 82% 16%, rgba(212, 160, 23, 0.2), transparent 45%),
+        linear-gradient(160deg, #f7f0fb 0%, #fdf6e8 100%);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art::before {
+    content: "";
+    position: absolute;
+    top: -52px;
+    left: -46px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: rgba(106, 27, 154, 0.08);
+    pointer-events: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art img {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 152px;
+    height: auto;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-main {
+    min-width: 0;
+    padding: 22px 24px 20px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head > div {
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head h2 {
+    margin: 0 0 5px;
+    color: var(--dbit-primary);
+    font-size: clamp(1.24rem, 1.8vw, 1.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head p {
+    margin: 0;
+    color: var(--dbit-muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-live-community {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 12px;
+    border: 1px solid #cfe6d8;
+    border-radius: 999px;
+    background: #eef8f2;
+    color: #1c7a50;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.015em;
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-live-community > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #1e9e63;
+    box-shadow: 0 0 0 3px rgba(30, 158, 99, 0.16);
+}
+
+/* PostForm reset inside the composer card */
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-body .wall-entry,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-body .panel,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-body .contentForm,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-body .content-form-body {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body.dbit-dashboard-body #contentFormBody {
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body.dbit-dashboard-body #contentFormBody form {
+    margin: 0;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror,
+body.dbit-dashboard-body #contentFormBody .ProseMirror.ProseMirror-focused,
+body.dbit-dashboard-body #contentFormBody .ProsemirrorEditor.plainMenu .ProseMirror,
+body.dbit-dashboard-body #contentFormBody .contentForm-input {
+    min-height: 96px;
+    padding: 14px 16px !important;
+    border: 1px solid var(--dbit-border-strong) !important;
+    border-radius: 12px !important;
+    background: #fffdf9 !important;
+    color: var(--dbit-text);
+    font-family: var(--dbit-font-body);
+    font-size: 0.86rem;
+    line-height: 1.55;
+    outline: none !important;
+    box-shadow: none !important;
+    transition: border-color var(--dbit-transition), box-shadow var(--dbit-transition);
+}
+
+body.dbit-dashboard-body #contentFormBody:not(.contentForm-expanded) #contentForm_message .ProseMirror {
+    min-height: 58px !important;
+    padding: 13px 16px !important;
+    border-radius: 12px !important;
+}
+
+body.dbit-dashboard-body #contentFormBody.contentForm-expanded #contentForm_message .ProseMirror {
+    min-height: 112px !important;
+    border-radius: 12px !important;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror:focus,
+body.dbit-dashboard-body #contentFormBody .ProseMirror:focus-visible,
+body.dbit-dashboard-body #contentFormBody .ProseMirror.ProseMirror-focused,
+body.dbit-dashboard-body #contentFormBody .ProsemirrorEditor.plainMenu .ProseMirror:focus,
+body.dbit-dashboard-body #contentFormBody .contentForm-input:focus {
+    border-color: var(--dbit-gold) !important;
+    box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.16) !important;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror p {
+    margin: 0 0 0.5em;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror p:last-child {
+    margin-bottom: 0;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror .placeholder,
+body.dbit-dashboard-body #contentFormBody .ProseMirror .atwho-placeholder {
+    color: #9a8aa6;
+    font-style: normal;
+    opacity: 1;
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar {
+    padding: 4px 8px;
+    border: 1px solid var(--dbit-border-strong) !important;
+    border-bottom: 0 !important;
+    border-radius: 12px 12px 0 0 !important;
+    background: #f8f1fb !important;
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body #contentFormBody .ProseMirror-menubar .ProseMirror-icon {
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body #contentFormBody.contentForm-expanded #contentForm_message .ProseMirror-menubar-wrapper > .ProseMirror {
+    border-top-left-radius: 0 !important;
+    border-top-right-radius: 0 !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-body .contentForm_options {
+    margin-top: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-body .contentForm_options > hr {
+    display: none !important;
+    margin: 0;
+}
+
+/* Keep native controls reachable for HumHub actions while visually replaced. */
+body.dbit-dashboard-body #contentFormBody .contentForm_options .btn_container {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    clip: rect(0 0 0 0) !important;
+    clip-path: inset(50%) !important;
+    white-space: nowrap !important;
+    border: 0 !important;
+}
+
+body.dbit-dashboard-body #contentFormBody .contentForm_options #contentFormFiles_preview {
+    margin-top: 10px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--dbit-border);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid var(--dbit-border);
+    border-radius: 10px;
+    background: var(--dbit-surface);
+    color: var(--dbit-violet);
+    font-size: 15px;
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color var(--dbit-transition), background-color var(--dbit-transition), color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-icon-btn:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-icon-btn:focus {
+    border-color: var(--dbit-gold);
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-send {
+    min-height: 40px;
+    padding: 0 20px;
+    border-radius: 10px;
+    font-size: 0.82rem;
+    font-weight: 650;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-send i {
+    font-size: 0.78rem;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-send.is-busy {
+    opacity: 0.72;
+    pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Alumni Quick Actions
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-quick-actions-section {
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-section-head h2 {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: clamp(1.25rem, 1.8vw, 1.45rem);
+    font-weight: 800;
+    letter-spacing: -0.005em;
+    line-height: 1.25;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-section-sub {
+    margin: 5px 0 0;
+    color: var(--dbit-muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    min-width: 0;
+    min-height: 200px;
+    padding: 18px 18px 16px;
+    overflow: hidden;
+    border: 1px solid var(--dbit-border);
+    border-radius: 14px;
+    background: linear-gradient(180deg, #fffdf9 0%, #fff9ee 100%);
+    color: var(--dbit-text);
+    font-family: var(--dbit-font-body);
+    text-align: left;
+    text-decoration: none !important;
+    box-shadow: 0 2px 10px rgba(58, 0, 102, 0.05);
+    cursor: pointer;
+    transition: transform var(--dbit-transition), border-color var(--dbit-transition), box-shadow var(--dbit-transition);
+}
+
+/* Small gold corner triangle */
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    width: 26px;
+    height: 26px;
+    background: linear-gradient(135deg, transparent 0 50%, var(--dbit-gold) 50% 100%);
+    pointer-events: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:focus {
+    transform: translateY(-3px);
+    border-color: rgba(212, 160, 23, 0.78);
+    background: linear-gradient(180deg, #fffdf9 0%, #fff6e5 100%);
+    color: var(--dbit-text);
+    box-shadow: 0 16px 30px rgba(58, 0, 102, 0.12);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-top {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card .dbit-action-icon {
+    display: inline-flex;
+    flex: 0 0 52px;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    overflow: hidden;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #4c0e7c 0%, #2b004c 100%);
+    color: #ffffff;
+    font-size: 20px;
+    box-shadow: 0 8px 16px rgba(58, 0, 102, 0.2);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card .dbit-action-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-fit: cover;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy strong {
+    color: var(--dbit-primary);
+    font-family: var(--dbit-font-heading);
+    font-size: 0.97rem;
+    font-weight: 700;
+    line-height: 1.32;
+    overflow-wrap: anywhere;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy span {
+    color: var(--dbit-muted);
+    font-size: 0.77rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-foot {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    margin-top: auto;
+    padding-right: 74px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--dbit-primary);
+    font-size: 0.69rem;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    transition: color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-cta i {
+    font-size: 10px;
+    transition: transform var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta {
+    background: transparent;
+    color: var(--dbit-gold-dark);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta i,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta i {
+    transform: translateX(3px);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor {
+    position: absolute;
+    right: 16px;
+    bottom: 22px;
+    z-index: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    max-width: 78px;
+    max-height: 60px;
+    color: #c89638;
+    opacity: 0.92;
+    pointer-events: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor img {
+    display: block;
+    width: auto;
+    max-width: 78px;
+    height: 56px;
+    object-fit: contain;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor-svg svg {
+    display: block;
+    width: 54px;
+    height: 54px;
+}
+
+/* --------------------------------------------------------------------------
+   Community Activities
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-card {
+    padding: 22px 24px 24px;
+    border-radius: 16px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--dbit-border);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-head h2 {
+    margin: 0 0 4px;
+    color: var(--dbit-primary);
+    font-size: clamp(1.25rem, 1.8vw, 1.45rem);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-head p {
+    margin: 0;
+    color: var(--dbit-muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-tools {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 11px;
+    border: 1px solid #cfe6d8;
+    border-radius: 999px;
+    background: #eef8f2;
+    color: #1c7a50;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    text-transform: none;
+    white-space: nowrap;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-live-pill > span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #1e9e63;
+    box-shadow: 0 0 0 3px rgba(30, 158, 99, 0.15);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-stream-wrap {
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-stream .wall-entry,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-stream .panel {
+    border: 1px solid var(--dbit-border) !important;
+    border-radius: 12px !important;
+    background: var(--dbit-surface);
+    box-shadow: none !important;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-stream .wall-entry {
+    margin-bottom: 14px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-stream .placeholder-empty-stream {
+    margin: 0;
+    padding: 26px 18px;
+    border: 1px dashed var(--dbit-border-strong);
+    border-radius: 12px;
+    background: #fdf8ef;
+    color: var(--dbit-muted);
+    text-align: center;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-stream .placeholder-empty-stream b {
+    color: var(--dbit-primary);
+    font-family: var(--dbit-font-heading);
+    font-size: 0.98rem;
+}
+
+/* --------------------------------------------------------------------------
+   Digital Alumni Card banner
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 24px;
+    overflow: hidden;
+    border: 1px solid rgba(212, 160, 23, 0.42);
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 92% 0%, rgba(212, 160, 23, 0.22), transparent 44%),
+        linear-gradient(120deg, #25003f 0%, #3a0066 55%, #541183 100%);
+    color: #ffffff;
+    box-shadow: 0 12px 28px rgba(31, 0, 54, 0.18);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-icon {
+    display: inline-flex;
+    flex: 0 0 52px;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #f4c95d;
+    font-size: 22px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-banner .dbit-eyebrow {
+    color: #f2c65c;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-copy {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-copy h2 {
+    margin: 0 0 4px;
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-copy p {
+    margin: 0 0 10px;
+    color: rgba(255, 248, 235, 0.82);
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-banner .dbit-chip {
+    border-color: rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff8eb;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-banner .dbit-chip-verified {
+    border-color: rgba(120, 220, 170, 0.42);
+    background: rgba(30, 142, 90, 0.26);
+    color: #c9f5dd;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-id-banner-btn {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 0 18px;
+    border: 1px solid var(--dbit-gold);
+    border-radius: 10px;
+    background: var(--dbit-gold);
+    color: #2a1733 !important;
+    font-size: 0.73rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    box-shadow: 0 8px 18px rgba(12, 0, 24, 0.24);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-id-banner-btn:hover,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-id-banner-btn:focus {
+    border-color: #f0c65a;
+    background: #e2ad27;
+    color: #1f0036 !important;
+}
+
+/* --------------------------------------------------------------------------
+   Admin snapshot & club roles
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-admin-snapshot,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-card {
+    padding: 22px 24px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-admin-snapshot .dbit-card-head,
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-card .dbit-card-head {
+    margin-bottom: 16px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-kpi {
+    padding: 14px 16px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 12px;
+    background: #fdf8ef;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-kpi strong {
+    display: block;
+    color: var(--dbit-primary);
+    font-family: var(--dbit-font-heading);
+    font-size: 1.4rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-kpi span {
+    display: block;
+    margin-top: 4px;
+    color: var(--dbit-muted);
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-core-admin {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 14px;
+    border-top: 1px solid var(--dbit-border);
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-core-admin > span {
+    color: var(--dbit-muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-core-admin-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 13px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 12px;
+    background: #fdf8ef;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list li > i {
+    display: inline-flex;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary);
+    font-size: 14px;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list li > div {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list strong {
+    display: block;
+    color: var(--dbit-text);
+    font-size: 0.82rem;
+    font-weight: 650;
+    line-height: 1.35;
+}
+
+body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list small {
+    display: block;
+    color: var(--dbit-muted);
+    font-size: 0.7rem;
+}
+
+/* --------------------------------------------------------------------------
+   Quick action modal
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-modal {
+    overflow: hidden;
+    border: 1px solid var(--dbit-border);
+    border-radius: 16px;
+    background: var(--dbit-surface);
+    box-shadow: 0 24px 60px rgba(31, 0, 54, 0.26);
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-header {
+    align-items: flex-start;
+    padding: 22px 24px 16px;
+    border-bottom: 1px solid var(--dbit-border);
+    background: linear-gradient(180deg, #fbf5ff 0%, #fffdf9 100%);
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-title {
+    margin: 0;
+    color: var(--dbit-primary);
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-body {
+    padding: 20px 24px;
+}
+
+body.dbit-dashboard-body .dbit-modal .modal-footer {
+    gap: 8px;
+    padding: 14px 24px 18px;
+    border-top: 1px solid var(--dbit-border);
+    background: #fdf8ef;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-field-full {
+    grid-column: 1 / -1;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-field label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--dbit-text);
+    font-size: 0.75rem;
+    font-weight: 650;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-input {
+    width: 100%;
+    min-height: 40px;
+    padding: 9px 12px;
+    border: 1px solid var(--dbit-border-strong);
+    border-radius: 10px;
+    background: #fffdf9;
+    color: var(--dbit-text);
+    font-size: 0.83rem;
+    line-height: 1.45;
+    box-shadow: none;
+}
+
+body.dbit-dashboard-body .dbit-modal textarea.dbit-input {
+    min-height: 110px;
+    resize: vertical;
+}
+
+body.dbit-dashboard-body .dbit-modal .dbit-input:focus {
+    border-color: var(--dbit-gold);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.16);
+}
+
+body.dbit-dashboard-body .dbit-modal .btn-close {
+    border-radius: 999px;
+    opacity: 0.55;
+}
+
+body.dbit-dashboard-body .dbit-modal .btn-close:hover,
+body.dbit-dashboard-body .dbit-modal .btn-close:focus {
+    background-color: var(--dbit-violet-soft);
+    opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Feedback pill
+   -------------------------------------------------------------------------- */
+
+body.dbit-dashboard-body .dbit-feedback-widget {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 1035;
+    display: block;
+    width: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dbit-text);
+    box-shadow: none;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget[hidden] {
+    display: none !important;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1px solid rgba(212, 160, 23, 0.55);
+    border-radius: 999px;
+    background: var(--dbit-primary);
+    color: #ffffff;
+    font-family: var(--dbit-font-body);
+    font-size: 0.79rem;
+    font-weight: 650;
+    line-height: 1;
+    box-shadow: 0 10px 26px rgba(31, 0, 54, 0.28);
+    cursor: pointer;
+    transition: transform var(--dbit-transition), background-color var(--dbit-transition), border-color var(--dbit-transition);
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle i {
+    color: #f1c75b;
+    font-size: 14px;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle:hover,
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle:focus {
+    transform: translateY(-2px);
+    border-color: var(--dbit-gold);
+    background: var(--dbit-primary-dark);
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-panel {
+    display: none;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget.is-open {
+    width: min(382px, calc(100vw - 28px));
+    padding: 16px 42px 16px 16px;
+    border: 1px solid var(--dbit-border);
+    border-radius: 16px;
+    background: var(--dbit-surface);
+    box-shadow: 0 18px 44px rgba(31, 0, 54, 0.24);
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-toggle {
+    display: none;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-panel {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-icon {
+    display: inline-flex;
+    flex: 0 0 38px;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: var(--dbit-violet-soft);
+    color: var(--dbit-primary);
+    font-size: 15px;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-copy {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    line-height: 1.3;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-copy strong {
+    color: var(--dbit-primary);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-copy span {
+    color: var(--dbit-muted);
+    font-size: 0.72rem;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-btn {
+    flex: 0 0 auto;
+    min-height: 34px;
+    margin-left: 0;
+    padding: 0 12px;
+    border-radius: 9px;
+    font-size: 0.73rem;
+    box-shadow: none;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--dbit-muted);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-close:hover,
+body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-close:focus {
+    background: var(--dbit-gold-soft);
+    color: var(--dbit-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive — desktop compact, tablet, mobile
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1279.98px) {
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    body.dbit-dashboard-body .alumni-module {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-layout {
+        grid-template-columns: 270px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-side,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-main {
+        gap: 18px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-cover {
+        height: 108px;
+        min-height: 108px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner {
+        gap: 20px;
+        padding: 24px 24px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art {
+        width: 220px;
+        max-width: 32%;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art img {
+        height: 132px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-layout {
+        grid-template-columns: 162px minmax(0, 1fr);
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art img {
+        max-width: 132px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-main {
+        padding: 20px 20px 18px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-layout {
+        grid-template-columns: 232px minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-side,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-main {
+        gap: 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-body {
+        padding: 0 15px 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-avatar img {
+        width: 80px !important;
+        height: 80px !important;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-avatar-wrap {
+        margin-top: -40px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions {
+        flex-direction: column;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions .dbit-btn {
+        width: 100%;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats a {
+        padding: 9px 2px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats span {
+        font-size: 0.58rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks-card {
+        padding: 16px 12px 10px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a {
+        grid-template-columns: 32px minmax(0, 1fr) 14px;
+        column-gap: 10px;
+        padding: 9px 6px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:hover,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:focus {
+        padding-left: 6px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 22px 20px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-copy {
+        flex: 1 1 100%;
+        max-width: none;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art {
+        width: 100%;
+        max-width: none;
+        padding: 6px;
+        transform: none;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art img {
+        height: 128px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-layout {
+        grid-template-columns: 118px minmax(0, 1fr);
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art {
+        padding: 16px 10px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art img {
+        max-width: 100px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-main {
+        padding: 18px 16px 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head h2 {
+        font-size: 1.18rem;
+    }
+
+    /* Compact action cards: icon above text to fit narrow main column */
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-grid {
+        gap: 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card {
+        min-height: 194px;
+        padding: 15px 14px 14px;
+        gap: 11px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-top {
+        flex-direction: column;
+        gap: 11px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card .dbit-action-icon {
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        border-radius: 11px;
+        font-size: 18px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy strong {
+        font-size: 0.92rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy span {
+        font-size: 0.73rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor {
+        right: 12px;
+        bottom: 20px;
+        max-width: 56px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor img {
+        height: 42px;
+        max-width: 56px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor-svg svg {
+        width: 42px;
+        height: 42px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-foot {
+        padding-right: 50px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-card {
+        padding: 18px 16px 18px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-banner {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 18px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-id-banner-btn {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    body.dbit-dashboard-body .dbit-main {
+        padding: 16px 0 44px;
+    }
+
+    body.dbit-dashboard-body .alumni-module {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-side,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-dashboard-main {
+        gap: 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-cover {
+        height: 122px;
+        min-height: 122px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-body {
+        padding: 0 18px 18px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-avatar-wrap {
+        margin-top: -46px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-avatar img {
+        width: 88px !important;
+        height: 88px !important;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions {
+        flex-direction: row;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions .dbit-btn {
+        width: auto;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-stats span {
+        font-size: 0.64rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks-card {
+        padding: 18px 16px 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a {
+        grid-template-columns: 36px minmax(0, 1fr) 16px;
+        column-gap: 12px;
+        padding: 10px 8px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:hover,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a:focus {
+        padding-left: 8px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner {
+        padding: 22px 18px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner h1 {
+        font-size: 1.6rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-actions .dbit-btn {
+        flex: 1 1 150px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art img {
+        height: 142px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art {
+        padding: 14px 16px;
+        border-right: 0;
+        border-bottom: 1px solid var(--dbit-border);
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-art img {
+        max-width: 148px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-main {
+        padding: 18px 16px 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card {
+        min-height: 178px;
+        padding: 17px 16px 15px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-top {
+        flex-direction: row;
+        gap: 13px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card .dbit-action-icon {
+        flex: 0 0 50px;
+        width: 50px;
+        height: 50px;
+        min-width: 50px;
+        border-radius: 12px;
+        font-size: 20px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy strong {
+        font-size: 0.98rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-copy span {
+        font-size: 0.77rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor {
+        right: 14px;
+        bottom: 20px;
+        max-width: 68px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor img {
+        height: 52px;
+        max-width: 70px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-decor-svg svg {
+        width: 50px;
+        height: 50px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-foot {
+        padding-right: 66px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-digital-id-banner {
+        padding: 18px 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-admin-snapshot,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-card {
+        padding: 18px 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-modal .dbit-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget {
+        right: 14px;
+        bottom: 14px;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open {
+        width: calc(100vw - 28px);
+    }
+}
+
+@media (max-width: 575.98px) {
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner {
+        padding: 20px 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-banner h1 {
+        font-size: 1.45rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-welcome-art img {
+        height: 118px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head {
+        gap: 8px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-head h2 {
+        font-size: 1.12rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-live-community {
+        padding: 5px 10px;
+        font-size: 0.64rem;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-toolbar {
+        gap: 8px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-icon-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-send {
+        padding: 0 16px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions {
+        flex-direction: column;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-profile-actions .dbit-btn {
+        width: 100%;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-section-head {
+        margin-bottom: 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-row {
+        gap: 5px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-btn {
+        height: 36px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-activity-tools {
+        gap: 10px;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-role-list li {
+        flex-wrap: wrap;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open {
+        right: 12px;
+        bottom: 12px;
+        width: calc(100vw - 24px);
+        padding: 14px 38px 14px 12px;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget.is-open .dbit-feedback-panel {
+        flex-wrap: wrap;
+    }
+
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-btn {
+        margin-left: 50px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks a,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-icon,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-quicklinks .dbit-quicklink-arrow,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-cta,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-cta i,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-share-btn,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-composer-icon-btn,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-btn,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-progress-track span,
+    body.dbit-dashboard-body .dbit-feedback-widget,
+    body.dbit-dashboard-body .dbit-feedback-widget * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:hover,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:focus,
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle:hover,
+    body.dbit-dashboard-body .dbit-feedback-widget .dbit-feedback-toggle:focus {
+        transform: none;
+    }
+
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:hover .dbit-action-cta i,
+    body.dbit-dashboard-body .dbit-dashboard-page .dbit-action-card:focus .dbit-action-cta i {
+        transform: none;
+    }
+}
