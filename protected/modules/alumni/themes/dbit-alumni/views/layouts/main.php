@@ -295,8 +295,8 @@ if ($route === 'alumni/dashboard/index') {
                         <?php foreach ($mobileExploreItems as $exploreItem): ?>
                             <li>
                                 <a href="<?= Html::encode(Url::to($exploreItem['url'])) ?>">
-                                    <img src="<?= Html::encode($alumniAssetBase . '/img/dbit/nav/' . $exploreItem['img']) ?>" alt="" width="46" height="50" loading="lazy">
-                                    <span><?= Html::encode($exploreItem['label']) ?></span>
+                                    <img src="<?= Html::encode($alumniAssetBase . '/img/dbit/nav/' . $exploreItem['img']) ?>" alt="" loading="lazy">
+                                    <span class="visually-hidden"><?= Html::encode($exploreItem['label']) ?></span>
                                 </a>
                             </li>
                         <?php endforeach; ?>
