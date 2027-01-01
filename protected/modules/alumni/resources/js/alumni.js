@@ -239,6 +239,49 @@
         });
     }
 
+    function getComposerBody() {
+        return document.getElementById('contentFormBody');
+    }
+
+    function expandComposerForm(body) {
+        body = body || getComposerBody();
+        if (!body) {
+            return null;
+        }
+        var options = body.querySelector('.contentForm_options');
+        body.classList.add('contentForm-expanded');
+        if (options) {
+            options.classList.remove('d-none');
+            options.style.display = 'block';
+        }
+        return body.querySelector('.ProseMirror');
+    }
+
+    function composerHasContent(body) {
+        body = body || getComposerBody();
+        if (!body) {
+            return false;
+        }
+        var editor = body.querySelector('.ProseMirror');
+        if (editor) {
+            var clone = editor.cloneNode(true);
+            clone.querySelectorAll('.placeholder, .atwho-placeholder').forEach(function (node) {
+                node.remove();
+            });
+            if ((clone.textContent || '').replace(/\u200b/g, '').trim() !== '') {
+                return true;
+            }
+            if (clone.querySelector('img:not(.ProseMirror-separator), video, audio, iframe, hr')) {
+                return true;
+            }
+        }
+        var preview = document.getElementById('contentFormFiles_preview');
+        if (preview && preview.querySelector('li, .file-preview-item, .file-preview-content')) {
+            return true;
+        }
+        return false;
+    }
+
     function initComposerFocus() {
         document.querySelectorAll('[data-dbit-focus-composer]').forEach(function (link) {
             link.addEventListener('click', function (event) {
@@ -247,9 +290,10 @@
                     return;
                 }
                 event.preventDefault();
+                var editor = expandComposerForm();
                 composer.scrollIntoView({ behavior: 'smooth', block: 'center' });
                 window.setTimeout(function () {
-                    var editable = composer.querySelector('[contenteditable="true"], textarea, input[type="text"]');
+                    var editable = editor || composer.querySelector('[contenteditable="true"], textarea, input[type="text"]');
                     if (editable) {
                         editable.focus();
                     }

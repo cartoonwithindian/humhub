@@ -10,6 +10,7 @@ class AlumniAsset extends AssetBundle
 
     public $css = [
         'css/alumni.css',
+        'css/dashboard.css',
     ];
 
     public $js = [
