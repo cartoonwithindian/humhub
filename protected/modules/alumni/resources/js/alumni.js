@@ -382,29 +382,16 @@
     }
 
     function initComposerToolbar() {
-        var body = document.getElementById('contentFormBody');
+        var body = getComposerBody();
         if (!body) {
             return;
         }
-
-        var editor = body.querySelector('.ProseMirror');
-
-        var expandComposer = function () {
-            var options = body.querySelector('.contentForm_options');
-            if (editor && document.activeElement !== editor) {
-                editor.focus();
-            }
-            body.classList.add('contentForm-expanded');
-            if (options) {
-                options.classList.remove('d-none');
-            }
-        };
 
         document.querySelectorAll('[data-dbit-composer-action]').forEach(function (button) {
             button.addEventListener('click', function (event) {
                 event.preventDefault();
                 var action = button.getAttribute('data-dbit-composer-action');
-                expandComposer();
+                var editor = expandComposerForm(body);
 
                 if (action === 'more') {
                     window.setTimeout(function () {
@@ -421,9 +408,11 @@
                     return;
                 }
 
+                var fileInput = document.getElementById('contentFormFiles');
+
                 if (action === 'file') {
-                    var fileInput = document.getElementById('contentFormFiles');
                     if (fileInput) {
+                        fileInput.removeAttribute('accept');
                         fileInput.click();
                     }
                     return;
@@ -439,12 +428,47 @@
                 });
                 if (uploadItem) {
                     uploadItem.click();
-                } else {
-                    var fallbackInput = document.getElementById('contentFormFiles');
-                    if (fallbackInput) {
-                        fallbackInput.click();
-                    }
+                    return;
                 }
+
+                if (fileInput) {
+                    if (action === 'image') {
+                        fileInput.setAttribute('accept', 'image/*');
+                        fileInput.click();
+                        window.setTimeout(function () {
+                            fileInput.removeAttribute('accept');
+                        }, 0);
+                    } else {
+                        fileInput.removeAttribute('accept');
+                        fileInput.click();
+                    }
+                } else if (editor) {
+                    editor.focus();
+                }
+            });
+        });
+
+        document.querySelectorAll('[data-dbit-composer-send]').forEach(function (button) {
+            button.addEventListener('click', function (event) {
+                event.preventDefault();
+                var editor = expandComposerForm(body);
+
+                if (!composerHasContent(body)) {
+                    if (editor) {
+                        editor.focus();
+                    }
+                    return;
+                }
+
+                var submit = document.getElementById('post_submit_button');
+                if (!submit) {
+                    return;
+                }
+                button.classList.add('is-busy');
+                submit.click();
+                window.setTimeout(function () {
+                    button.classList.remove('is-busy');
+                }, 1600);
             });
         });
     }
