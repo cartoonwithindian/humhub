@@ -2,6 +2,7 @@
 
 namespace humhub\modules\alumni\models\forms;
 
+use humhub\modules\user\controllers\AuthController;
 use humhub\modules\user\models\Password;
 use humhub\modules\user\models\Profile;
 use humhub\modules\user\models\User;
@@ -15,7 +16,8 @@ use yii\base\Model;
  * HumHub's stock self-registration is invite-by-email only. In this local
  * environment outbound mail is not configured, so that flow fails while sending
  * the confirmation email. This form creates the account directly with the core
- * User, Profile and Password models and activates it immediately.
+ * User, Profile and Password models, respecting the native registration
+ * settings (anonymous registration and admin approval).
  */
 class SignupForm extends Model
 {
@@ -62,6 +64,11 @@ class SignupForm extends Model
      */
     public function validate($attributeNames = null, $clearErrors = true)
     {
+        if (!AuthController::isSelfRegistrationEnabled()) {
+            $this->addError('username', 'New user registration is currently disabled.');
+            return false;
+        }
+
         $valid = parent::validate($attributeNames, $clearErrors);
 
         $user = $this->getUserModel();
@@ -109,7 +116,7 @@ class SignupForm extends Model
     }
 
     /**
-     * Creates and activates the account. Returns the new User on success.
+     * Creates the account. Returns the new User on success.
      */
     public function register(): ?User
     {
@@ -124,9 +131,10 @@ class SignupForm extends Model
         $transaction = Yii::$app->db->beginTransaction();
 
         try {
-            // Local sign-ups are active right away so the user can sign in
-            // immediately; the stock admin-approval gate is bypassed here.
-            $user->status = User::STATUS_ENABLED;
+            // Respect the native admin-approval setting. Pending accounts cannot
+            // log in until an administrator approves them.
+            $needApproval = (bool) Yii::$app->getModule('user')->settings->get('auth.needApproval');
+            $user->status = $needApproval ? User::STATUS_NEED_APPROVAL : User::STATUS_ENABLED;
             $user->allowAssignDefaultGroup(true);
 
             if (!$user->save(false)) {

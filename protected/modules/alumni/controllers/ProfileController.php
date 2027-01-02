@@ -10,6 +10,7 @@ use humhub\modules\alumni\models\Education;
 use humhub\modules\alumni\models\GraduationYear;
 use humhub\modules\alumni\models\Member;
 use humhub\modules\alumni\models\WorkExperience;
+use humhub\modules\alumni\services\BlocklistService;
 use humhub\modules\friendship\models\Friendship;
 use humhub\modules\user\models\ProfileField;
 use humhub\modules\user\models\User;
@@ -32,6 +33,11 @@ class ProfileController extends AlumniController
             ->where(['id' => $userId, 'status' => User::STATUS_ENABLED])
             ->one();
         if (!$user instanceof User) {
+            throw new NotFoundHttpException('Alumni profile not found.');
+        }
+
+        if ((int) $user->id !== (int) $currentUser->id
+            && BlocklistService::isBlockedBetween($currentUser, $user)) {
             throw new NotFoundHttpException('Alumni profile not found.');
         }
 
@@ -113,6 +119,10 @@ class ProfileController extends AlumniController
         if (!$user instanceof User) {
             throw new NotFoundHttpException('Alumni profile not found.');
         }
+        if ((int) $user->id !== (int) $currentUser->id
+            && BlocklistService::isBlockedBetween($currentUser, $user)) {
+            throw new NotFoundHttpException('Alumni profile not found.');
+        }
         if ((int) $user->visibility === User::VISIBILITY_HIDDEN
             && (int) $user->id !== (int) $currentUser->id
             && !$currentUser->isSystemAdmin()) {
@@ -143,22 +153,44 @@ class ProfileController extends AlumniController
         $member = Member::find()->where(['user_id' => $userId])->one() ?: Member::ensureForUser($userId);
         $profile = $user->profile;
         $profile->scenario = \humhub\modules\user\models\Profile::SCENARIO_EDIT_PROFILE;
+        $member->scenario = Member::SCENARIO_PROFILE_EDIT;
 
         if (Yii::$app->request->isPost) {
             $post = Yii::$app->request->post();
             $operation = (string) ($post['operation'] ?? 'save_profile');
 
             if ($operation === 'save_profile') {
+                $memberPost = isset($post['Member']) && is_array($post['Member']) ? $post['Member'] : [];
+                $profilePost = isset($post['Profile']) && is_array($post['Profile']) ? $post['Profile'] : [];
                 $member->load($post);
                 $profile->load($post);
                 $member->user_id = $userId;
-                $valid = $member->validate();
-                $valid = $profile->validate() && $valid;
-                if ($valid && $member->save(false) && $profile->save(false)) {
-                    $this->flashSuccess('Your alumni profile has been updated.');
-                    return $this->redirect(['/alumni/profile/edit']);
+
+                // Validate only submitted attributes. Existing values for fields
+                // that are not part of this form (for example private native
+                // profile fields or legacy over-length values) must never block
+                // unrelated edits or be cleared by the save.
+                $memberAttrs = array_values(array_intersect($member->safeAttributes(), array_keys($memberPost)));
+                $profileAttrs = array_values(array_intersect($profile->safeAttributes(), array_keys($profilePost)));
+                $valid = $memberAttrs !== [] ? $member->validate($memberAttrs) : true;
+                $valid = ($profileAttrs !== [] ? $profile->validate($profileAttrs) : true) && $valid;
+                if ($valid) {
+                    $transaction = Yii::$app->db->beginTransaction();
+                    try {
+                        if (!$member->save(false) || !$profile->save(false)) {
+                            throw new \RuntimeException('Unable to save profile.');
+                        }
+                        $transaction->commit();
+                        $this->flashSuccess('Your alumni profile has been updated.');
+                        return $this->redirect(['/alumni/profile/edit']);
+                    } catch (\Throwable $e) {
+                        $transaction->rollBack();
+                        Yii::error('Alumni profile save failed: ' . $e->getMessage(), 'alumni');
+                        $this->flashError('Profile could not be saved. Please try again.');
+                    }
+                } else {
+                    $this->flashError('Please correct the highlighted fields.');
                 }
-                $this->flashError('Please correct the highlighted fields.');
             } elseif ($operation === 'add_work') {
                 $work = new WorkExperience();
                 $work->load($post);
@@ -198,11 +230,21 @@ class ProfileController extends AlumniController
         $workExperiences = WorkExperience::find()->where(['user_id' => $userId])->orderBy(['start_year' => SORT_DESC, 'id' => SORT_DESC])->all();
         $educations = Education::find()->where(['user_id' => $userId])->orderBy(['end_year' => SORT_DESC, 'id' => SORT_DESC])->all();
 
+        $profileFieldLimits = [];
+        foreach (ProfileField::find()->where(['internal_name' => ['firstname', 'lastname', 'title', 'city']])->all() as $field) {
+            /** @var ProfileField $field */
+            $type = $field->getFieldType();
+            if ($type !== null && isset($type->maxLength) && (int) $type->maxLength > 0) {
+                $profileFieldLimits[$field->internal_name] = (int) $type->maxLength;
+            }
+        }
+
         $this->view->setPageTitle('Edit Alumni Profile');
         return $this->render('edit', [
             'user' => $user,
             'profile' => $profile,
             'member' => $member,
+            'profileFieldLimits' => $profileFieldLimits,
             'workExperiences' => $workExperiences,
             'educations' => $educations,
             'departments' => Department::find()->where(['is_active' => 1])->orderBy(['sort_order' => SORT_ASC, 'name' => SORT_ASC])->all(),

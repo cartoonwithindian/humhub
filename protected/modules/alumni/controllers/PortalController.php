@@ -6,6 +6,7 @@ use humhub\components\access\ControllerAccess;
 use humhub\modules\alumni\components\AlumniController;
 use humhub\modules\alumni\models\Listing;
 use humhub\modules\alumni\models\Member;
+use humhub\modules\alumni\services\BlocklistService;
 use humhub\modules\alumni\services\DirectoryService;
 use humhub\modules\user\models\Group;
 use humhub\modules\user\models\Profile;
@@ -103,6 +104,7 @@ class PortalController extends AlumniController
 
     public function actionChapters()
     {
+        $excluded = $this->excludedUserIds();
         $rows = (new Query())
             ->select([
                 'name' => new Expression("COALESCE(NULLIF(m.chapter, ''), NULLIF(m.current_city, ''), NULLIF(p.city, ''))"),
@@ -115,6 +117,7 @@ class PortalController extends AlumniController
             ->where(['u.status' => User::STATUS_ENABLED])
             ->andWhere(['!=', 'u.visibility', User::VISIBILITY_HIDDEN])
             ->andWhere("COALESCE(NULLIF(m.chapter, ''), NULLIF(m.current_city, ''), NULLIF(p.city, '')) IS NOT NULL")
+            ->andFilterWhere(['not in', 'u.id', $excluded])
             ->groupBy(new Expression("COALESCE(NULLIF(m.chapter, ''), NULLIF(m.current_city, ''), NULLIF(p.city, ''))"))
             ->orderBy(['cnt' => SORT_DESC, 'name' => SORT_ASC])
             ->all();
@@ -153,6 +156,7 @@ class PortalController extends AlumniController
 
     public function actionYearbook()
     {
+        $excluded = $this->excludedUserIds();
         $rows = (new Query())
             ->select(['year' => 'gy.year', 'cnt' => new Expression('COUNT(*)')])
             ->from('alumni_member m')
@@ -160,6 +164,7 @@ class PortalController extends AlumniController
             ->innerJoin('alumni_graduation_year gy', 'gy.id = m.graduation_year_id')
             ->where(['u.status' => User::STATUS_ENABLED])
             ->andWhere(['!=', 'u.visibility', User::VISIBILITY_HIDDEN])
+            ->andFilterWhere(['not in', 'u.id', $excluded])
             ->groupBy('gy.year')
             ->orderBy(['gy.year' => SORT_DESC])
             ->all();
@@ -217,6 +222,7 @@ class PortalController extends AlumniController
     public function actionBirthdays()
     {
         $month = (int) date('n');
+        $excluded = $this->excludedUserIds();
         $rows = (new Query())
             ->select(['p.user_id', 'p.birthday', 'day' => new Expression('DAY(p.birthday)')])
             ->from('profile p')
@@ -224,6 +230,7 @@ class PortalController extends AlumniController
             ->where(['u.status' => User::STATUS_ENABLED])
             ->andWhere(['!=', 'u.visibility', User::VISIBILITY_HIDDEN])
             ->andWhere(['not', ['p.birthday' => null]])
+            ->andFilterWhere(['not in', 'p.user_id', $excluded])
             ->andWhere(new Expression('MONTH(p.birthday) = :month', [':month' => $month]))
             ->orderBy(['day' => SORT_ASC])
             ->all();
@@ -278,12 +285,21 @@ class PortalController extends AlumniController
         ], $params));
     }
 
+    private function excludedUserIds(): array
+    {
+        return BlocklistService::excludedUserIds(Yii::$app->user->identity);
+    }
+
     private function renderListings(string $type, string $title, string $intro)
     {
+        $excluded = $this->excludedUserIds();
         $query = Listing::find()
             ->where(['type' => $type, 'status' => Listing::STATUS_ACTIVE])
             ->with(['user.profile'])
             ->orderBy(['created_at' => SORT_DESC, 'id' => SORT_DESC]);
+        if ($excluded !== []) {
+            $query->andWhere(['not in', 'user_id', $excluded]);
+        }
 
         $pagination = new Pagination([
             'totalCount' => (int) (clone $query)->count(),

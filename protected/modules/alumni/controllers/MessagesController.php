@@ -5,6 +5,7 @@ namespace humhub\modules\alumni\controllers;
 use humhub\components\access\ControllerAccess;
 use humhub\modules\alumni\components\AlumniController;
 use humhub\modules\alumni\models\Message;
+use humhub\modules\alumni\services\BlocklistService;
 use humhub\modules\user\models\User;
 use Yii;
 use yii\web\NotFoundHttpException;
@@ -29,14 +30,17 @@ class MessagesController extends AlumniController
     public function actionCompose($to = null)
     {
         $userId = $this->currentUserId();
+        $currentUser = Yii::$app->user->identity;
         $recipient = null;
         $messages = [];
+        $excluded = BlocklistService::excludedUserIds($currentUser);
 
         if ($to !== null) {
             $recipient = User::find()
                 ->where(['id' => (int) $to, 'status' => User::STATUS_ENABLED])
                 ->one();
-            if (!$recipient instanceof User || (int) $recipient->id === $userId) {
+            if (!$recipient instanceof User || (int) $recipient->id === $userId
+                || BlocklistService::isBlockedBetween($currentUser, $recipient)) {
                 throw new NotFoundHttpException('Alumni member not found.');
             }
             Message::markConversationRead($userId, (int) $recipient->id);
@@ -45,9 +49,13 @@ class MessagesController extends AlumniController
 
         $suggestions = [];
         if ($recipient === null) {
-            $suggestions = User::find()
+            $query = User::find()
                 ->where(['status' => User::STATUS_ENABLED])
-                ->andWhere(['!=', 'id', $userId])
+                ->andWhere(['!=', 'id', $userId]);
+            if ($excluded !== []) {
+                $query->andWhere(['not in', 'id', $excluded]);
+            }
+            $suggestions = $query
                 ->orderBy(['last_login' => SORT_DESC, 'id' => SORT_DESC])
                 ->limit(12)
                 ->all();
@@ -71,7 +79,9 @@ class MessagesController extends AlumniController
         $recipient = User::find()
             ->where(['id' => $recipientId, 'status' => User::STATUS_ENABLED])
             ->one();
-        if (!$recipient instanceof User || $recipientId === $userId) {
+        $currentUser = Yii::$app->user->identity;
+        if (!$recipient instanceof User || $recipientId === $userId
+            || BlocklistService::isBlockedBetween($currentUser, $recipient)) {
             $this->flashError('Please choose a valid alumni recipient.');
             return $this->redirect(['/alumni/messages/index']);
         }

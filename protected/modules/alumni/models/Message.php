@@ -3,6 +3,7 @@
 namespace humhub\modules\alumni\models;
 
 use humhub\components\ActiveRecord;
+use humhub\modules\alumni\services\BlocklistService;
 use humhub\modules\user\models\User;
 use Yii;
 use yii\db\Expression;
@@ -42,6 +43,12 @@ class Message extends ActiveRecord
     {
         if ((int) $this->sender_id === (int) $this->recipient_id) {
             $this->addError($attribute, 'You cannot send a message to yourself.');
+            return;
+        }
+        $sender = User::findOne(['id' => (int) $this->sender_id]);
+        $recipient = User::findOne(['id' => (int) $this->recipient_id]);
+        if (BlocklistService::isBlockedBetween($sender, $recipient)) {
+            $this->addError($attribute, 'You cannot message this member.');
         }
     }
 
@@ -73,9 +80,13 @@ class Message extends ActiveRecord
 
     public static function unreadCount(int $userId): int
     {
-        return (int) static::find()
-            ->where(['recipient_id' => $userId, 'read_at' => null])
-            ->count();
+        $query = static::find()
+            ->where(['recipient_id' => $userId, 'read_at' => null]);
+        $excluded = BlocklistService::excludedUserIdsForUserId($userId);
+        if ($excluded !== []) {
+            $query->andWhere(['not in', 'sender_id', $excluded]);
+        }
+        return (int) $query->count();
     }
 
     public static function markConversationRead(int $userId, int $otherUserId): void
@@ -91,7 +102,8 @@ class Message extends ActiveRecord
      */
     public static function conversationSummaries(int $userId): array
     {
-        $rows = (new Query())
+        $excluded = BlocklistService::excludedUserIdsForUserId($userId);
+        $query = (new Query())
             ->select([
                 'other_id' => new Expression('IF(sender_id = :uid, recipient_id, sender_id)', [':uid' => $userId]),
                 'last_id' => new Expression('MAX(id)'),
@@ -100,14 +112,17 @@ class Message extends ActiveRecord
             ->from('alumni_message')
             ->where(['or', ['sender_id' => $userId], ['recipient_id' => $userId]])
             ->groupBy(new Expression('IF(sender_id = :uid, recipient_id, sender_id)', [':uid' => $userId]))
-            ->orderBy(['last_id' => SORT_DESC])
-            ->all();
+            ->orderBy(['last_id' => SORT_DESC]);
+        if ($excluded !== []) {
+            $query->andWhere(['not in', 'sender_id', $excluded])->andWhere(['not in', 'recipient_id', $excluded]);
+        }
+        $rows = $query->all();
 
         $result = [];
         foreach ($rows as $row) {
             $last = static::findOne(['id' => (int) $row['last_id']]);
             $other = User::findOne(['id' => (int) $row['other_id']]);
-            if ($last === null || $other === null) {
+            if ($last === null || $other === null || in_array((int) $other->id, $excluded, true)) {
                 continue;
             }
             $result[] = [

@@ -18,6 +18,7 @@ use yii\helpers\ArrayHelper;
 /** @var User $user */
 /** @var Profile $profile */
 /** @var Member $member */
+/** @var array $profileFieldLimits */
 /** @var WorkExperience[] $workExperiences */
 /** @var Education[] $educations */
 /** @var Department[] $departments */
@@ -37,6 +38,10 @@ $courseOptions = ArrayHelper::map($courses, 'id', 'name');
 $yearOptions = ArrayHelper::map($years, 'id', 'year');
 $countryOptions = Iso3166Codes::$countries;
 $countryCodes = ['IN' => 'India'] + $countryOptions;
+$profileMaxLength = static function (string $internalName) use ($profileFieldLimits): int {
+    $limit = (int) ($profileFieldLimits[$internalName] ?? 255);
+    return $limit > 0 ? $limit : 255;
+};
 ?>
 <div class="dbit-page dbit-edit-profile-page">
     <header class="dbit-page-head">
@@ -87,22 +92,22 @@ $countryCodes = ['IN' => 'India'] + $countryOptions;
                     <div class="dbit-form-grid">
                         <div class="dbit-field">
                             <label for="profile-firstname">First Name</label>
-                            <input class="dbit-input" type="text" id="profile-firstname" name="Profile[firstname]" value="<?= Html::encode((string) $profile->firstname) ?>" maxlength="255">
+                            <input class="dbit-input" type="text" id="profile-firstname" name="Profile[firstname]" value="<?= Html::encode((string) $profile->firstname) ?>" maxlength="<?= $profileMaxLength('firstname') ?>">
                             <?= Html::error($profile, 'firstname', ['class' => 'dbit-field-error']) ?>
                         </div>
                         <div class="dbit-field">
                             <label for="profile-lastname">Last Name</label>
-                            <input class="dbit-input" type="text" id="profile-lastname" name="Profile[lastname]" value="<?= Html::encode((string) $profile->lastname) ?>" maxlength="255">
+                            <input class="dbit-input" type="text" id="profile-lastname" name="Profile[lastname]" value="<?= Html::encode((string) $profile->lastname) ?>" maxlength="<?= $profileMaxLength('lastname') ?>">
                             <?= Html::error($profile, 'lastname', ['class' => 'dbit-field-error']) ?>
                         </div>
                         <div class="dbit-field">
                             <label for="profile-title">Professional Headline</label>
-                            <input class="dbit-input" type="text" id="profile-title" name="Profile[title]" value="<?= Html::encode((string) $profile->title) ?>" maxlength="255" placeholder="e.g. Software Engineer">
+                            <input class="dbit-input" type="text" id="profile-title" name="Profile[title]" value="<?= Html::encode((string) $profile->title) ?>" maxlength="<?= $profileMaxLength('title') ?>" placeholder="e.g. Software Engineer">
                             <?= Html::error($profile, 'title', ['class' => 'dbit-field-error']) ?>
                         </div>
                         <div class="dbit-field">
                             <label for="profile-city">City (HumHub Profile)</label>
-                            <input class="dbit-input" type="text" id="profile-city" name="Profile[city]" value="<?= Html::encode((string) $profile->city) ?>" maxlength="255">
+                            <input class="dbit-input" type="text" id="profile-city" name="Profile[city]" value="<?= Html::encode((string) $profile->city) ?>" maxlength="<?= $profileMaxLength('city') ?>">
                             <?= Html::error($profile, 'city', ['class' => 'dbit-field-error']) ?>
                         </div>
                         <div class="dbit-field">
@@ -139,12 +144,8 @@ $countryCodes = ['IN' => 'India'] + $countryOptions;
                     <div class="dbit-form-grid">
                         <div class="dbit-field">
                             <label for="member-type">Role</label>
-                            <select class="dbit-input" id="member-type" name="Member[member_type]">
-                                <?php foreach ($memberTypes as $value => $label): ?>
-                                    <option value="<?= Html::encode($value) ?>"<?= $member->member_type === $value ? ' selected' : '' ?>><?= Html::encode($label) ?></option>
-                                <?php endforeach; ?>
-                            </select>
-                            <?= Html::error($member, 'member_type', ['class' => 'dbit-field-error']) ?>
+                            <div class="dbit-input" id="member-type" aria-readonly="true"><?= Html::encode($memberTypes[$member->member_type] ?? $member->getTypeLabel()) ?></div>
+                            <small class="dbit-field-hint">Role and verification status are managed by administrators.</small>
                         </div>
                         <div class="dbit-field">
                             <label for="member-department">Department</label>

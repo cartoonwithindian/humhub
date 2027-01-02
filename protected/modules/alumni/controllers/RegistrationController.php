@@ -5,6 +5,8 @@ namespace humhub\modules\alumni\controllers;
 use humhub\components\access\ControllerAccess;
 use humhub\components\Controller;
 use humhub\modules\alumni\models\forms\SignupForm;
+use humhub\modules\user\controllers\AuthController;
+use humhub\modules\user\models\User;
 use Yii;
 
 /**
@@ -22,6 +24,12 @@ class RegistrationController extends Controller
             return $this->redirect(['/alumni/dashboard/index']);
         }
 
+        // Honour the same server-side gate as HumHub's stock registration.
+        if (!AuthController::isSelfRegistrationEnabled()) {
+            Yii::$app->session->setFlash('error', 'New user registration is currently disabled.');
+            return $this->redirect(['/user/auth/login']);
+        }
+
         $model = new SignupForm();
 
         if (
@@ -33,8 +41,16 @@ class RegistrationController extends Controller
             // loaded User instance. Refresh so the session stores the current
             // key and the user stays authenticated on the next request.
             $user->refresh();
-            Yii::$app->user->login($user);
-            return $this->redirect(['/alumni/dashboard/index']);
+            if ((int) $user->status === User::STATUS_NEED_APPROVAL) {
+                $this->view->setPageTitle('Sign Up Pending Approval');
+                return $this->render('pending', ['user' => $user]);
+            }
+            if ((int) $user->status === User::STATUS_ENABLED) {
+                Yii::$app->user->login($user);
+                return $this->redirect(['/alumni/dashboard/index']);
+            }
+            $this->view->setPageTitle('Sign Up');
+            return $this->render('index', ['model' => $model]);
         }
 
         $this->view->setPageTitle('Sign Up');

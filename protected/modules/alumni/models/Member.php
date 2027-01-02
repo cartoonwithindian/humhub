@@ -39,6 +39,8 @@ use RuntimeException;
  */
 class Member extends ActiveRecord
 {
+    public const SCENARIO_PROFILE_EDIT = 'profile_edit';
+
     public const TYPE_STUDENT = 'student';
     public const TYPE_ALUMNI = 'alumni';
     public const TYPE_FACULTY = 'faculty';
@@ -62,6 +64,19 @@ class Member extends ActiveRecord
     public static function tableName()
     {
         return 'alumni_member';
+    }
+
+    public function scenarios()
+    {
+        $scenarios = parent::scenarios();
+        // Members may only edit their own academic/career details. Role,
+        // verification and ownership fields stay admin-controlled.
+        $scenarios[self::SCENARIO_PROFILE_EDIT] = [
+            'department_id', 'course_id', 'graduation_year_id', 'joining_year',
+            'current_city', 'country', 'hometown', 'chapter', 'company',
+            'designation', 'work_industry', 'skills', 'other_institute', 'other_degree',
+        ];
+        return $scenarios;
     }
 
     public function rules()

@@ -34,6 +34,14 @@ class DirectoryService
             ->andWhere(['!=', 'u.visibility', User::VISIBILITY_HIDDEN])
             ->with(['user.profile', 'course', 'department', 'graduationYear']);
 
+        $viewer = Yii::$app->user->identity;
+        if ($viewer instanceof User) {
+            $excluded = BlocklistService::excludedUserIds($viewer);
+            if ($excluded !== []) {
+                $query->andWhere(['not in', 'u.id', $excluded]);
+            }
+        }
+
         $keyword = trim((string) ($filters['keyword'] ?? ''));
         if ($keyword !== '') {
             $like = $keyword;
@@ -102,13 +110,19 @@ class DirectoryService
      */
     public static function getFilterOptions(): array
     {
-        $base = static function () {
-            return (new Query())
+        $viewer = Yii::$app->user->identity;
+        $excluded = $viewer instanceof User ? BlocklistService::excludedUserIds($viewer) : [];
+        $base = static function () use ($excluded) {
+            $query = (new Query())
                 ->from('alumni_member m')
                 ->innerJoin('user u', 'u.id = m.user_id')
                 ->leftJoin('profile p', 'p.user_id = u.id')
                 ->where(['u.status' => User::STATUS_ENABLED])
                 ->andWhere(['!=', 'u.visibility', User::VISIBILITY_HIDDEN]);
+            if ($excluded !== []) {
+                $query->andWhere(['not in', 'u.id', $excluded]);
+            }
+            return $query;
         };
 
         $distinct = static function (string $expression, string $alias = 'v') use ($base): array {

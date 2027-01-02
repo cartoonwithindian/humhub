@@ -45,10 +45,45 @@ class ListingController extends AlumniController
         }
 
         $return = (string) Yii::$app->request->post('returnUrl', '');
-        if ($return !== '' && str_starts_with($return, '/') && !str_starts_with($return, '//')) {
+        if (self::isSafeReturnUrl($return)) {
             return $this->redirect($return);
         }
         return $this->redirect(['/alumni/dashboard/index']);
+    }
+
+    /**
+     * Accepts only internal absolute-path return URLs and rejects external,
+     * malformed, control-character, backslash and encoded redirect variants.
+     */
+    public static function isSafeReturnUrl(string $url): bool
+    {
+        $url = trim($url);
+        if ($url === '' || !str_starts_with($url, '/') || str_starts_with($url, '//')) {
+            return false;
+        }
+
+        // Inspect the raw value and up to three decoded layers so encoded
+        // backslashes / slashes cannot smuggle an off-site redirect.
+        $candidate = $url;
+        for ($i = 0; $i < 4; $i++) {
+            if (preg_match('/[\x00-\x1F\x7F]/', $candidate) || str_contains($candidate, '\\') || preg_match('#(^|/)\.\.?(/|$)#', $candidate)) {
+                return false;
+            }
+            if (!str_starts_with($candidate, '/') || str_starts_with($candidate, '//')) {
+                return false;
+            }
+            $parsed = parse_url($candidate);
+            if ($parsed === false || isset($parsed['scheme']) || isset($parsed['host']) || isset($parsed['user']) || isset($parsed['pass'])) {
+                return false;
+            }
+            $decoded = rawurldecode($candidate);
+            if ($decoded === $candidate) {
+                break;
+            }
+            $candidate = $decoded;
+        }
+
+        return true;
     }
 
     public function actionDelete($id = null)
@@ -69,7 +104,7 @@ class ListingController extends AlumniController
         $this->flashSuccess('Listing removed.');
 
         $return = (string) Yii::$app->request->post('returnUrl', '');
-        if ($return !== '' && str_starts_with($return, '/') && !str_starts_with($return, '//')) {
+        if (self::isSafeReturnUrl($return)) {
             return $this->redirect($return);
         }
         return $this->redirect(['/alumni/dashboard/index']);
